@@ -55,15 +55,21 @@ def main():
         if s.get("download"):
             path = FILES / f"{sid}.{s.get('ext', 'pdf')}"
             if not path.exists():
-                try:
-                    data, ctype = get(s["url"])
-                    if s.get("ext", "pdf") == "pdf" and not data.startswith(b"%PDF"):
-                        raise ValueError(f"not a PDF (Content-Type {ctype})")
-                    path.write_bytes(data)
-                    entry.update(retrieved=today)
-                except Exception as e:
-                    print("  download failed:", e)
-                    entry["downloadError"] = str(e)
+                errors = []
+                # try any mirror links first, then the main url
+                for u in s.get("downloadUrls", []) + [s["url"]]:
+                    try:
+                        data, ctype = get(u)
+                        if s.get("ext", "pdf") == "pdf" and not data.startswith(b"%PDF"):
+                            raise ValueError(f"not a PDF (Content-Type {ctype})")
+                        path.write_bytes(data)
+                        entry.update(retrieved=today, downloadedFrom=u)
+                        break
+                    except Exception as e:
+                        print("  download failed:", u, e)
+                        errors.append(f"{u}: {e}")
+                else:
+                    entry["downloadError"] = "; ".join(errors)
             if path.exists():
                 data = path.read_bytes()
                 entry.update(file=str(path.relative_to(ROOT)), sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
