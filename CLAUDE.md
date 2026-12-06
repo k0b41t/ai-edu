@@ -17,7 +17,7 @@ A comprehensive K–12 curriculum guide for teaching AI at every grade level. Th
 2. **Small, reviewable changes.** One grade band, unit or topic per change. No sweeping rewrites across the repo without asking first.
 3. **Ask, don't assume, on judgment calls.** Grade-level placement, sensitive topics (bias, privacy, deepfakes, AI and jobs), and anything touching student data get a question before a draft.
 4. **Show drafts early.** Claude shares an outline before writing a full unit so direction can change cheaply.
-5. **Branches and commits.** Claude works on a feature branch, never commits straight to `main`, and opens a PR for review. Commit messages say what changed and why in plain language.
+5. **Commits.** Claude commits directly to `main` — no branches or pull requests. Commit messages say what changed and why in plain language.
 6. **Nothing is deleted without approval.** Superseded material is moved to `archive/` unless the owner says to remove it.
 
 ## Content standards
@@ -59,5 +59,5 @@ A comprehensive K–12 curriculum guide for teaching AI at every grade level. Th
 ## Session start checklist (for Claude)
 
 1. Read `CLAUDE.md` and `SPEC.md`.
-2. Check open PRs and the "Open questions" list.
+2. Check recent commits and the "Open questions" list.
 3. Confirm the goal for this session before editing files.
