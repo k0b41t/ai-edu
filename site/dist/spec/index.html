@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Specification · AI Education</title>
+<meta name="description" content="The goals, scope and decisions behind this guide.">
+<meta property="og:title" content="Project Specification">
+<meta property="og:description" content="The goals, scope and decisions behind this guide.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#140b26">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|space-grotesk:500,700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body class="page-spec">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="menu" type="button" aria-expanded="false" aria-controls="sidebar">
+    <span class="bars" aria-hidden="true"></span><span class="sr">Menu</span>
+  </button>
+  <a class="brand" href="/">AI Education</a>
+</header>
+<aside id="sidebar" class="sidebar">
+  <a class="brand" href="/">AI Education<small>A TK–12 guide to teaching AI</small></a>
+  <nav aria-label="Guide"><div class="nav-section"><h2>Start here</h2><ul><li><a href="/">Welcome</a></li><li><a href="/roadmap/">Roadmap</a></li></ul></div><div class="nav-section"><h2>Phase 1 · CTE Pathway</h2><ul><li><a href="/cte/">Pathway overview</a></li></ul></div><div class="nav-section"><h2>About the project</h2><ul><li><a href="/spec/" aria-current="page">Project spec</a></li></ul></div></nav>
+  <p class="side-foot"><a href="https://github.com/k0b41t/ai-edu">Source on GitHub</a> · MIT License</p>
+</aside>
+<div class="scrim" hidden></div>
+<main id="main">
+  <article>
+    
+    <p class="kicker">About the project</p>
+    <h1>Project Specification</h1>
+    <p class="subtitle">The goals, scope and decisions behind this guide.</p>
+    <p class="meta">8 min read</p>
+    <div class="prose"><p><strong>Status:</strong> Draft v0.8 — under review
+<strong>Last updated:</strong> 2026-12-05</p>
+<h2>1. Purpose</h2>
+<p>Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.</p>
+<p>The guide must be readable and useful to <strong>every stakeholder</strong>: teachers, administrators, students, parents and families, and community/industry partners.</p>
+<h2>2. Design approach: backward design (12 → TK)</h2>
+<p>We start at graduation and plan backward:</p>
+<ol>
+<li><strong>Define the graduate.</strong> What does an AI-literate graduate know, do and value at the end of grade 12?</li>
+<li><strong>Set band milestones.</strong> Working down from grade 12: what must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?</li>
+<li><strong>Map the progression.</strong> Lay out a scope and sequence showing how each strand develops band by band.</li>
+<li><strong>Then write units.</strong> Lessons are written only after the profiles and scope are agreed (a later phase).</li>
+</ol>
+<h3>Grade bands</h3>
+<table>
+<thead>
+<tr>
+<th>Band</th>
+<th>Grades</th>
+<th>Emphasis</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Early</td>
+<td>TK–2</td>
+<td>Unplugged, play-based. Noticing AI, patterns, people vs. machines</td>
+</tr>
+<tr>
+<td>Elementary</td>
+<td>3–5</td>
+<td>Simple data and rules, how machines &quot;learn&quot;, fairness basics</td>
+</tr>
+<tr>
+<td>Middle</td>
+<td>6–8</td>
+<td>Training data, bias, building simple models, media and deepfakes</td>
+</tr>
+<tr>
+<td>High</td>
+<td>9–12</td>
+<td>How modern AI works, responsible use, designing AI solutions, careers</td>
+</tr>
+</tbody></table>
+<h2>3. Two graduate profiles</h2>
+<p>The guide defines <strong>two separate exit profiles</strong>. The CTE profile is its own track of workforce-focused learning targets, not a layer on top of the general profile, so the two can be built independently.</p>
+<h3>3a. General graduate profile (all students)</h3>
+<p>Every graduate can understand, use and question AI as a citizen, learner and consumer. This covers how AI works at a conceptual level, using AI tools honestly and effectively, checking AI output, recognizing bias and misinformation, protecting privacy, and judging AI&#39;s effects on society.</p>
+<h3>3b. CTE graduate profile (workforce-ready)</h3>
+<p>For students in Career Technical Education pathways. These graduates can apply AI tools to real workplace tasks in their industry sector, meet professional and ethical standards for AI use on the job, evaluate AI tools for a workplace need, and explain how AI is changing roles in their field.</p>
+<p><strong>First sector: Information and Communication Technologies (ICT) → Digital Technology.</strong> California is updating its CTE Model Curriculum Standards to align with the Advance CTE National Career Clusters, and the ICT sector becomes the <strong>Digital Technology</strong> career cluster. The profile is written for Digital Technology and maps to the current ICT standards in the meantime. When the new Digital Technology standards are adopted, we update the mapping.</p>
+<p>Current ICT pathways for reference: Information Support and Services; Software and Systems Development; Games and Simulation; Networking.</p>
+<p><strong>Lead pathway: the combined Systems + Networking pathway.</strong> The guide is planned for this pathway as it will run starting next school year, since that is when the guide will first be used. (Before the merge, the school ran two pathways: Exploring CS → AP CSP, and AP Networking → AP Cybersecurity.)</p>
+<table>
+<thead>
+<tr>
+<th>Course</th>
+<th>Typical grade</th>
+<th>Window</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AP Computer Science Principles</td>
+<td>9 or 10</td>
+<td>9–10</td>
+</tr>
+<tr>
+<td>AP Networking</td>
+<td>10 or 11</td>
+<td>10–11</td>
+</tr>
+<tr>
+<td>AP Cybersecurity</td>
+<td>11 or 12</td>
+<td>11–12</td>
+</tr>
+</tbody></table>
+<p><strong>Built-in flexibility:</strong> students can take each course in either of two grades. AP students carry a heavy junior year and handle it differently, so the pathway does not assume a fixed grade for any course. This shapes the design:</p>
+<ul>
+<li>AI outcomes for the CTE profile are tied to <strong>courses, not grade levels</strong>.</li>
+<li>CTE learning targets are <strong>self-contained</strong>. They don&#39;t assume any general AI literacy instruction, so the pathway works whether or not students have had it.</li>
+<li>Course outcomes stand on their own, so a student taking AP Networking in grade 10 or 11 gets the same experience.</li>
+</ul>
+<p>The CTE profile&#39;s &quot;I can…&quot; statements are mapped to these three courses, so each course has clear AI outcomes and the sequence builds toward the CTE profile. Exploring CS is kept in view as an on-ramp for the general profile. Other ICT pathways (Information Support and Services, Games and Simulation) may follow later.</p>
+<p>Other CTE sectors may follow in later versions.</p>
+<p>Both profiles are written as clear &quot;I can…&quot; statements. Each statement also gets a plain-language version for families.</p>
+<h2>4. Frameworks and research base</h2>
+<p>The curriculum aligns primarily to <strong>AI4K12&#39;s Five Big Ideas</strong>. Current research and policy also inform it:</p>
+<ul>
+<li><strong>AI4K12 Five Big Ideas</strong> (primary alignment): Perception; Representation &amp; Reasoning; Learning; Natural Interaction; Societal Impact.</li>
+<li><strong>OECD / European Commission AILit Framework</strong> (2026): <em>Empowering Learners for the Age of AI</em>, an international reference for primary and secondary AI literacy.</li>
+<li><strong>UNESCO AI Competency Framework for Students</strong> (2024): 12 competencies across four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) at three levels (Understand, Apply, Create).</li>
+<li><strong>California CTE standards:</strong> current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.</li>
+<li><strong>California context:</strong> AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).</li>
+</ul>
+<p>Each framework claim in the guide cites its source and carries a &quot;last verified&quot; date.</p>
+<p><strong>Living research base.</strong> AI and the research on teaching it change quickly. The frameworks above are a starting point, not a fixed list:</p>
+<ul>
+<li>New research, frameworks or policy that would change an outcome is flagged to the owner and adopted if agreed.</li>
+<li>Sources are re-checked at the start of each phase, and &quot;last verified&quot; dates are updated.</li>
+<li>When research changes an outcome, the change and its source are recorded in the change log.</li>
+</ul>
+<h2>5. Delivery model: both integrated and standalone</h2>
+<ul>
+<li><strong>Integrated:</strong> short AI lessons embedded in ELA, math, science, history–social science and the arts, in every grade.</li>
+<li><strong>Standalone:</strong> dedicated AI units in upper grades, plus pathway-specific modules for CTE.</li>
+</ul>
+<p>The scope and sequence shows, for each milestone, where it is taught (which subject or standalone unit).</p>
+<h2>6. Build order and deliverables</h2>
+<p>The design still runs backward from grade 12, and the build order follows the owner&#39;s teaching load, starting where the guide can be used first.</p>
+<h3>Phase 0 — Foundation and website</h3>
+<p>Before any guide content is built, everything gets a home:</p>
+<ul>
+<li><strong>Website:</strong> every document is published to a public website hosted on Spacefast at <a href="https://ai-ed.omegabluecs.com/">https://ai-ed.omegabluecs.com/</a>.</li>
+<li><strong>Style:</strong> Medium-style article pages (clean, readable, single column) with a left navigation panel that groups pages by phase. On phones, the panel opens from a menu button.</li>
+<li><strong>Single source:</strong> the markdown files in this repo are the source for the site. <code>site/build.mjs</code> turns them into web pages, and <code>site/nav.json</code> sets the order of the left panel. Adding a page means writing markdown and adding one line to <code>nav.json</code>.</li>
+</ul>
+<h3>Phase 1 — CTE pathway AI guide (first priority)</h3>
+<p>The AI guide for the combined Digital Technology pathway: AP CSP → AP Networking → AP Cybersecurity.</p>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CTE graduate profile</td>
+<td><code>curriculum/cte/graduate-profile-cte.md</code></td>
+</tr>
+<tr>
+<td>AI outcomes per course (AP CSP, AP Networking, AP Cybersecurity)</td>
+<td><code>curriculum/cte/</code></td>
+</tr>
+<tr>
+<td>Pathway scope and sequence</td>
+<td><code>curriculum/cte/scope-and-sequence.md</code></td>
+</tr>
+</tbody></table>
+<h3>Phase 2 — High school AI education (second priority)</h3>
+<p>AI literacy for all 9–12 students, with math as the first subject for integrated lessons.</p>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>General graduate profile</td>
+<td><code>curriculum/graduate-profile-general.md</code></td>
+</tr>
+<tr>
+<td>Grade 9–12 milestones</td>
+<td><code>curriculum/milestones.md</code></td>
+</tr>
+<tr>
+<td>Integrated AI lessons in high school math</td>
+<td><code>curriculum/9-12/math/</code></td>
+</tr>
+</tbody></table>
+<h3>Phase 3 — Grades 8 down to TK</h3>
+<p>Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets milestones and a scope and sequence that lead into the band above.</p>
+<h3>Built alongside every phase</h3>
+<p>These are produced with each phase, not saved for the end:</p>
+<ul>
+<li><strong>Rationale:</strong> why each outcome is included, with citations to research and policy.</li>
+<li><strong>Rubrics:</strong> for assessing each outcome. They live in <code>resources/rubrics/</code>.</li>
+<li><strong>Stakeholder documents:</strong> an administrator approval brief first, then short, cited documents for administrators, families and students. They explain what is being taught, why, and how AI is used safely. They live in <code>resources/stakeholders/</code>.</li>
+<li><strong>Glossary:</strong> <code>resources/glossary.md</code>, grown as terms are introduced.</li>
+</ul>
+<p><strong>Not in scope for now:</strong> teacher PD materials.</p>
+<h2>7. Accessibility for all stakeholders</h2>
+<p><strong>First audience: the CTE administrator.</strong> She approves the guide before it is adopted, so each phase starts with an administrator-facing approval brief: what is being taught, why (with citations), how it is assessed, and how student safety and privacy are protected. Documents for teachers, students and families follow.</p>
+<ul>
+<li>Plain language first; technical terms link to the glossary.</li>
+<li>Each major document opens with a short &quot;What this means for…&quot; summary for students, families and administrators.</li>
+<li>Works in print, on phones and with screen readers.</li>
+<li>Translation-ready (simple sentences, no idioms); Spanish is a likely first translation.</li>
+<li><strong>Open source:</strong> the guide is public and released under the MIT License (see <code>LICENSE</code>), so any school can use and adapt it.</li>
+</ul>
+<h2>8. Success criteria for v1</h2>
+<ul>
+<li>A parent can read the general graduate profile and understand what their child will learn.</li>
+<li>A teacher can find their grade and see what students should already know, what to teach now, and what comes next.</li>
+<li>Every grade 12 outcome traces back to TK–2 foundations in the scope and sequence (once Phase 3 is complete).</li>
+<li>Every outcome has a written rationale with citations and a rubric.</li>
+<li>Every outcome maps to at least one AI4K12 Big Idea.</li>
+</ul>
+<h2>9. Open questions</h2>
+<p>None right now.</p>
+<h3>Resolved</h3>
+<ul>
+<li><strong>Research base:</strong> start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)</li>
+<li><strong>Audience priority:</strong> the CTE administrator comes first, since she approves adoption. (2026-12-05)</li>
+<li><strong>Sharing and licensing:</strong> fully open source and public, under the MIT License. (2026-12-05)</li>
+<li><strong>TK or K?</strong> The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)</li>
+<li><strong>First CTE sector:</strong> ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)</li>
+<li><strong>Lead pathway:</strong> the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)</li>
+<li><strong>Website:</strong> Phase 0 publishes everything to a Spacefast-hosted site with Medium-style articles and a left nav, live at ai-ed.omegabluecs.com. (2026-12-05)</li>
+<li><strong>CTE independence:</strong> CTE learning targets are a separate track from the general guide, so Phase 1 (CTE) goes first without waiting for the general profile. (2026-12-05)</li>
+<li><strong>Build order:</strong> Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)</li>
+<li><strong>Course grade windows:</strong> AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)</li>
+</ul>
+<h2>10. Change log</h2>
+<ul>
+<li>2026-12-05 — v0.1 initial draft from kickoff conversation.</li>
+<li>2026-12-05 — v0.2 guide starts at TK; first CTE profile targets ICT → Digital Technology.</li>
+<li>2026-12-05 — v0.3 CTE profile leads with the combined AP CSP → AP Networking → AP Cybersecurity pathway.</li>
+<li>2026-12-05 — v0.4 planned for next year&#39;s combined pathway; flexible two-grade window per course.</li>
+<li>2026-12-05 — v0.5 phased build order; rationale, rubrics and stakeholder docs now in scope.</li>
+<li>2026-12-05 — v0.6 CTE profile is a self-contained track, separate from the general profile.</li>
+<li>2026-12-05 — v0.7 resolved open questions: living research base, admin-first audience, MIT License.</li>
+<li>2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.</li>
+</ul>
+</div>
+  </article>
+  <nav class="pager" aria-label="Previous and next page"><a class="prev" href="/cte/"><span>Previous</span>Pathway overview</a><span></span></nav>
+  <footer class="page-foot">
+    <a href="https://github.com/k0b41t/ai-edu/blob/main/SPEC.md">View or edit this page on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
