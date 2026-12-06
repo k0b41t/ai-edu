@@ -1,20 +1,20 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.1 — under review
+**Status:** Draft v0.2 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
 
-Build a vertically aligned K–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from kindergarten through graduation.
+Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.
 
 The guide must be readable and useful to **every stakeholder**: teachers, administrators, students, parents and families, and community/industry partners.
 
-## 2. Design approach: backward design (12 → K)
+## 2. Design approach: backward design (12 → TK)
 
 We start at graduation and plan backward:
 
 1. **Define the graduate.** What does an AI-literate graduate know, do and value at the end of grade 12?
-2. **Set band milestones.** What must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?
+2. **Set band milestones.** Working down from grade 12: what must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?
 3. **Map the progression.** Lay out a scope and sequence showing how each strand develops band by band.
 4. **Then write units.** Lessons are written only after the profiles and scope are agreed (a later phase).
 
@@ -22,7 +22,7 @@ We start at graduation and plan backward:
 
 | Band | Grades | Emphasis |
 |---|---|---|
-| Early | K–2 | Unplugged, play-based. Noticing AI, patterns, people vs. machines |
+| Early | TK–2 | Unplugged, play-based. Noticing AI, patterns, people vs. machines |
 | Elementary | 3–5 | Simple data and rules, how machines "learn", fairness basics |
 | Middle | 6–8 | Training data, bias, building simple models, media and deepfakes |
 | High | 9–12 | How modern AI works, responsible use, designing AI solutions, careers |
@@ -39,6 +39,12 @@ Every graduate can understand, use and question AI as a citizen, learner and con
 
 Builds on the general profile for students in Career Technical Education pathways. These graduates can also apply AI tools to real workplace tasks in their industry sector, meet professional and ethical standards for AI use on the job, evaluate AI tools for a workplace need, and explain how AI is changing roles in their field.
 
+**First sector: Information and Communication Technologies (ICT) → Digital Technology.** California is updating its CTE Model Curriculum Standards to align with the Advance CTE National Career Clusters, and the ICT sector becomes the **Digital Technology** career cluster. The profile is written for Digital Technology and maps to the current ICT standards in the meantime. When the new Digital Technology standards are adopted, we update the mapping.
+
+Current ICT pathways for reference: Information Support and Services; Software and Systems Development; Games and Simulation; Networking.
+
+Other CTE sectors may follow in later versions.
+
 Both profiles are written as clear "I can…" statements. Each statement also gets a plain-language version for families.
 
 ## 4. Frameworks and research base
@@ -48,6 +54,7 @@ The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research
 - **AI4K12 Five Big Ideas** (primary alignment): Perception; Representation & Reasoning; Learning; Natural Interaction; Societal Impact.
 - **OECD / European Commission AILit Framework** (2026): *Empowering Learners for the Age of AI*, an international reference for primary and secondary AI literacy.
 - **UNESCO AI Competency Framework for Students** (2024): 12 competencies across four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) at three levels (Understand, Apply, Create).
+- **California CTE standards:** current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.
 - **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
 
 Each framework claim in the guide cites its source and carries a "last verified" date.
@@ -83,18 +90,23 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 - A parent can read the general graduate profile and understand what their child will learn.
 - A teacher can find their grade and see what students should already know, what to teach now, and what comes next.
-- Every grade 12 outcome traces back to K–2 foundations in the scope and sequence.
+- Every grade 12 outcome traces back to TK–2 foundations in the scope and sequence.
 - Every outcome maps to at least one AI4K12 Big Idea.
 
 ## 9. Open questions
 
-1. **TK or K?** California includes transitional kindergarten. Should the guide start at TK?
-2. **CTE sectors:** which CTE pathways should the CTE profile target first? All of California's industry sectors, or your school's pathways?
-3. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
-4. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
-5. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
-6. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+1. **ICT pathways:** should the CTE profile cover all ICT/Digital Technology pathways equally, or lead with specific ones (e.g., Networking, Software and Systems Development)?
+2. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
+3. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
+4. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
+5. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+
+### Resolved
+
+- **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
+- **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
 
 ## 10. Change log
 
 - 2026-12-05 — v0.1 initial draft from kickoff conversation.
+- 2026-12-05 — v0.2 guide starts at TK; first CTE profile targets ICT → Digital Technology.

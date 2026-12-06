@@ -4,7 +4,7 @@ This file sets how Claude and the project owner work together on this repo. Clau
 
 ## Project in one line
 
-A comprehensive K–12 curriculum guide for teaching AI at every grade level. The objectives, scope and deliverables live in `SPEC.md`. If `SPEC.md` and this file disagree on *what* to build, `SPEC.md` wins. On *how* we work, this file wins.
+A comprehensive TK–12 curriculum guide for teaching AI at every grade level. The objectives, scope and deliverables live in `SPEC.md`. If `SPEC.md` and this file disagree on *what* to build, `SPEC.md` wins. On *how* we work, this file wins.
 
 ## Roles
 
@@ -22,7 +22,7 @@ A comprehensive K–12 curriculum guide for teaching AI at every grade level. Th
 
 ## Content standards
 
-- **Age-appropriate.** Language, examples and activities match the grade band (K–2, 3–5, 6–8, 9–12). Younger bands emphasize unplugged, play-based activities.
+- **Age-appropriate.** Language, examples and activities match the grade band (TK–2, 3–5, 6–8, 9–12). Younger bands emphasize unplugged, play-based activities.
 - **Accurate and current.** Claims about AI capabilities, tools, laws or policies are checked against sources and cited. Dated facts carry a "last verified" date.
 - **Tool-neutral.** Teach concepts, not products. When a specific tool is used, note a free or offline alternative.
 - **Safe and private by design.** No activity requires students to create accounts, share personal data, or use tools outside their district's policy. Note age requirements (e.g., COPPA, under-13) wherever a tool is mentioned.
@@ -38,7 +38,7 @@ A comprehensive K–12 curriculum guide for teaching AI at every grade level. Th
 ├── SPEC.md            # objectives, scope, deliverables
 ├── README.md          # overview for teachers
 ├── curriculum/
-│   ├── k-2/
+│   ├── tk-2/
 │   ├── 3-5/
 │   ├── 6-8/
 │   └── 9-12/
