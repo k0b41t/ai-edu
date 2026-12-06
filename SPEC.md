@@ -162,10 +162,10 @@ These are produced with each phase, not saved for the end:
 ## 9. Open questions
 
 1. **Course curriculum overhaul (for Phase 1 to settle first):** the three course repos will receive new lesson plans and projects. Is that overhaul part of Phase 1, or its own phase after the AI targets are set? And what goes in each course repo versus `ai-edu`?
-2. **Auto-deploy:** connect `k0b41t/ai-edu` to the Spacefast Space in the Spacefast dashboard (needs the owner's signed-in session). Until then, Claude publishes by hand using the steps in `CLAUDE.md`.
 
 ### Resolved
 
+- **Auto-deploy:** the Spacefast Space is connected to `k0b41t/ai-edu`; every push to `main` publishes `site/dist/`. (2026-12-05)
 - **Phase 1 order:** outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)
 - **Working in phases:** each phase runs in its own chat and ends with a handoff (see `CLAUDE.md`). (2026-12-05)
 - **Research base:** start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)
