@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 3 · Calling an AI · AI Education</title>
+<meta name="description" content="An open-source, vertically aligned TK–12 curriculum guide for teaching artificial intelligence.">
+<meta property="og:title" content="Lab 3 · Calling an AI">
+<meta property="og:description" content="An open-source, vertically aligned TK–12 curriculum guide for teaching artificial intelligence.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0f1020">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ai-ed.omegabluecs.com/logo-512.png">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|space-grotesk:500,700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body class="page-ap-csp-course/units/03-lists-and-procedures/labs/lab-03-calling-an-ai">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="menu" type="button" aria-expanded="false" aria-controls="sidebar">
+    <span class="bars" aria-hidden="true"></span><span class="sr">Menu</span>
+  </button>
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">AI Education</a>
+</header>
+<aside id="sidebar" class="sidebar">
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36"><span>AI Education</span><small>A TK–12 guide to teaching AI</small></a>
+  <nav aria-label="Guide"><div class="nav-section"><h2>Start here</h2><ul><li><a href="/">Welcome</a></li><li><a href="/roadmap/">Roadmap</a></li></ul></div><div class="nav-section"><h2>Phase 1 · CTE Pathway</h2><ul><li><a href="/cte/">Pathway overview</a></li><li><a href="/cte-admin-brief/">Administrator brief</a></li><li><a href="/cte-graduate-profile/">Graduate profile</a></li><li><a href="/cte-ap-csp/">AP CSP targets</a></li><li><a href="/cte-ap-networking/">AP Networking targets</a></li><li><a href="/cte-ap-cybersecurity/">AP Cybersecurity targets</a></li><li><a href="/cte-scope-and-sequence/">Scope and sequence</a></li><li><a href="/cte-ai-tool-access/">AI tool access</a></li><li><a href="/cte-rationale/">Rationale</a></li></ul></div><div class="nav-section"><h2>Phase 1B · AP CSP Course (draft)</h2><ul><li><a href="/ap-csp-course/">Course overview</a></li><li><a href="/ap-csp-course/course-guide/ai-in-this-course/">AI in This Course</a></li><li><a href="/ap-csp-course/course-guide/cb-resources/">College Board Resources</a></li><li><a href="/ap-csp-course/course-guide/pacing/">Pacing — AP CSP, 2027–28</a></li><li><a href="/ap-csp-course/course-guide/standards-map/">Standards Map</a></li><li><a href="/ap-csp-course/units/01-purposeful-apps/">Unit 1 · Creating Purposeful Apps and Programs</a></li><li><a href="/ap-csp-course/units/02-selection-and-iteration/">Unit 2 · Building Solutions Using Selection and Iteration</a></li><li><a href="/ap-csp-course/units/03-lists-and-procedures/" aria-current="page">Unit 3 · Developing with Abstraction Using Lists and Procedures</a></li><li><a href="/ap-csp-course/projects/ai-create-project/">AI Create Project</a></li></ul></div><div class="nav-section"><h2>Resources</h2><ul><li><a href="/glossary/">Glossary</a></li><li><a href="/sources/">Source library</a></li><li><a href="/rubrics-ap-csp/">Rubrics: AP CSP</a></li><li><a href="/rubrics-ap-networking/">Rubrics: AP Networking</a></li><li><a href="/rubrics-ap-cybersecurity/">Rubrics: AP Cybersecurity</a></li></ul></div><div class="nav-section"><h2>About the project</h2><ul><li><a href="/spec/">Project spec</a></li></ul></div></nav>
+  <p class="side-foot"><a href="https://github.com/k0b41t/ai-edu">Source on GitHub</a> · MIT License</p>
+</aside>
+<div class="scrim" hidden></div>
+<main id="main">
+  <article>
+    <p class="kicker">Phase 1B · AP CSP Course (draft)</p>
+    <h1>Lab 3 · Calling an AI</h1>
+    
+    <p class="meta">3 min read</p>
+    <p class="draft-note">Draft for review. This page is published from the <a href="https://github.com/k0b41t/apcsp-course-repo">course repository</a>, which is the source of truth.</p>
+    <div class="prose"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Unit</strong></td>
+<td>3 · Developing with Abstraction Using Lists and Procedures</td>
+</tr>
+<tr>
+<td><strong>Duration</strong></td>
+<td>3 periods (after Lesson 3.5)</td>
+</tr>
+<tr>
+<td><strong>CB topics / practices</strong></td>
+<td>3.2, 3.3; practices 2.C, 3.F, 4.B, 4.C</td>
+</tr>
+<tr>
+<td><strong>AI targets</strong></td>
+<td><a href="https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb">CSP-6</a> introduced (<a href="https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-6--build-an-ai-application">rubric</a>); <a href="https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb">CSP-5</a> applied</td>
+</tr>
+<tr>
+<td><strong>AI type</strong></td>
+<td>Chat assistant or local model, reached through the classroom <a href="/ap-csp-course/units/03-lists-and-procedures/labs/classroom-ai-module/"><code>ask_ai()</code> procedure</a></td>
+</tr>
+<tr>
+<td><strong>No-AI alternative</strong></td>
+<td>Use the mock <code>ask_ai()</code>, which returns saved replies. Every step of the lab works the same way.</td>
+</tr>
+<tr>
+<td><strong>College Board AI lab</strong></td>
+<td>If an AP Classroom AI lab covers building with an AI service, use it alongside this lab or in its place</td>
+</tr>
+</tbody></table>
+<h2 id="goal">Goal</h2>
+<p>Students build a tiny AI app, a &quot;study tip helper&quot;, around the classroom <code>ask_ai()</code> procedure. They learn the parts of an AI application: the user&#39;s input, the builder&#39;s instructions, the model&#39;s reply, and the builder&#39;s checks on input and output.</p>
+<h2 id="safeguards">Safeguards</h2>
+<ul>
+<li><strong>Data rules:</strong> the app must not ask for or send personal information. Students add an input check that blocks obvious personal details before anything reaches the AI.</li>
+<li><strong>Output checks:</strong> the app checks the AI&#39;s reply before showing it. The person who builds an app is responsible for what it shows users.</li>
+<li><strong>If the AI produces something harmful or upsetting:</strong> stop, don&#39;t share it, and tell the teacher. Save the prompt for the teacher (not the output) so the check can be improved.</li>
+<li>Testing happens with classmates in class only, not with outside users, until the AI Create Project review.</li>
+</ul>
+<h2 id="setup-teacher">Setup (teacher)</h2>
+<ul>
+<li>Put <code>classroom_ai.py</code> (mock or live; see the <a href="/ap-csp-course/units/03-lists-and-procedures/labs/classroom-ai-module/">module page</a>) in the class starter folder.</li>
+<li>Decide whether today runs live or mock. Mock is fine for the whole lab.</li>
+</ul>
+<h2 id="steps-student">Steps (student)</h2>
+<p><strong>Day 1 · Read the API and call it</strong></p>
+<ol>
+<li>Read the docstring in <code>classroom_ai.py</code>. Write down <code>ask_ai</code>&#39;s inputs, its output and its side effects.</li>
+<li>Call <code>ask_ai()</code> with three study questions, 3 times each. Record the replies. Are they the same each time? (Lesson 1.4.)</li>
+<li>Call it with the same math question 5 times. Is every answer correct? What would your app need to do about that?</li>
+</ol>
+<p><strong>Day 2 · Build the helper</strong></p>
+<ol start="4">
+<li>Write <code>instructions</code> for your app: what it should help with, how long replies should be, and what it should refuse.</li>
+<li>Write <code>get_question()</code>, which asks the user for a study question and loops until the input isn&#39;t empty.</li>
+<li>Write <code>is_safe_to_send(text)</code>, which returns <code>False</code> if the text seems to contain personal information. Start with simple checks (an <code>@</code> sign, a string of 7 or more digits, the words &quot;my address&quot; or &quot;my phone&quot;), and add more checks of your own.</li>
+<li>Write <code>check_reply(reply)</code>, which returns a cleaned reply or a safe fallback message. For example, if the reply is empty, longer than your limit, or off-topic.</li>
+<li>Put it together in <code>main()</code>, using procedures from Lessons 3.3 and 3.4.</li>
+</ol>
+<p><strong>Day 3 · Test it</strong></p>
+<ol start="9">
+<li>Write a test log with at least 8 tests: typical questions; empty input; input with made-up personal details (it should be blocked); off-topic requests; and a request that tries to get the app to ignore its instructions.</li>
+<li>Fix what fails and retest. Credit any AI help and update your AI-use log.</li>
+</ol>
+<h2 id="starter-shape">Starter shape</h2>
+<pre><code class="language-python">from classroom_ai import ask_ai
+
+INSTRUCTIONS = &quot;You are a study-tip helper for high school students. Answer in one or two sentences. Only give study tips.&quot;
+
+def is_safe_to_send(text):
+    # TODO: return False if text seems to contain personal information
+    return True
+
+def check_reply(reply):
+    # TODO: return a safe fallback if the reply is empty, too long or off-topic
+    return reply
+
+def main():
+    question = input(&quot;What do you need a study tip for? &quot;)
+    if not is_safe_to_send(question):
+        print(&quot;Please don&#39;t include personal information. Try again without it.&quot;)
+        return
+    print(check_reply(ask_ai(question, INSTRUCTIONS)))
+
+main()
+</code></pre>
+<h2 id="record">Record</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Input</th>
+<th>Expected behavior</th>
+<th>What happened</th>
+<th>Fixed?</th>
+</tr>
+</thead>
+</table>
+<h2 id="debrief-questions">Debrief questions</h2>
+<ol>
+<li>Which part of your app does the AI control, and which parts do <em>you</em> control?</li>
+<li>Why can&#39;t you rely on the <code>instructions</code> alone to keep the app safe?</li>
+<li>If the teacher switched <code>ask_ai()</code> from mock to live, what in your code would change? Why?</li>
+</ol>
+<h2 id="assessment">Assessment</h2>
+<p>The test log and the debrief answers are formative evidence for CSP-6, which is assessed in the AI Create Project. The input check is CSP-5 evidence.</p>
+</div>
+  </article>
+  <nav class="pager" aria-label="Previous and next page"><a class="prev" href="/ap-csp-course/units/03-lists-and-procedures/labs/classroom-ai-module/"><span>Previous</span>The Classroom AI Module (`classroom_ai.py`)</a><a class="next" href="/ap-csp-course/units/03-lists-and-procedures/lesson-01-lists/"><span>Next</span>Lesson 3.1 · Lists</a></nav>
+  <footer class="page-foot">
+    <a href="https://github.com/k0b41t/apcsp-course-repo/blob/main/units/03-lists-and-procedures/labs/lab-03-calling-an-ai.md">View or edit this page on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
