@@ -29,7 +29,7 @@ def get(url, timeout=120):
 
 def snapshot(url):
     try:
-        get("https://web.archive.org/save/" + url, timeout=180)
+        get("https://web.archive.org/save/" + url, timeout=90)
     except Exception as e:  # a failed save can still leave an older snapshot
         print("  save failed:", e)
     time.sleep(5)
@@ -73,6 +73,7 @@ def main():
             if snap:
                 entry.update(snapshot=snap, snapshotChecked=today)
         lock[sid] = entry
+        LOCK.write_text(json.dumps(lock, indent=2) + "\n")  # save progress after each source
     LOCK.write_text(json.dumps(lock, indent=2) + "\n")
     write_readme(sources, lock)
 
