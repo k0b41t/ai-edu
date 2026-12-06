@@ -96,7 +96,8 @@ function rewriteLinks(html, sourcePath) {
     const course = target.match(/^courses\/([^/]+)\/(.*)$/);
     if (course) {
       const c = (nav.courses || []).find((x) => x.slug === course[1]);
-      return `href="https://github.com/${c.repo}/blob/main/${course[2]}${hash}"`;
+      if (c) return `href="https://github.com/${c.repo}/blob/main/${course[2]}${hash}"`;
+      console.warn(`Broken link in ${sourcePath}: ${href}`);
     }
     return `href="${nav.repoUrl}/blob/main/${target}${hash}"`;
   });
