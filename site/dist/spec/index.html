@@ -37,8 +37,8 @@
     <p class="kicker">About the project</p>
     <h1>Project Specification</h1>
     <p class="subtitle">The goals, scope and decisions behind this guide.</p>
-    <p class="meta">9 min read</p>
-    <div class="prose"><p><strong>Status:</strong> v0.9 — Phase 0 complete; Phase 1 next
+    <p class="meta">10 min read</p>
+    <div class="prose"><p><strong>Status:</strong> v0.10 — Phase 1 in progress
 <strong>Last updated:</strong> 2026-12-05</p>
 <h2>1. Purpose</h2>
 <p>Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.</p>
@@ -158,7 +158,7 @@
 <h3>Phase 1 — CTE pathway AI guide (first priority)</h3>
 <p>The AI guide for the combined Digital Technology pathway: AP CSP → AP Networking → AP Cybersecurity.</p>
 <p><strong>Order of work:</strong> (1) outline the CTE graduate profile and per-course AI targets for the owner to review, (2) write them in full with rationale and rubrics, (3) write the administrator approval brief that summarizes them.</p>
-<p><strong>Course repositories:</strong> the owner&#39;s course repos (<code>k0b41t/apcsp-course-repo</code>, <code>k0b41t/apnet-course-repo</code>, <code>k0b41t/apsec-course-repo</code>) are available to Claude. They will hold new lesson plans and projects as the three course curriculums are overhauled. This repo (<code>ai-edu</code>) holds the guide itself.</p>
+<p><strong>Course repositories:</strong> the owner&#39;s course repos (<code>k0b41t/apcsp-course-repo</code>, <code>k0b41t/apnet-course-repo</code>, <code>k0b41t/apsec-course-repo</code>) are available to Claude. Phase 1 sets the AI targets only; the courses themselves are overhauled in Phase 1B. <strong>What vs. how:</strong> this repo (<code>ai-edu</code>) holds what is taught, why and how it is assessed (profile, targets, rationale, rubrics, scope and sequence). The course repos hold how it is taught.</p>
 <table>
 <thead>
 <tr>
@@ -179,6 +179,33 @@
 <td><code>curriculum/cte/scope-and-sequence.md</code></td>
 </tr>
 </tbody></table>
+<h3>Phase 1B — Course curriculum overhaul</h3>
+<p>Runs right after Phase 1, once the AI targets and rubrics are approved. Each course repo gets a <strong>full course overhaul</strong>: every unit, AI and non-AI, with the Phase 1 AI targets woven in.</p>
+<table>
+<thead>
+<tr>
+<th>Repo</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ai-edu</code></td>
+<td>What is taught, why and how it is assessed: CTE profile, course targets, rationale, rubrics, scope and sequence</td>
+</tr>
+<tr>
+<td><code>k0b41t/apcsp-course-repo</code></td>
+<td>The full AP CSP course: units, lessons, labs, projects, handouts</td>
+</tr>
+<tr>
+<td><code>k0b41t/apnet-course-repo</code></td>
+<td>The full AP Networking course</td>
+</tr>
+<tr>
+<td><code>k0b41t/apsec-course-repo</code></td>
+<td>The full AP Cybersecurity course</td>
+</tr>
+</tbody></table>
+<p>Lessons in the course repos tag the AI target IDs they teach and link back to the target and rubric in <code>ai-edu</code>, rather than copying them.</p>
 <h3>Phase 2 — High school AI education (second priority)</h3>
 <p>AI literacy for all 9–12 students, with math as the first subject for integrated lessons.</p>
 <table>
@@ -230,11 +257,10 @@
 <li>Every outcome maps to at least one AI4K12 Big Idea.</li>
 </ul>
 <h2>9. Open questions</h2>
-<ol>
-<li><strong>Course curriculum overhaul (for Phase 1 to settle first):</strong> the three course repos will receive new lesson plans and projects. Is that overhaul part of Phase 1, or its own phase after the AI targets are set? And what goes in each course repo versus <code>ai-edu</code>?</li>
-</ol>
+<p><em>None right now.</em></p>
 <h3>Resolved</h3>
 <ul>
+<li><strong>Course curriculum overhaul:</strong> its own phase (Phase 1B), right after Phase 1. Each course repo holds the whole course, AI and non-AI. <code>ai-edu</code> holds what, why and how assessed; course repos hold how taught, linking back by target ID. (2026-12-05)</li>
 <li><strong>Auto-deploy:</strong> the Spacefast Space is connected to <code>k0b41t/ai-edu</code>; every push to <code>main</code> publishes <code>site/dist/</code>. (2026-12-05)</li>
 <li><strong>Phase 1 order:</strong> outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)</li>
 <li><strong>Working in phases:</strong> each phase runs in its own chat and ends with a handoff (see <code>CLAUDE.md</code>). (2026-12-05)</li>
@@ -260,6 +286,7 @@
 <li>2026-12-05 — v0.7 resolved open questions: living research base, admin-first audience, MIT License.</li>
 <li>2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.</li>
 <li>2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.</li>
+<li>2026-12-05 — v0.10 Phase 1 started. Settled open question 1: course overhaul is Phase 1B (whole course per repo); what-vs-how split between <code>ai-edu</code> and course repos.</li>
 </ul>
 </div>
   </article>

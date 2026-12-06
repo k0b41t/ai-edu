@@ -13,7 +13,7 @@ Completed December 5, 2026.
 - This website, live at ai-ed.omegabluecs.com
 - Site design and logo
 
-## Phase 1 — CTE pathway AI guide (up next)
+## Phase 1 — CTE pathway AI guide (in progress)
 
 AI learning targets for the combined Digital Technology pathway, planned for the next school year:
 
@@ -29,6 +29,10 @@ Planned pieces, in order:
 2. Pathway scope and sequence
 3. Rationale with citations, and rubrics
 4. Administrator approval brief summarizing all of the above
+
+## Phase 1B — Course curriculum overhaul
+
+After the Phase 1 targets are approved, each of the three courses is rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
 
 ## Phase 2 — High school AI education
 
