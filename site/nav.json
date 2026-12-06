@@ -1,0 +1,33 @@
+{
+  "siteTitle": "AI Education",
+  "siteTagline": "A TK–12 guide to teaching AI",
+  "siteDescription": "An open-source, vertically aligned TK–12 curriculum guide for teaching artificial intelligence.",
+  "repoUrl": "https://github.com/k0b41t/ai-edu",
+  "sections": [
+    {
+      "title": "Start here",
+      "pages": [
+        { "slug": "index", "source": "site/pages/home.md", "navTitle": "Welcome" },
+        { "slug": "roadmap", "source": "site/pages/roadmap.md", "navTitle": "Roadmap" }
+      ]
+    },
+    {
+      "title": "Phase 1 · CTE Pathway",
+      "pages": [
+        { "slug": "cte", "source": "curriculum/cte/overview.md", "navTitle": "Pathway overview" }
+      ]
+    },
+    {
+      "title": "About the project",
+      "pages": [
+        {
+          "slug": "spec",
+          "source": "SPEC.md",
+          "title": "Project Specification",
+          "navTitle": "Project spec",
+          "subtitle": "The goals, scope and decisions behind this guide."
+        }
+      ]
+    }
+  ]
+}

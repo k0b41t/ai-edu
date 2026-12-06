@@ -45,12 +45,14 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 │   ├── 6-8/
 │   └── 9-12/
 ├── resources/         # glossary, rubrics/, stakeholders/, templates
+├── site/              # website build: build.mjs, nav.json, pages/, assets/
 └── archive/           # superseded material
 ```
 
 - Markdown for all curriculum content. File names are lowercase-with-hyphens.
 - Each unit file opens with: grade band, duration, learning objectives, materials, standards alignment.
 - A shared `resources/glossary.md` defines AI terms once; units link to it rather than redefining.
+- Every page on the website is a markdown file in this repo. Markdown files can start with front matter (`title`, `subtitle`, `updated`). New pages get a line in `site/nav.json`; run `node site/build.mjs` to build the site into `site/dist/`.
 
 ## Communication
 

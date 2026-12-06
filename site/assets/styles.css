@@ -1,0 +1,110 @@
+/* AI Education site — Medium-style reading layout with a left nav panel. */
+:root {
+  --bg: #ffffff;
+  --text: #242424;
+  --muted: #6b6b6b;
+  --rule: #e6e6e6;
+  --panel: #f7f8fa;
+  --accent: #1d4ed8;
+  --accent-soft: #e8eefc;
+  --code-bg: #f2f2f2;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --side: 280px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121417; --text: #e6e6e6; --muted: #a0a4ab; --rule: #2a2e35;
+    --panel: #181b20; --accent: #8fb0ff; --accent-soft: #1f2a44; --code-bg: #1f232a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); }
+a { color: var(--accent); }
+.sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip:focus { position: fixed; top: 8px; left: 8px; z-index: 50; background: var(--bg); padding: 8px 12px; border: 2px solid var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Left panel */
+.sidebar {
+  position: fixed; inset: 0 auto 0 0; width: var(--side); overflow-y: auto;
+  background: var(--panel); border-right: 1px solid var(--rule); padding: 28px 20px 24px;
+  display: flex; flex-direction: column;
+}
+.sidebar .brand { display: block; font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; margin-bottom: 28px; }
+.sidebar .brand small { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); margin-top: 4px; }
+.nav-section { margin-bottom: 22px; }
+.nav-section h2 { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px 10px; }
+.nav-section ul { list-style: none; margin: 0; padding: 0; }
+.nav-section a {
+  display: block; padding: 7px 10px; border-radius: 6px; color: var(--text);
+  text-decoration: none; font-size: .93rem; line-height: 1.35;
+}
+.nav-section a:hover { background: var(--accent-soft); }
+.nav-section a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.side-foot { margin-top: auto; font-size: .78rem; color: var(--muted); padding: 0 10px; }
+.side-foot a { color: var(--muted); }
+
+/* Top bar (small screens only) */
+.topbar { display: none; }
+
+/* Article */
+main { margin-left: var(--side); padding: 64px 24px 48px; }
+article, .pager, .page-foot { max-width: 680px; margin-left: auto; margin-right: auto; }
+.kicker { font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 12px; }
+h1 { font-family: var(--sans); font-size: clamp(2rem, 4.5vw, 2.6rem); line-height: 1.15; letter-spacing: -.02em; margin: 0 0 12px; }
+.subtitle { font-size: 1.3rem; line-height: 1.4; color: var(--muted); margin: 0 0 18px; }
+.meta { font-size: .88rem; color: var(--muted); margin: 0 0 36px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+
+.prose { font-family: var(--serif); font-size: 1.25rem; line-height: 1.6; }
+.prose > * + * { margin-top: 1.4em; }
+.prose p, .prose ul, .prose ol, .prose blockquote, .prose table { margin-bottom: 0; }
+.prose h2, .prose h3, .prose h4 { font-family: var(--sans); line-height: 1.25; letter-spacing: -.01em; margin-bottom: 0; }
+.prose h2 { font-size: 1.6rem; margin-top: 2em; }
+.prose h3 { font-size: 1.25rem; margin-top: 1.6em; }
+.prose h4 { font-size: 1.05rem; margin-top: 1.4em; }
+.prose li + li { margin-top: .4em; }
+.prose blockquote { border-left: 3px solid var(--text); margin-left: 0; padding-left: 20px; font-style: italic; }
+.prose code { font-family: var(--mono); font-size: .85em; background: var(--code-bg); padding: 2px 5px; border-radius: 4px; }
+.prose pre { background: var(--code-bg); padding: 16px; border-radius: 6px; overflow-x: auto; font-size: .8em; line-height: 1.5; }
+.prose pre code { background: none; padding: 0; }
+.prose hr { border: 0; text-align: center; margin: 2.4em 0; }
+.prose hr::before { content: "···"; letter-spacing: .6em; color: var(--muted); }
+.prose table { display: block; overflow-x: auto; border-collapse: collapse; font-family: var(--sans); font-size: .95rem; line-height: 1.45; }
+.prose th, .prose td { border-bottom: 1px solid var(--rule); padding: 10px 14px 10px 0; text-align: left; vertical-align: top; }
+.prose th { font-weight: 600; }
+.prose img { max-width: 100%; height: auto; }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.pager a { display: block; padding: 14px 16px; border: 1px solid var(--rule); border-radius: 8px; text-decoration: none; color: var(--text); font-weight: 600; }
+.pager a:hover { border-color: var(--accent); }
+.pager a span { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); margin-bottom: 4px; }
+.pager .next { text-align: right; grid-column: 2; }
+.page-foot { margin-top: 32px; font-size: .85rem; }
+.page-foot a { color: var(--muted); }
+
+/* Small screens: the left panel slides in from a menu button. */
+@media (max-width: 900px) {
+  .topbar {
+    display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 20;
+    background: var(--bg); border-bottom: 1px solid var(--rule); padding: 10px 16px;
+  }
+  .topbar .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+  .menu { width: 40px; height: 40px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); display: grid; place-items: center; cursor: pointer; }
+  .bars, .bars::before, .bars::after { display: block; width: 18px; height: 2px; background: var(--text); content: ""; position: relative; }
+  .bars::before { position: absolute; top: -6px; } .bars::after { position: absolute; top: 6px; }
+  .sidebar { z-index: 40; transform: translateX(-100%); transition: transform .2s ease; box-shadow: none; }
+  body.nav-open .sidebar { transform: none; box-shadow: 0 0 40px rgba(0,0,0,.25); }
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 30; }
+  main { margin-left: 0; padding: 32px 20px 40px; }
+  .prose { font-size: 1.12rem; }
+  .subtitle { font-size: 1.15rem; }
+}
+@media (prefers-reduced-motion: reduce) { .sidebar { transition: none; } }
+@media print {
+  .sidebar, .topbar, .pager, .page-foot, .scrim { display: none !important; }
+  main { margin: 0; padding: 0; }
+  .prose { font-size: 12pt; }
+}
