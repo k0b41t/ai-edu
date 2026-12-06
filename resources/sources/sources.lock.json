@@ -1,0 +1,96 @@
+{
+  "ai4k12-big-ideas": {
+    "snapshot": "http://web.archive.org/web/20261206065016/https://ai4k12.org/",
+    "snapshotChecked": "2026-12-06"
+  },
+  "ai4k12-progression-charts": {
+    "snapshot": "http://web.archive.org/web/20261206065041/https://ai4k12.org/gradeband-progression-charts/",
+    "snapshotChecked": "2026-12-06"
+  },
+  "csta-ai-priorities-2025": {
+    "retrieved": "2026-12-06",
+    "file": "resources/sources/files/csta-ai-priorities-2025.pdf",
+    "sha256": "6b0f5239ea8364b9506e8562eb3e12f8016c37d193ed75dd4f5599bcb1b1ec01",
+    "bytes": 6344134
+  },
+  "csta-standards-2026": {
+    "retrieved": "2026-12-06",
+    "file": "resources/sources/files/csta-standards-2026.pdf",
+    "sha256": "fa402f55fd5690e7676e9f8578435a1b836b65cbf440085f1959a051f0b2f41f",
+    "bytes": 3298695
+  },
+  "oecd-ec-ailit-2026": {
+    "downloadError": "HTTP Error 403: Forbidden"
+  },
+  "ailit-interactive": {
+    "snapshot": "http://web.archive.org/web/20261206065236/https://ailiteracyframework.org/frameworks/",
+    "snapshotChecked": "2026-12-06"
+  },
+  "unesco-ai-cfs-2024": {
+    "downloadError": "HTTP Error 404: Not Found"
+  },
+  "cb-apcsp-redesign": {
+    "snapshot": "http://web.archive.org/web/20261120020940/https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apcsp-framework-2027": {
+    "snapshot": "http://web.archive.org/web/20261106172126/https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apnet-framework": {
+    "snapshot": "http://web.archive.org/web/20260911160517/https://apcentral.collegeboard.org/media/pdf/ap-networking-course-framework.pdf",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apnet-about": {
+    "snapshot": "http://web.archive.org/web/20260911160314/https://apcentral.collegeboard.org/courses/ap-networking/about",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apnet-credential": {
+    "snapshot": "http://web.archive.org/web/20260213040804/https://apcentral.collegeboard.org/courses/ap-networking/credential",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apsec-ced": {
+    "snapshot": "http://web.archive.org/web/20261118195118/https://apcentral.collegeboard.org/media/pdf/ap-cybersecurity-course-and-exam-description.pdf",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cb-apsec-credential": {
+    "snapshot": "http://web.archive.org/web/20261206065803/https://apcentral.collegeboard.org/courses/ap-career-kickstart/credentials/ap-cybersecurity",
+    "snapshotChecked": "2026-12-06"
+  },
+  "nist-nice-updates": {
+    "snapshot": "http://web.archive.org/web/20241128215105/https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/nice-framework-latest-updates",
+    "snapshotChecked": "2026-12-06"
+  },
+  "nist-nice-v210-changes": {
+    "retrieved": "2026-12-06",
+    "file": "resources/sources/files/nist-nice-v210-changes.pdf",
+    "sha256": "7262b70e84d5e3b4b6a6d0f6bb17d14d8010458aaec271b18a0df29f8acdd910",
+    "bytes": 192586
+  },
+  "nist-ai-workforce-blog": {},
+  "nist-ir-8596-iprd": {
+    "retrieved": "2026-12-06",
+    "file": "resources/sources/files/nist-ir-8596-iprd.pdf",
+    "sha256": "4744b04dd75a278476b618b39ff57daef45c46760ec623f3e31543e73112cfde",
+    "bytes": 2297620,
+    "snapshot": "http://web.archive.org/web/20261029152220/https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8596.iprd.pdf",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cde-ict-standards": {
+    "snapshot": "http://web.archive.org/web/20261206070018/https://www.cde.ca.gov/ci/ct/sf/documents/infocomtech.pdf",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cde-cte-mcs-update": {
+    "snapshot": "http://web.archive.org/web/20261206070042/https://www.cde.ca.gov/ci/ct/sf/ctemcsupdate.asp",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cde-ai-guidance-2025": {
+    "snapshot": "http://web.archive.org/web/20261203001017/https://www.cde.ca.gov/ci/pl/aiincalifornia.asp",
+    "snapshotChecked": "2026-12-06"
+  },
+  "cde-model-ai-policy-2026": {
+    "snapshot": "http://web.archive.org/web/20261124151633/https://www.cde.ca.gov/ci/pl/aipolicy.asp",
+    "snapshotChecked": "2026-12-06"
+  },
+  "ca-ed-code-33328-5": {}
+}
