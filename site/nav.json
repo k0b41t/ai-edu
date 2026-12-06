@@ -111,5 +111,14 @@
         }
       ]
     }
+  ],
+  "courses": [
+    {
+      "slug": "ap-csp-course",
+      "repo": "k0b41t/apcsp-course-repo",
+      "dir": "apcsp-course-repo",
+      "section": "Phase 1B · AP CSP Course (draft)",
+      "before": "Resources"
+    }
   ]
 }

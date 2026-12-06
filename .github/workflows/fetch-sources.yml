@@ -37,6 +37,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      # the website also publishes the course repos' drafts (see site/nav.json "courses")
+      - uses: actions/checkout@v4
+        with:
+          repository: k0b41t/apcsp-course-repo
+          path: .courses/apcsp-course-repo
       - name: Rebuild website
         run: |
           cd site && npm ci && node build.mjs

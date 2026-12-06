@@ -5,7 +5,7 @@
 // Each page points at a markdown file anywhere in the repo, so the repo's
 // curriculum files stay the single source of truth.
 
-import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { marked } from "marked";
@@ -42,15 +42,62 @@ for (const section of nav.sections) {
   for (const p of section.pages) pages.push({ ...p, section: section.title });
 }
 
+// Course repos (nav.json "courses"): their markdown is published as a draft
+// section, read straight from a local checkout so each lesson has one source.
+// A checkout is looked for in .courses/<dir> (CI) or next to this repo (../<dir>).
+const COURSE_SKIP = [/^CLAUDE\.md$/, /^course-guide\/templates\//, /^archive\//];
+function walk(dir, base = "") {
+  return readdirSync(join(dir, base)).sort().flatMap((name) => {
+    const rel = base ? `${base}/${name}` : name;
+    if (name.startsWith(".")) return [];
+    if (statSync(join(dir, rel)).isDirectory()) return walk(dir, rel);
+    return rel.endsWith(".md") && !COURSE_SKIP.some((r) => r.test(rel)) ? [rel] : [];
+  });
+}
+const courseOrder = (rel) =>
+  rel === "README.md" ? "0" : rel.startsWith("course-guide/") ? `1${rel}` : rel.startsWith("units/") ? `2${rel.replace(/\/README\.md$/, "/!")}` : `3${rel}`;
+for (const c of nav.courses || []) {
+  const root = [join(REPO, ".courses", c.dir), resolve(REPO, "..", c.dir)].find((d) => existsSync(join(d, "README.md")));
+  if (!root) throw new Error(`Course repo ${c.repo} not found. Clone it to .courses/${c.dir} or ../${c.dir}.`);
+  const section = { title: c.section, pages: [] };
+  for (const rel of walk(root).sort((a, b) => courseOrder(a).localeCompare(courseOrder(b)))) {
+    const slug = `${c.slug}/${rel.replace(/(^|\/)README\.md$/, "").replace(/\.md$/, "")}`.replace(/\/$/, "");
+    const unit = rel.match(/^units\/[^/]+\//)?.[0];
+    const inNav = rel === "README.md" || /^course-guide\/[^/]+\.md$/.test(rel) || /^(units|projects)\/[^/]+\/README\.md$/.test(rel);
+    section.pages.push({
+      slug,
+      source: `courses/${c.slug}/${rel}`,
+      file: join(root, rel),
+      editUrl: `https://github.com/${c.repo}/blob/main/${rel}`,
+      courseRepo: `https://github.com/${c.repo}`,
+      hidden: !inNav,
+      navParent: !inNav && unit ? `${c.slug}/${unit.slice(0, -1)}` : undefined,
+      navTitle: rel === "README.md" ? "Course overview" : undefined,
+    });
+  }
+  nav.sections.splice(nav.sections.findIndex((s) => s.title === c.before), 0, section);
+}
+// Re-flatten so the previous/next pager follows the nav order, course pages included.
+pages.length = 0;
+for (const section of nav.sections) {
+  for (const p of section.pages) pages.push({ ...p, section: section.title });
+}
+
 // Map repo-relative markdown paths to page URLs, so links between .md files work.
 const urlFor = (slug) => (slug === "index" ? "/" : `/${slug}/`);
 const sourceToUrl = new Map(pages.map((p) => [posix.normalize(p.source), urlFor(p.slug)]));
 
 function rewriteLinks(html, sourcePath) {
-  return html.replace(/href="([^"#:]+\.md)(#[^"]*)?"/g, (m, href, hash = "") => {
-    const target = posix.normalize(posix.join(posix.dirname(sourcePath), href));
+  return html.replace(/href="([^"#:]+(?:\.md|\/))(#[^"]*)?"/g, (m, href, hash = "") => {
+    let target = posix.normalize(posix.join(posix.dirname(sourcePath), href));
+    if (href.endsWith("/")) target = posix.join(target, "README.md");
     const url = sourceToUrl.get(target);
     if (url) return `href="${url}${hash}"`;
+    const course = target.match(/^courses\/([^/]+)\/(.*)$/);
+    if (course) {
+      const c = (nav.courses || []).find((x) => x.slug === course[1]);
+      return `href="https://github.com/${c.repo}/blob/main/${course[2]}${hash}"`;
+    }
     return `href="${nav.repoUrl}/blob/main/${target}${hash}"`;
   });
 }
@@ -64,14 +111,15 @@ function formatDate(d) {
 }
 
 function loadPage(p) {
-  const raw = readFileSync(join(REPO, p.source), "utf8");
+  const raw = readFileSync(p.file || join(REPO, p.source), "utf8");
   const { data, content } = matter(raw);
+  const h1 = content.match(/^\s*#\s+(.*)\n/)?.[1];
   // The page title comes from front matter or nav.json, so drop a leading H1.
   const body = content.replace(/^\s*#\s+.*\n/, "");
   const words = body.split(/\s+/).filter(Boolean).length;
   return {
     ...p,
-    title: data.title || p.title,
+    title: data.title || p.title || h1,
     subtitle: data.subtitle || p.subtitle || "",
     updated: formatDate(data.updated || p.updated),
     minutes: Math.max(1, Math.round(words / 230)),
@@ -83,9 +131,10 @@ function navHtml(current) {
   return nav.sections
     .map((s) => {
       const items = s.pages
+        .filter((p) => !p.hidden)
         .map((p) => {
-          const active = p.slug === current.slug;
-          return `<li><a href="${urlFor(p.slug)}"${active ? ' aria-current="page"' : ""}>${esc(p.navTitle || p.title)}</a></li>`;
+          const active = p.slug === current.slug || p.slug === current.navParent;
+          return `<li><a href="${urlFor(p.slug)}"${active ? ' aria-current="page"' : ""}>${esc(p.navTitle || p.title || titles.get(p.slug))}</a></li>`;
         })
         .join("");
       return `<div class="nav-section"><h2>${esc(s.title)}</h2><ul>${items}</ul></div>`;
@@ -97,7 +146,7 @@ function pagerHtml(i) {
   const prev = pages[i - 1];
   const next = pages[i + 1];
   const link = (p, label, cls) =>
-    p ? `<a class="${cls}" href="${urlFor(p.slug)}"><span>${label}</span>${esc(p.navTitle || p.title)}</a>` : "<span></span>";
+    p ? `<a class="${cls}" href="${urlFor(p.slug)}"><span>${label}</span>${esc(p.navTitle || p.title || titles.get(p.slug))}</a>` : "<span></span>";
   return `<nav class="pager" aria-label="Previous and next page">${link(prev, "Previous", "prev")}${link(next, "Next", "next")}</nav>`;
 }
 
@@ -144,11 +193,12 @@ function render(page, i) {
     <h1>${esc(page.title)}</h1>
     ${page.subtitle ? `<p class="subtitle">${esc(page.subtitle)}</p>` : ""}
     <p class="meta">${meta}</p>
+    ${page.courseRepo ? `<p class="draft-note">Draft for review. This page is published from the <a href="${page.courseRepo}">course repository</a>, which is the source of truth.</p>` : ""}
     <div class="prose">${page.html}</div>
   </article>
   ${pagerHtml(i)}
   <footer class="page-foot">
-    <a href="${nav.repoUrl}/blob/main/${page.source}">View or edit this page on GitHub</a>
+    <a href="${page.editUrl || `${nav.repoUrl}/blob/main/${page.source}`}">View or edit this page on GitHub</a>
   </footer>
 </main>
 </body>
@@ -158,8 +208,10 @@ function render(page, i) {
 
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(DIST, { recursive: true });
-pages.forEach((p, i) => {
-  const page = loadPage(p);
+const loaded = pages.map(loadPage);
+const titles = new Map(loaded.map((p) => [p.slug, p.title]));
+loaded.forEach((page, i) => {
+  const p = page;
   const dir = p.slug === "index" ? DIST : join(DIST, p.slug);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), render(page, i));
