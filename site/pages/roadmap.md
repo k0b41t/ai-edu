@@ -31,7 +31,8 @@ Started December 5, 2026. Each of the three courses is rebuilt in its own reposi
 - Build order: AP Computer Science Principles, then AP Networking, then AP Cybersecurity
 - Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
 - College Board resources (AP Classroom questions, Progress Checks, AI labs) are used as published, with new lessons built around them
-- **AP Computer Science Principles:** outline approved; [course repository](https://github.com/k0b41t/apcsp-course-repo) set up with pacing, a standards map and templates; [Unit 1](/ap-csp-course/units/01-purposeful-apps/) approved; [Unit 2](/ap-csp-course/units/02-selection-and-iteration/) drafted for review. Drafts are published on this site under **Phase 1B · AP CSP Course (draft)**.
+- **AP Computer Science Principles:** outline approved; full course drafted in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days. Units 1 and 2 approved; Units 3–5 and the project are drafted for review. Drafts are published on this site under **Phase 1B · AP CSP Course (draft)**.
+- **AP Networking:** next — source check and outline
 
 ## Phase 2 — High school AI education
 
