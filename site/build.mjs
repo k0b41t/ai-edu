@@ -42,7 +42,7 @@ for (const section of nav.sections) {
   for (const p of section.pages) pages.push({ ...p, section: section.title });
 }
 
-// Course repos (nav.json "courses"): their markdown is published as a draft
+// Course repos (nav.json "courses"): their markdown is published as a course
 // section, read straight from a local checkout so each lesson has one source.
 // A checkout is looked for in .courses/<dir> (CI) or next to this repo (../<dir>).
 const COURSE_SKIP = [/^CLAUDE\.md$/, /^course-guide\/templates\//, /^archive\//];
@@ -194,7 +194,7 @@ function render(page, i) {
     <h1>${esc(page.title)}</h1>
     ${page.subtitle ? `<p class="subtitle">${esc(page.subtitle)}</p>` : ""}
     <p class="meta">${meta}</p>
-    ${page.courseRepo ? `<p class="draft-note">Draft for review. This page is published from the <a href="${page.courseRepo}">course repository</a>, which is the source of truth.</p>` : ""}
+    ${page.courseRepo ? `<p class="course-note">This page is published from the <a href="${page.courseRepo}">course repository</a>, which is the source of truth.</p>` : ""}
     <div class="prose">${page.html}</div>
   </article>
   ${pagerHtml(i)}

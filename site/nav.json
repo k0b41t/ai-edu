@@ -117,21 +117,21 @@
       "slug": "ap-csp-course",
       "repo": "k0b41t/apcsp-course-repo",
       "dir": "apcsp-course-repo",
-      "section": "Phase 1B · AP CSP Course (draft)",
+      "section": "AP CSP Course",
       "before": "Resources"
     },
     {
       "slug": "ap-networking-course",
       "repo": "k0b41t/apnet-course-repo",
       "dir": "apnet-course-repo",
-      "section": "Phase 1B · AP Networking Course (draft)",
+      "section": "AP Networking Course",
       "before": "Resources"
     },
     {
       "slug": "ap-cybersecurity-course",
       "repo": "k0b41t/apsec-course-repo",
       "dir": "apsec-course-repo",
-      "section": "Phase 1B · AP Cybersecurity Course (draft)",
+      "section": "AP Cybersecurity Course",
       "before": "Resources"
     }
   ]

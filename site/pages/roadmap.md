@@ -31,10 +31,11 @@ Started December 5, 2026. Each of the three courses is rebuilt in its own reposi
 - Build order: AP Computer Science Principles, then AP Networking, then AP Cybersecurity
 - Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
 - College Board resources (AP Classroom questions, Progress Checks, AI labs) are used as published, with new lessons built around them
-- **AP Computer Science Principles:** outline approved; full course drafted in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days. Units 1 and 2 approved; Units 3–5 and the project are drafted for review. Drafts are published on this site under **Phase 1B · AP CSP Course (draft)**.
-- **AP Networking:** outline approved (MikroTik and RouterOS labs); full course drafted in the [course repository](https://github.com/k0b41t/apnet-course-repo): [Units 1–4](/ap-networking-course/), lab safety and setup, and the skip check for students who go straight to AP Cybersecurity, about 175 days. Drafted for review; published on this site under **Phase 1B · AP Networking Course (draft)**.
-- **AP Cybersecurity:** outline approved (MikroTik and an isolated virtual lab; attack-lab safety rules); full course drafted in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer. Drafted for review; published on this site under **Phase 1B · AP Cybersecurity Course (draft)**.
-- **Next:** owner review of the drafts, then the steps to close Phase 1B
+- **AP Computer Science Principles:** full course approved, in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days.
+- **AP Networking:** full course approved (MikroTik and RouterOS labs), in the [course repository](https://github.com/k0b41t/apnet-course-repo): [Units 1–4](/ap-networking-course/), lab safety and setup, and the skip check for students who go straight to AP Cybersecurity, about 175 days.
+- **AP Cybersecurity:** full course approved (MikroTik and an isolated virtual lab; attack-lab safety rules), in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer.
+- All three courses are published on this site under **AP CSP Course**, **AP Networking Course** and **AP Cybersecurity Course**.
+- **Next:** the steps to close Phase 1B
 
 ## Phase 2 — High school AI education
 
