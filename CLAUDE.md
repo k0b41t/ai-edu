@@ -36,6 +36,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 /
 ├── CLAUDE.md          # this file
 ├── SPEC.md            # objectives, scope, deliverables
+├── LICENSE            # MIT
 ├── README.md          # overview for teachers
 ├── curriculum/
 │   ├── cte/           # CTE pathway AI guide (Phase 1)

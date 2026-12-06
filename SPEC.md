@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.6 — under review
+**Status:** Draft v0.7 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -75,6 +75,12 @@ The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research
 
 Each framework claim in the guide cites its source and carries a "last verified" date.
 
+**Living research base.** AI and the research on teaching it change quickly. The frameworks above are a starting point, not a fixed list:
+
+- New research, frameworks or policy that would change an outcome is flagged to the owner and adopted if agreed.
+- Sources are re-checked at the start of each phase, and "last verified" dates are updated.
+- When research changes an outcome, the change and its source are recorded in the change log.
+
 ## 5. Delivery model: both integrated and standalone
 
 - **Integrated:** short AI lessons embedded in ELA, math, science, history–social science and the arts, in every grade.
@@ -116,17 +122,21 @@ These are produced with each phase, not saved for the end:
 
 - **Rationale:** why each outcome is included, with citations to research and policy.
 - **Rubrics:** for assessing each outcome. They live in `resources/rubrics/`.
-- **Stakeholder documents:** short, cited documents for administrators, families and students. They explain what is being taught, why, and how AI is used safely. They live in `resources/stakeholders/`.
+- **Stakeholder documents:** an administrator approval brief first, then short, cited documents for administrators, families and students. They explain what is being taught, why, and how AI is used safely. They live in `resources/stakeholders/`.
 - **Glossary:** `resources/glossary.md`, grown as terms are introduced.
 
 **Not in scope for now:** teacher PD materials.
 
 ## 7. Accessibility for all stakeholders
 
+**First audience: the CTE administrator.** She approves the guide before it is adopted, so each phase starts with an administrator-facing approval brief: what is being taught, why (with citations), how it is assessed, and how student safety and privacy are protected. Documents for teachers, students and families follow.
+
+
 - Plain language first; technical terms link to the glossary.
 - Each major document opens with a short "What this means for…" summary for students, families and administrators.
 - Works in print, on phones and with screen readers.
 - Translation-ready (simple sentences, no idioms); Spanish is a likely first translation.
+- **Open source:** the guide is public and released under the MIT License (see `LICENSE`), so any school can use and adapt it.
 
 ## 8. Success criteria for v1
 
@@ -138,12 +148,13 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-1. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
-2. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
-3. **Sharing:** the guide starts with the owner's pathway. Will it later be shared with the district or publicly? This affects how local the examples are.
-4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+None right now.
 
 ### Resolved
+
+- **Research base:** start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)
+- **Audience priority:** the CTE administrator comes first, since she approves adoption. (2026-12-05)
+- **Sharing and licensing:** fully open source and public, under the MIT License. (2026-12-05)
 
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
@@ -160,3 +171,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-05 — v0.4 planned for next year's combined pathway; flexible two-grade window per course.
 - 2026-12-05 — v0.5 phased build order; rationale, rubrics and stakeholder docs now in scope.
 - 2026-12-05 — v0.6 CTE profile is a self-contained track, separate from the general profile.
+- 2026-12-05 — v0.7 resolved open questions: living research base, admin-first audience, MIT License.
