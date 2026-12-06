@@ -96,7 +96,7 @@ The design still runs backward from grade 12, and the build order follows the ow
 
 Before any guide content is built, everything gets a home:
 
-- **Website:** every document is published to a public website hosted on Spacefast, which will later move to the subdomain `ai-ed.omegabluecs.com`.
+- **Website:** every document is published to a public website hosted on Spacefast at https://ai-ed.omegabluecs.com/.
 - **Style:** Medium-style article pages (clean, readable, single column) with a left navigation panel that groups pages by phase. On phones, the panel opens from a menu button.
 - **Single source:** the markdown files in this repo are the source for the site. `site/build.mjs` turns them into web pages, and `site/nav.json` sets the order of the left panel. Adding a page means writing markdown and adding one line to `nav.json`.
 
@@ -166,7 +166,7 @@ None right now.
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
 - **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)
-- **Website:** Phase 0 publishes everything to a Spacefast-hosted site with Medium-style articles and a left nav, later at ai-ed.omegabluecs.com. (2026-12-05)
+- **Website:** Phase 0 publishes everything to a Spacefast-hosted site with Medium-style articles and a left nav, live at ai-ed.omegabluecs.com. (2026-12-05)
 - **CTE independence:** CTE learning targets are a separate track from the general guide, so Phase 1 (CTE) goes first without waiting for the general profile. (2026-12-05)
 - **Build order:** Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)
 - **Course grade windows:** AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)
