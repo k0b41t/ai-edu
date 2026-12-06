@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.18 — Phase 1B in progress: all three courses drafted for owner review
+**Status:** v0.19 — Phase 1B complete; Phase 2 next
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -144,6 +144,15 @@ Runs right after Phase 1, once the AI targets and rubrics are approved. Each cou
 
 Lessons in the course repos tag the AI target IDs they teach and link back to the target and rubric in `ai-edu`, rather than copying them.
 
+**Status: complete (2026-12-06).** All three courses were rebuilt in full and approved by the owner. Every College Board topic and every AI target is mapped in each course's `course-guide/standards-map.md`. The courses are published on the website as course sections, built from the course repos.
+
+| Course | Repo | Contents |
+|---|---|---|
+| AP CSP | `k0b41t/apcsp-course-repo` | Units 1–5 (Unit 5 after the AP Exam), the AI Create Project, course guide (pacing, standards map, College Board resources, AI in this course, templates); Python; about 171 days |
+| AP Networking | `k0b41t/apnet-course-repo` | Units 1–4, lab safety and setup, the skip check (NET-1 to NET-5), handouts (troubleshooting log, AI-use log, redaction checklist); MikroTik and RouterOS labs; about 175 days |
+| AP Cybersecurity | `k0b41t/apsec-course-repo` | Units 1–5, Unit 6 after the AP Exam (SEC-6, SEC-7, capstone), attack-lab safety, lab platform, handouts; tested Python lab tools, including a mock vulnerable AI app for the SEC-3 prompt-injection lab; about 169 days plus buffer |
+| Approved outlines (archived) | `ai-edu` | `archive/phase-1b/outline-apcsp-course.md`, `outline-apnet-course.md`, `outline-apsec-course.md` |
+
 ### Phase 2 — High school AI education (second priority)
 
 AI literacy for all 9–12 students, with math as the first subject for integrated lessons.
@@ -190,14 +199,17 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Not yet presented (2026-12-05). Phase 1B drafts against the current targets; any changes she asks for are made in the targets first, then carried into the lessons.
+1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Not yet presented (checked 2026-12-06). The three courses are built on the current targets; any changes she asks for are made in the targets first, then carried into the course lessons.
 2. **Final AP CSP Course and Exam Description (spring 2027):** re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027. Also check CSP-1's College Board codes: it cites LO 1.3.A, which in the preview covers the human decisions behind AI tools, while the target's rule-based vs. trained and probabilistic content matches 4.5.A/4.5.B and practice 5.E. Course lessons follow the preview's exam pseudocode (zero-based lists, `=` assignment, lowercase `and`/`or`/`not`, `procedure`, `return`, `random(a, b)`); recheck it against the final reference sheet.
 3. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
 4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
-5. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
+5. **Source Library gaps:** the OECD/EC AILit framework PDF still fails to download (HTTP 403); the owner can drop a copy into `resources/sources/files/`. Some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
+6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
+7. **Phase 2 setup (settle at the start of Phase 2):** which high school math courses get integrated AI lessons first; whether those lessons live in `ai-edu` (`curriculum/9-12/math/`, per § 6) or in a math course repo; which standards they map to alongside AI4K12, AILit and UNESCO (for example, California's math standards and framework); and whether the general graduate profile is drafted and approved before the grade 9–12 milestones (backward design suggests yes).
 
 ### Resolved
 
+- **Phase 1B close:** all three courses approved by the owner. Course pages are published on the website as regular course sections (no draft labels). The site rebuilds only on pushes to `main`; no scheduled rebuilds. (2026-12-06)
 - **AP Cybersecurity course decisions:** labs use MikroTik equipment and an isolated virtual lab (Linux and RouterOS virtual machines and target containers, reset from snapshots); Raspberry Pis are for small projects. Attack labs follow authorization, isolation and consent rules on a lab network with no route to the school network. The prompt-injection lab uses a small open-weight model on a teacher-managed lab server, with a mock fallback. SEC-6, SEC-7 and a capstone come after the AP Exam (Unit 6). Pacing about 16 / 24 / 34 / 30 / 40 days, plus about 15 after the exam. Approved outline archived in `archive/phase-1b/outline-apsec-course.md`. (2026-12-06)
 - **AP Networking course decisions:** labs use MikroTik equipment running RouterOS, plus RouterOS in virtual machines; Raspberry Pis are used for small servers and projects. The practical check of NET-1 to NET-5 for students who skip AP Networking lives in the AP Networking course repo. Unit pacing is about 30 / 45 / 50 / 40 days. The course follows the College Board's 2026–27 pilot framework, checked against the owner's pilot copy (February 2026). Approved outline archived in `archive/phase-1b/outline-apnet-course.md`. (2026-12-06)
 - **AP CSP course decisions:** Python is the course language (check it against the College Board's approved list, due summer 2027); optional Unit 5 is taught after the AP Exam; the AI Create Project runs mid March to April 30; deepfakes and voice cloning are taught as detection and harms only, with no student creation. Approved outline archived in `archive/phase-1b/outline-apcsp-course.md`. (2026-12-05)
@@ -242,3 +254,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.16 AP CSP course drafted in full (Units 1–5 and the AI Create Project) in `k0b41t/apcsp-course-repo`, and published as draft pages on the website. Added the BLS Occupational Outlook Handbook to the Source Library.
 - 2026-12-06 — v0.17 AP Networking course drafted in full (Units 1–4, lab safety and setup, skip check) in `k0b41t/apnet-course-repo`, and published as draft pages on the website. Added MikroTik's CHR licensing page to the Source Library.
 - 2026-12-06 — v0.18 AP Cybersecurity course drafted in full (Units 1–6, attack-lab safety, lab platform, tested Python lab tools including a mock vulnerable AI app for the SEC-3 prompt-injection lab) in `k0b41t/apsec-course-repo`, and published as draft pages on the website. All 24 College Board topics and SEC-1 to SEC-7 are mapped. SEC-6 and SEC-7 "Where taught" now point to Unit 6 (after the AP Exam), as approved in the outline.
+- 2026-12-06 — v0.19 Phase 1B complete: all three courses approved and published as course sections on the website. Open questions for Phase 2 recorded (§ 9 items 5 and 7).

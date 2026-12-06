@@ -24,9 +24,9 @@ Completed December 5, 2026.
 - [Administrator approval brief](../../resources/stakeholders/admin-brief-cte.md)
 - [Source Library](../../resources/sources/README.md): the paper trail for every source
 
-## Phase 1B — Course curriculum overhaul (in progress)
+## Phase 1B — Course curriculum overhaul ✅
 
-Started December 5, 2026. Each of the three courses is rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
+Completed December 6, 2026. Each of the three courses was rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
 
 - Build order: AP Computer Science Principles, then AP Networking, then AP Cybersecurity
 - Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
@@ -35,9 +35,8 @@ Started December 5, 2026. Each of the three courses is rebuilt in its own reposi
 - **AP Networking:** full course approved (MikroTik and RouterOS labs), in the [course repository](https://github.com/k0b41t/apnet-course-repo): [Units 1–4](/ap-networking-course/), lab safety and setup, and the skip check for students who go straight to AP Cybersecurity, about 175 days.
 - **AP Cybersecurity:** full course approved (MikroTik and an isolated virtual lab; attack-lab safety rules), in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer.
 - All three courses are published on this site under **AP CSP Course**, **AP Networking Course** and **AP Cybersecurity Course**.
-- **Next:** the steps to close Phase 1B
 
-## Phase 2 — High school AI education
+## Phase 2 — High school AI education (next)
 
 - General graduate profile for all students
 - Grade 9–12 milestones
