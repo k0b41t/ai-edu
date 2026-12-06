@@ -53,6 +53,8 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 - Each unit file opens with: grade band, duration, learning objectives, materials, standards alignment.
 - A shared `resources/glossary.md` defines AI terms once; units link to it rather than redefining.
 - Every page on the website is a markdown file in this repo. Markdown files can start with front matter (`title`, `subtitle`, `updated`). New pages get a line in `site/nav.json`; run `node site/build.mjs` to build the site into `site/dist/`.
+- **Publishing:** `site/dist/` is committed. After building, commit and push, then publish with a Spacefast upload: `createUpload` (one entry per file in `site/dist/`, with content types), `importUploadFile` for each from `https://raw.githubusercontent.com/k0b41t/ai-edu/<commit-sha>/site/dist/<path>`, check hashes against the local build, `completeUpload`, then `publish` with the `spaceId` below and the `uploadId`.
+- **Theme:** Vaporwave (dark indigo, neon pink/cyan/mint/purple accents) with Atkinson Hyperlegible body text and Space Grotesk headings from Bunny Fonts. Keep every text color at WCAG AA contrast or better; neon is for accents, not body text.
 - **Website hosting:** Spacefast Space `spc_665f172efe5c49a9bd38219f78194f7c` (`pacific-nest`, team Om3g4b1u3's Team), live at https://ai-ed.omegabluecs.com/ (primary custom domain; DNS is two A records at GreenGeeks) and https://pacific-nest.space.fast/. Always republish to this Space after changing site content; never create a new Space.
 
 ## Communication
