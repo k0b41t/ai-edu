@@ -107,7 +107,7 @@ The AP Networking AI targets (NET-1 to NET-5) prepare students for this course. 
 | | |
 |---|---|
 | College Board | Extends skills 2.C–2.D (evaluate and implement risk-management strategies) |
-| Where taught | Units 2–5; culminating recommendation in Unit 5 |
+| Where taught | Units 2–5; culminating recommendation in Unit 6 (after the AP Exam) |
 | Frameworks | AI4K12 BI5 · AILit Shape · UNESCO Problem scoping, Human accountability · CA ICT 8.3, 8.8; CRP 8, CRP 12 |
 | AI type | Notebook assistant |
 | Evidence | Written recommendation to a scenario organization on an AI security tool or AI use policy, citing the relevant law, policy and risks. |
@@ -121,7 +121,7 @@ The AP Networking AI targets (NET-1 to NET-5) prepare students for this course. 
 | | |
 |---|---|
 | College Board | None (pathway extension) |
-| Where taught | Through the year; final plan in Unit 5 |
+| Where taught | Through the year; final plan in Unit 6 (after the AP Exam) |
 | Frameworks | AI4K12 BI5 · AILit Engage · UNESCO Citizenship in the era of AI · CA ICT 3.0, 7.3; CRP 3 |
 | AI type | None required |
 | Evidence | Career plan linking one cybersecurity work role to the AI skills it now needs and the next steps (credential, course, project) to build them. |

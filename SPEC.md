@@ -1,7 +1,7 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.13 — Phase 1 complete; Phase 1B next
-**Last updated:** 2026-12-05
+**Status:** v0.18 — Phase 1B in progress: all three courses drafted for owner review
+**Last updated:** 2026-12-06
 
 ## 1. Purpose
 
@@ -241,3 +241,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-05 — v0.15 AP CSP course outline approved and course repo set up; Unit 1 drafted for owner review.
 - 2026-12-06 — v0.16 AP CSP course drafted in full (Units 1–5 and the AI Create Project) in `k0b41t/apcsp-course-repo`, and published as draft pages on the website. Added the BLS Occupational Outlook Handbook to the Source Library.
 - 2026-12-06 — v0.17 AP Networking course drafted in full (Units 1–4, lab safety and setup, skip check) in `k0b41t/apnet-course-repo`, and published as draft pages on the website. Added MikroTik's CHR licensing page to the Source Library.
+- 2026-12-06 — v0.18 AP Cybersecurity course drafted in full (Units 1–6, attack-lab safety, lab platform, tested Python lab tools including a mock vulnerable AI app for the SEC-3 prompt-injection lab) in `k0b41t/apsec-course-repo`, and published as draft pages on the website. All 24 College Board topics and SEC-1 to SEC-7 are mapped. SEC-6 and SEC-7 "Where taught" now point to Unit 6 (after the AP Exam), as approved in the outline.
