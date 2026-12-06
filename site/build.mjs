@@ -19,6 +19,23 @@ const nav = JSON.parse(readFileSync(join(SITE, "nav.json"), "utf8"));
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
+// Give headings GitHub-style ids, so "#section" links work on the site and on GitHub.
+let usedIds = new Map();
+const slugify = (text) =>
+  text.toLowerCase().replace(/<[^>]*>/g, "").replace(/&[a-z0-9#]+;/g, "").replace(/[^\p{L}\p{N}\s_-]/gu, "").replace(/\s/g, "-");
+marked.use({
+  renderer: {
+    heading({ tokens, depth }) {
+      const html = this.parser.parseInline(tokens);
+      let id = slugify(html);
+      const n = usedIds.get(id) || 0;
+      usedIds.set(id, n + 1);
+      if (n) id = `${id}-${n}`;
+      return `<h${depth} id="${id}">${html}</h${depth}>\n`;
+    },
+  },
+});
+
 // Flatten the nav into an ordered page list.
 const pages = [];
 for (const section of nav.sections) {
@@ -58,7 +75,7 @@ function loadPage(p) {
     subtitle: data.subtitle || p.subtitle || "",
     updated: formatDate(data.updated || p.updated),
     minutes: Math.max(1, Math.round(words / 230)),
-    html: rewriteLinks(marked.parse(body), p.source),
+    html: rewriteLinks((usedIds = new Map(), marked.parse(body)), p.source),
   };
 }
 

@@ -48,6 +48,16 @@
           "navTitle": "AP Cybersecurity targets"
         },
         {
+          "slug": "cte-scope-and-sequence",
+          "source": "curriculum/cte/scope-and-sequence.md",
+          "navTitle": "Scope and sequence"
+        },
+        {
+          "slug": "cte-ai-tool-access",
+          "source": "curriculum/cte/ai-tool-access.md",
+          "navTitle": "AI tool access"
+        },
+        {
           "slug": "cte-rationale",
           "source": "curriculum/cte/rationale.md",
           "navTitle": "Rationale"
