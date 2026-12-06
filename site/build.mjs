@@ -97,7 +97,11 @@ function render(page, i) {
 <meta property="og:title" content="${esc(page.title)}">
 <meta property="og:description" content="${esc(page.subtitle || nav.siteDescription)}">
 <meta property="og:type" content="article">
-<meta name="theme-color" content="#140b26">
+<meta name="theme-color" content="#0f1020">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ai-ed.omegabluecs.com/logo-512.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|space-grotesk:500,700&display=swap">
 <link rel="stylesheet" href="/styles.css">
@@ -109,10 +113,10 @@ function render(page, i) {
   <button class="menu" type="button" aria-expanded="false" aria-controls="sidebar">
     <span class="bars" aria-hidden="true"></span><span class="sr">Menu</span>
   </button>
-  <a class="brand" href="/">${esc(nav.siteTitle)}</a>
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">${esc(nav.siteTitle)}</a>
 </header>
 <aside id="sidebar" class="sidebar">
-  <a class="brand" href="/">${esc(nav.siteTitle)}<small>${esc(nav.siteTagline)}</small></a>
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36"><span>${esc(nav.siteTitle)}</span><small>${esc(nav.siteTagline)}</small></a>
   <nav aria-label="Guide">${navHtml(page)}</nav>
   <p class="side-foot"><a href="${nav.repoUrl}">Source on GitHub</a> · MIT License</p>
 </aside>
@@ -144,5 +148,7 @@ pages.forEach((p, i) => {
   writeFileSync(join(dir, "index.html"), render(page, i));
 });
 for (const f of ["styles.css", "app.js"]) copyFileSync(join(SITE, "assets", f), join(DIST, f));
+// Logo files live in resources/brand/ so they can be reused outside the website.
+for (const f of ["logo.svg", "favicon-32.png", "apple-touch-icon.png", "logo-512.png"]) copyFileSync(join(REPO, "resources", "brand", f), join(DIST, f));
 writeFileSync(join(DIST, "404.html"), render({ slug: "404", source: "site/nav.json", section: "", title: "Page not found", subtitle: "That page doesn't exist yet. Use the menu to find your way.", minutes: 1, html: "" }, -1).replace(/<p class="meta">.*?<\/p>/, ""));
 console.log(`Built ${pages.length} pages into ${relative(REPO, DIST)}/`);

@@ -44,7 +44,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 │   ├── 3-5/
 │   ├── 6-8/
 │   └── 9-12/
-├── resources/         # glossary, rubrics/, stakeholders/, templates
+├── resources/         # glossary, rubrics/, stakeholders/, templates, brand/ (logo)
 ├── site/              # website build: build.mjs, nav.json, pages/, assets/
 └── archive/           # superseded material
 ```
@@ -55,6 +55,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 - Every page on the website is a markdown file in this repo. Markdown files can start with front matter (`title`, `subtitle`, `updated`). New pages get a line in `site/nav.json`; run `node site/build.mjs` to build the site into `site/dist/`.
 - **Publishing:** `site/dist/` is committed. After building, commit and push, then publish with a Spacefast upload: `createUpload` (one entry per file in `site/dist/`, with content types), `importUploadFile` for each from `https://raw.githubusercontent.com/k0b41t/ai-edu/<commit-sha>/site/dist/<path>`, check hashes against the local build, `completeUpload`, then `publish` with the `spaceId` below and the `uploadId`.
 - **Theme:** sleek, modern dark dashboard. The only decorative color is the Vaporwave gradient, cyan → purple → magenta, used sparingly for accents (top line, logo mark, active nav item, divider). No illustrations, retro or arcade elements unless the owner asks. Atkinson Hyperlegible body text, Space Grotesk headings (Bunny Fonts). Keep every text color at WCAG AA contrast or better.
+- **Logo:** source files and usage rules are in `resources/brand/` (see its README). The site uses `logo.svg` for the header and favicon; `build.mjs` copies the logo files into `site/dist/`. Don't redraw or restyle the logo unless the owner asks.
 - **Website hosting:** Spacefast Space `spc_665f172efe5c49a9bd38219f78194f7c` (`pacific-nest`, team Om3g4b1u3's Team), live at https://ai-ed.omegabluecs.com/ (primary custom domain; DNS is two A records at GreenGeeks) and https://pacific-nest.space.fast/. Always republish to this Space after changing site content; never create a new Space.
 
 ## Communication
