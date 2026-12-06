@@ -126,6 +126,13 @@
       "dir": "apnet-course-repo",
       "section": "Phase 1B · AP Networking Course (draft)",
       "before": "Resources"
+    },
+    {
+      "slug": "ap-cybersecurity-course",
+      "repo": "k0b41t/apsec-course-repo",
+      "dir": "apsec-course-repo",
+      "section": "Phase 1B · AP Cybersecurity Course (draft)",
+      "before": "Resources"
     }
   ]
 }
