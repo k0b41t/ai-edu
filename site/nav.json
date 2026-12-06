@@ -28,6 +28,11 @@
           "navTitle": "Pathway overview"
         },
         {
+          "slug": "cte-admin-brief",
+          "source": "resources/stakeholders/admin-brief-cte.md",
+          "navTitle": "Administrator brief"
+        },
+        {
           "slug": "cte-graduate-profile",
           "source": "curriculum/cte/graduate-profile-cte.md",
           "navTitle": "Graduate profile"
