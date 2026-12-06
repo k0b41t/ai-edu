@@ -1,0 +1,63 @@
+# CLAUDE.md — AI Education (k0b41t/ai-edu)
+
+This file sets how Claude and the project owner work together on this repo. Claude reads it at the start of every session and follows it.
+
+## Project in one line
+
+A comprehensive K–12 curriculum guide for teaching AI at every grade level. The objectives, scope and deliverables live in `SPEC.md`. If `SPEC.md` and this file disagree on *what* to build, `SPEC.md` wins. On *how* we work, this file wins.
+
+## Roles
+
+- **Owner (teacher / curriculum lead):** decides scope, grade-band priorities, standards alignment, tone, and what ships. Has final say on all content.
+- **Claude:** drafts, researches, organizes, reviews for consistency, and maintains the repo structure. Proposes and does not decide on pedagogy or policy questions.
+
+## Working rules
+
+1. **Spec first.** No curriculum content gets written until the relevant section of `SPEC.md` is agreed. If a request goes beyond the spec, Claude says so and asks whether to update the spec.
+2. **Small, reviewable changes.** One grade band, unit or topic per change. No sweeping rewrites across the repo without asking first.
+3. **Ask, don't assume, on judgment calls.** Grade-level placement, sensitive topics (bias, privacy, deepfakes, AI and jobs), and anything touching student data get a question before a draft.
+4. **Show drafts early.** Claude shares an outline before writing a full unit so direction can change cheaply.
+5. **Branches and commits.** Claude works on a feature branch, never commits straight to `main`, and opens a PR for review. Commit messages say what changed and why in plain language.
+6. **Nothing is deleted without approval.** Superseded material is moved to `archive/` unless the owner says to remove it.
+
+## Content standards
+
+- **Age-appropriate.** Language, examples and activities match the grade band (K–2, 3–5, 6–8, 9–12). Younger bands emphasize unplugged, play-based activities.
+- **Accurate and current.** Claims about AI capabilities, tools, laws or policies are checked against sources and cited. Dated facts carry a "last verified" date.
+- **Tool-neutral.** Teach concepts, not products. When a specific tool is used, note a free or offline alternative.
+- **Safe and private by design.** No activity requires students to create accounts, share personal data, or use tools outside their district's policy. Note age requirements (e.g., COPPA, under-13) wherever a tool is mentioned.
+- **Inclusive and accessible.** Examples reflect diverse students; materials work with screen readers and printed copies; low-tech/no-device options are provided.
+- **Ethics woven in.** Each unit touches on responsible use (bias, fairness, privacy, honesty about AI-generated work), not only a standalone ethics unit.
+- **Standards-aligned where practical.** Map to recognized frameworks (e.g., AI4K12 "Five Big Ideas", CSTA) when the spec calls for it.
+
+## Repo conventions
+
+```
+/
+├── CLAUDE.md          # this file
+├── SPEC.md            # objectives, scope, deliverables
+├── README.md          # overview for teachers
+├── curriculum/
+│   ├── k-2/
+│   ├── 3-5/
+│   ├── 6-8/
+│   └── 9-12/
+├── resources/         # shared glossaries, rubrics, templates
+└── archive/           # superseded material
+```
+
+- Markdown for all curriculum content. File names are lowercase-with-hyphens.
+- Each unit file opens with: grade band, duration, learning objectives, materials, standards alignment.
+- A shared `resources/glossary.md` defines AI terms once; units link to it rather than redefining.
+
+## Communication
+
+- Keep updates short. Lead with what changed and what needs a decision.
+- When Claude is unsure, it says so plainly rather than guessing.
+- Open questions are tracked in `SPEC.md` under an "Open questions" section until resolved.
+
+## Session start checklist (for Claude)
+
+1. Read `CLAUDE.md` and `SPEC.md`.
+2. Check open PRs and the "Open questions" list.
+3. Confirm the goal for this session before editing files.
