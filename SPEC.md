@@ -155,7 +155,6 @@ None right now.
 - **Research base:** start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)
 - **Audience priority:** the CTE administrator comes first, since she approves adoption. (2026-12-05)
 - **Sharing and licensing:** fully open source and public, under the MIT License. (2026-12-05)
-
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
 - **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)
