@@ -33,9 +33,20 @@ updated: 2026-12-05
 - **CSP-6 Build an AI application (CB).** The AI Create Project has students design, build and test an AI application for a real audience, with responses that are useful, safe and respectful [6]. It is the pathway's design-and-build experience (P7) and matches UNESCO's Create level [5] and ICT C10.0 [14].
 - **CSP-7 Ethics and effects of AI (CB + EXT).** Topic 4.6 asks students to evaluate AI systems with ethical design criteria and explain AI's effects on society, the economy and culture; optional Unit 5 includes career exploration [7]. The pathway extends this to computing careers to introduce P8, as the CSTA/AI4K12 priorities recommend [2].
 
+## AP Networking
+
+AP Networking launches nationally in 2027–28 [9]. Its framework already asks students to work "with and without the support of AI" in troubleshooting, security and design [8], so four of its six targets are College Board requirements.
+
+- **NET-1 Troubleshoot with and without AI (CB).** EK 1.1.A.7 says AI tools can suggest causes and solutions but must be used alongside traditional diagnostics and human judgment, with suggestions verified by hand; skills 3.A–3.B repeat this across Units 3–4 [8]. This develops P2 and P3 and covers ICT 5.5 (isolate problems with a structured approach) [14].
+- **NET-2 Prompt for and evaluate AI network designs (CB).** LO 2.4.A asks students to evaluate AI-generated design, configuration and troubleshooting suggestions, noting AI output can be unrealistic or overcomplicated, and EK 3.2.D says AI-suggested topologies must be evaluated before use [8]. It supports ICT B7.0 (analyze customer needs) [14] and UNESCO's problem scoping competency [5].
+- **NET-3 Choose security controls with and without AI (CB).** Skills 2.A–2.B ask for mitigation strategies "with and without the support of AI" [8]. This introduces P5 and prepares students for AP Cybersecurity's AI defense topics [10].
+- **NET-4 Collaborate with AI and protect network data (CB + EXT).** The Collaborate skill includes implementing AI as a collaboration tool [8]. The data-protection rule is a pathway extension grounded in CDE's privacy guidance [15][16] and ICT 8.8 and 10.8 (privacy breaches, security concepts) [14].
+- **NET-5 How machine learning watches the network (EXT).** The framework covers network monitoring (Topic 4.5) but not machine learning [8]. AP Cybersecurity expects students to understand probabilistic AI threat detection and alert thresholds (LO 3.5.B) [10], and NIST names AI-enabled cyber defense as a core focus area [13]. Teaching it here develops P1 and P5 and matches AI4K12 Big Ideas 1 and 3 [1].
+- **NET-6 AI on the network, and AI in network jobs (EXT).** AI services place new demands on network planning and growth (Topics 3.1, 4.6) [8] and on ICT B6.0 (assess network applications and infrastructure) [14]. The careers strand continues P8, which the CSTA/AI4K12 priorities [2] and NIST's workforce analysis [18] support.
+
 ## Sources
 
-All last verified 2026-12-05.
+All last verified 2026-12-05. Saved copies and permanent snapshots are in the [Source Library](../../resources/sources/README.md).
 
 1. AI4K12 Initiative. *Five Big Ideas in AI* and grade-band progression charts. https://ai4k12.org/
 2. CSTA & AI4K12 (2025). *AI Learning Priorities for All K–12 Students.* https://csteachers.org/ai-priorities/
