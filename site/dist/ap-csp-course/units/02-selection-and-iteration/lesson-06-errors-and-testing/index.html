@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.6 · Errors and Testing · AI Education</title>
+<meta name="description" content="An open-source, vertically aligned TK–12 curriculum guide for teaching artificial intelligence.">
+<meta property="og:title" content="Lesson 2.6 · Errors and Testing">
+<meta property="og:description" content="An open-source, vertically aligned TK–12 curriculum guide for teaching artificial intelligence.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0f1020">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ai-ed.omegabluecs.com/logo-512.png">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|space-grotesk:500,700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body class="page-ap-csp-course/units/02-selection-and-iteration/lesson-06-errors-and-testing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="menu" type="button" aria-expanded="false" aria-controls="sidebar">
+    <span class="bars" aria-hidden="true"></span><span class="sr">Menu</span>
+  </button>
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">AI Education</a>
+</header>
+<aside id="sidebar" class="sidebar">
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36"><span>AI Education</span><small>A TK–12 guide to teaching AI</small></a>
+  <nav aria-label="Guide"><div class="nav-section"><h2>Start here</h2><ul><li><a href="/">Welcome</a></li><li><a href="/roadmap/">Roadmap</a></li></ul></div><div class="nav-section"><h2>Phase 1 · CTE Pathway</h2><ul><li><a href="/cte/">Pathway overview</a></li><li><a href="/cte-admin-brief/">Administrator brief</a></li><li><a href="/cte-graduate-profile/">Graduate profile</a></li><li><a href="/cte-ap-csp/">AP CSP targets</a></li><li><a href="/cte-ap-networking/">AP Networking targets</a></li><li><a href="/cte-ap-cybersecurity/">AP Cybersecurity targets</a></li><li><a href="/cte-scope-and-sequence/">Scope and sequence</a></li><li><a href="/cte-ai-tool-access/">AI tool access</a></li><li><a href="/cte-rationale/">Rationale</a></li></ul></div><div class="nav-section"><h2>Phase 1B · AP CSP Course (draft)</h2><ul><li><a href="/ap-csp-course/">Course overview</a></li><li><a href="/ap-csp-course/course-guide/ai-in-this-course/">AI in This Course</a></li><li><a href="/ap-csp-course/course-guide/cb-resources/">College Board Resources</a></li><li><a href="/ap-csp-course/course-guide/pacing/">Pacing — AP CSP, 2027–28</a></li><li><a href="/ap-csp-course/course-guide/standards-map/">Standards Map</a></li><li><a href="/ap-csp-course/units/01-purposeful-apps/">Unit 1 · Creating Purposeful Apps and Programs</a></li><li><a href="/ap-csp-course/units/02-selection-and-iteration/" aria-current="page">Unit 2 · Building Solutions Using Selection and Iteration</a></li><li><a href="/ap-csp-course/projects/ai-create-project/">AI Create Project</a></li></ul></div><div class="nav-section"><h2>Resources</h2><ul><li><a href="/glossary/">Glossary</a></li><li><a href="/sources/">Source library</a></li><li><a href="/rubrics-ap-csp/">Rubrics: AP CSP</a></li><li><a href="/rubrics-ap-networking/">Rubrics: AP Networking</a></li><li><a href="/rubrics-ap-cybersecurity/">Rubrics: AP Cybersecurity</a></li></ul></div><div class="nav-section"><h2>About the project</h2><ul><li><a href="/spec/">Project spec</a></li></ul></div></nav>
+  <p class="side-foot"><a href="https://github.com/k0b41t/ai-edu">Source on GitHub</a> · MIT License</p>
+</aside>
+<div class="scrim" hidden></div>
+<main id="main">
+  <article>
+    <p class="kicker">Phase 1B · AP CSP Course (draft)</p>
+    <h1>Lesson 2.6 · Errors and Testing</h1>
+    
+    <p class="meta">3 min read</p>
+    <p class="draft-note">Draft for review. This page is published from the <a href="https://github.com/k0b41t/apcsp-course-repo">course repository</a>, which is the source of truth.</p>
+    <div class="prose"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Unit</strong></td>
+<td>2 · Building Solutions Using Selection and Iteration</td>
+</tr>
+<tr>
+<td><strong>Duration</strong></td>
+<td>3 periods</td>
+</tr>
+<tr>
+<td><strong>CB topic</strong></td>
+<td>2.6 Errors — LO 2.6.A, 2.6.B</td>
+</tr>
+<tr>
+<td><strong>Practices</strong></td>
+<td>3.D, 3.F, 4.B</td>
+</tr>
+<tr>
+<td><strong>AI targets</strong></td>
+<td><a href="https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb">CSP-3</a> (<a href="https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-3--code-with-and-without-ai">rubric</a>)</td>
+</tr>
+<tr>
+<td><strong>AI type</strong></td>
+<td>Coding assistant, Day 3 only</td>
+</tr>
+<tr>
+<td><strong>No-AI alternative</strong></td>
+<td>Printed AI error explanations and test suggestions to check</td>
+</tr>
+</tbody></table>
+<h2 id="objectives">Objectives</h2>
+<p>Students will be able to:</p>
+<ul>
+<li>tell apart syntax, runtime and logic errors and fix them, using tracing, print statements and error messages (2.6.A)</li>
+<li>write test cases with typical, boundary and invalid inputs, drawn from user stories and user testing (2.6.B)</li>
+<li>use a coding assistant to explain an error or suggest tests, and verify its answer before using it</li>
+</ul>
+<h2 id="materials">Materials</h2>
+<ul>
+<li>Python editor; coding assistant (Day 3)</li>
+<li>&quot;Bug zoo&quot;: six short programs, two with each error type</li>
+<li><a href="/ap-csp-course/units/02-selection-and-iteration/handouts/user-stories-and-test-plan/">User stories and test plan</a> handout</li>
+</ul>
+<h2 id="safeguards">Safeguards</h2>
+<ul>
+<li>Day 3: paste only the class bug zoo code or your own code. Don&#39;t paste code that contains personal information.</li>
+<li>AI explanations and AI test cases are checked before they&#39;re trusted (Ground Rule 2), and logged.</li>
+</ul>
+<h2 id="sequence">Sequence</h2>
+<p><strong>Day 1 · Three kinds of errors</strong></p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 min</td>
+<td><strong>Warm-up:</strong> &quot;Your calculator app runs but says 2 + 2 = 5. Is that an error?&quot;</td>
+</tr>
+<tr>
+<td>15 min</td>
+<td><strong>Mini-lesson:</strong> a <strong>syntax</strong> error breaks the language rules, so the program doesn&#39;t run. A <strong>runtime</strong> error crashes the program while it runs (e.g., dividing by zero). A <strong>logic</strong> error runs without crashing but does the wrong thing. Show how to read a Python error message.</td>
+</tr>
+<tr>
+<td>25 min</td>
+<td><strong>Bug zoo:</strong> classify and fix all six bugs. Record how each one was found: the error message, tracing or a print statement.</td>
+</tr>
+<tr>
+<td>5 min</td>
+<td><strong>Exit check:</strong> AP Classroom topic question for 2.6.</td>
+</tr>
+</tbody></table>
+<p><strong>Day 2 · Test cases</strong></p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>15 min</td>
+<td><strong>Mini-lesson:</strong> a test case is an input plus the expected output, worked out <em>before</em> running. Typical inputs, boundary inputs (the edges, like 0, 100, or an empty string) and invalid inputs (letters where a number is expected). Tests come from user stories.</td>
+</tr>
+<tr>
+<td>25 min</td>
+<td><strong>Test plan:</strong> using the handout, write 6 tests for the guessing game from Lesson 2.4, then run them and record the results. Include a name or text input with an apostrophe or accented letters, if the program takes text.</td>
+</tr>
+<tr>
+<td>10 min</td>
+<td><strong>Exit check:</strong> &quot;Write one boundary test for a program that accepts ages 13 to 18.&quot;</td>
+</tr>
+</tbody></table>
+<p><strong>Day 3 · AI as a debugging partner</strong></p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>15 min</td>
+<td><strong>Explain the error:</strong> for two bug zoo programs, students write their own explanation first, then ask the coding assistant. Is the AI&#39;s explanation right? Is its suggested fix right?</td>
+</tr>
+<tr>
+<td>20 min</td>
+<td><strong>AI tests:</strong> ask the coding assistant for test cases for your test-plan program. Check each expected output by hand, and mark each test as correct, wrong, or already in your plan.</td>
+</tr>
+<tr>
+<td>10 min</td>
+<td><strong>Log and credit.</strong></td>
+</tr>
+<tr>
+<td>5 min</td>
+<td><strong>Exit check:</strong> &quot;When was the AI&#39;s help useful today? When was it wrong?&quot;</td>
+</tr>
+</tbody></table>
+<h2 id="college-board-resource">College Board resource</h2>
+<p>AP Classroom topic questions for 2.6.</p>
+<h2 id="assessment">Assessment</h2>
+<p>The bug zoo and the test plan are formative. The Day 3 AI verification is CSP-3 evidence, and Lab 2 builds on it.</p>
+<h2 id="accessibility-and-print">Accessibility and print</h2>
+<ul>
+<li>Bug zoo programs are short (under 12 lines) and printable.</li>
+<li>Error messages are read aloud and explained in plain language.</li>
+</ul>
+<h2 id="teacher-notes">Teacher notes</h2>
+<ul>
+<li>Students often read only the last line of an error message. Teach them to find the line number first.</li>
+<li>If the AI&#39;s explanations are all correct on Day 3, that&#39;s fine. The skill is checking, not catching the AI being wrong.</li>
+</ul>
+</div>
+  </article>
+  <nav class="pager" aria-label="Previous and next page"><a class="prev" href="/ap-csp-course/units/02-selection-and-iteration/lesson-05-algorithm-development/"><span>Previous</span>Lesson 2.5 · Algorithm Development</a><a class="next" href="/ap-csp-course/units/02-selection-and-iteration/projects/paired-build-with-and-without-ai/"><span>Next</span>Project · Paired Build: Without AI, Then With AI</a></nav>
+  <footer class="page-foot">
+    <a href="https://github.com/k0b41t/apcsp-course-repo/blob/main/units/02-selection-and-iteration/lesson-06-errors-and-testing.md">View or edit this page on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
