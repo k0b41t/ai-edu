@@ -20,14 +20,20 @@
     "bytes": 3298695
   },
   "oecd-ec-ailit-2026": {
-    "downloadError": "HTTP Error 403: Forbidden"
+    "downloadError": "https://apo.org.au/sites/default/files/resource-files/2026-06/apo-nid334878.pdf: HTTP Error 403: Forbidden"
   },
   "ailit-interactive": {
     "snapshot": "http://web.archive.org/web/20261206065236/https://ailiteracyframework.org/frameworks/",
     "snapshotChecked": "2026-12-06"
   },
   "unesco-ai-cfs-2024": {
-    "downloadError": "HTTP Error 404: Not Found"
+    "retrieved": "2026-12-06",
+    "downloadedFrom": "https://www.cedefop.europa.eu/files/unesco_ai_competency_framework_for_students_.pdf",
+    "file": "resources/sources/files/unesco-ai-cfs-2024.pdf",
+    "sha256": "bcc3643bb2ac358c1df70ff9dc9202a6f7f6f9d280fbee81d760f740241b6b64",
+    "bytes": 763226,
+    "snapshot": "http://web.archive.org/web/20261206072816/https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+    "snapshotChecked": "2026-12-06"
   },
   "cb-apcsp-redesign": {
     "snapshot": "http://web.archive.org/web/20261120020940/https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign",
@@ -92,5 +98,8 @@
     "snapshot": "http://web.archive.org/web/20261124151633/https://www.cde.ca.gov/ci/pl/aipolicy.asp",
     "snapshotChecked": "2026-12-06"
   },
-  "ca-ed-code-33328-5": {}
+  "ca-ed-code-33328-5": {
+    "snapshot": "http://web.archive.org/web/20261206072550/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=33328.5.&lawCode=EDUC",
+    "snapshotChecked": "2026-12-06"
+  }
 }
