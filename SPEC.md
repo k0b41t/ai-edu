@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.3 — under review
+**Status:** Draft v0.4 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -14,9 +14,9 @@ The guide must be readable and useful to **every stakeholder**: teachers, admini
 We start at graduation and plan backward:
 
 1. **Define the graduate.** What does an AI-literate graduate know, do and value at the end of grade 12?
-2. **Set band milestones.** Working down from grade 12: what must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?
-3. **Map the progression.** Lay out a scope and sequence showing how each strand develops band by band.
-4. **Then write units.** Lessons are written only after the profiles and scope are agreed (a later phase).
+1. **Set band milestones.** Working down from grade 12: what must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?
+2. **Map the progression.** Lay out a scope and sequence showing how each strand develops band by band.
+3. **Then write units.** Lessons are written only after the profiles and scope are agreed (a later phase).
 
 ### Grade bands
 
@@ -43,13 +43,19 @@ Builds on the general profile for students in Career Technical Education pathway
 
 Current ICT pathways for reference: Information Support and Services; Software and Systems Development; Games and Simulation; Networking.
 
-**Lead pathway: the owner's combined Systems + Networking pathway.** The CTE profile is written first for this course sequence, where it can be piloted directly:
+**Lead pathway: the combined Systems + Networking pathway.** The guide is planned for this pathway as it will run starting next school year, since that is when the guide will first be used. (Before the merge, the school ran two pathways: Exploring CS → AP CSP, and AP Networking → AP Cybersecurity.)
 
-| | Courses |
-|---|---|
-| Current Systems pathway | Exploring Computer Science → AP Computer Science Principles |
-| Current Networking pathway | AP Networking → AP Cybersecurity |
-| **Combined pathway (starting next school year)** | **AP CSP → AP Networking → AP Cybersecurity** |
+| Course | Typical grade | Window |
+|---|---|---|
+| AP Computer Science Principles | 9 or 10 | 9–10 |
+| AP Networking | 10 or 11 | 10–11 |
+| AP Cybersecurity | 11 or 12 | 11–12 |
+
+**Built-in flexibility:** students can take each course in either of two grades. AP students carry a heavy junior year and handle it differently, so the pathway does not assume a fixed grade for any course. This shapes the design:
+
+- AI outcomes for the CTE profile are tied to **courses, not grade levels**.
+- Each course assumes only what students bring from the **earliest** grade in its window (e.g., AP CSP assumes the end-of-grade-8 milestones).
+- Course outcomes stand on their own, so a student taking AP Networking in grade 10 or 11 gets the same experience.
 
 The CTE profile's "I can…" statements are mapped to these three courses, so each course has clear AI outcomes and the sequence builds toward the CTE profile. Exploring CS is kept in view as an on-ramp for the general profile. Other ICT pathways (Information Support and Services, Games and Simulation) may follow later.
 
@@ -105,20 +111,21 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 ## 9. Open questions
 
-1. **Course grade levels:** which grades usually take AP CSP, AP Networking and AP Cybersecurity? This sets where the CTE profile meets the 9–12 band milestones.
 2. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
 3. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
 4. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
-5. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
 
 ### Resolved
 
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
-- **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway. (2026-12-05)
+- **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)
+- **Course grade windows:** AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)
 
 ## 10. Change log
 
 - 2026-12-05 — v0.1 initial draft from kickoff conversation.
 - 2026-12-05 — v0.2 guide starts at TK; first CTE profile targets ICT → Digital Technology.
 - 2026-12-05 — v0.3 CTE profile leads with the combined AP CSP → AP Networking → AP Cybersecurity pathway.
+- 2026-12-05 — v0.4 planned for next year's combined pathway; flexible two-grade window per course.
