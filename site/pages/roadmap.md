@@ -6,10 +6,14 @@ updated: 2026-12-05
 
 ## Phase 0 — Foundation ✅
 
-- Project rules and specification agreed
-- This website set up to publish everything as it is written
+Completed December 5, 2026.
 
-## Phase 1 — CTE pathway AI guide (in progress)
+- Project rules and specification agreed
+- Source repository on GitHub, open source under the MIT License
+- This website, live at ai-ed.omegabluecs.com
+- Site design and logo
+
+## Phase 1 — CTE pathway AI guide (up next)
 
 AI learning targets for the combined Digital Technology pathway, planned for the next school year:
 
@@ -19,13 +23,12 @@ AI learning targets for the combined Digital Technology pathway, planned for the
 | AP Networking | 10 or 11 |
 | AP Cybersecurity | 11 or 12 |
 
-Planned pieces:
+Planned pieces, in order:
 
-- Administrator approval brief
-- CTE graduate profile
-- AI learning targets for each course
-- Pathway scope and sequence
-- Rationale with citations, and rubrics
+1. CTE graduate profile and AI learning targets for each course (outline first, for review)
+2. Pathway scope and sequence
+3. Rationale with citations, and rubrics
+4. Administrator approval brief summarizing all of the above
 
 ## Phase 2 — High school AI education
 

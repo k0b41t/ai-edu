@@ -45,7 +45,8 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 │   ├── 6-8/
 │   └── 9-12/
 ├── resources/         # glossary, rubrics/, stakeholders/, templates, brand/ (logo)
-├── site/              # website build: build.mjs, nav.json, pages/, assets/
+├── site/              # website build: build.mjs, nav.json, pages/, assets/, dist/
+├── handoffs/          # prompts that start each phase's chat
 └── archive/           # superseded material
 ```
 
@@ -57,6 +58,17 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 - **Theme:** sleek, modern dark dashboard. The only decorative color is the Vaporwave gradient, cyan → purple → magenta, used sparingly for accents (top line, logo mark, active nav item, divider). No illustrations, retro or arcade elements unless the owner asks. Atkinson Hyperlegible body text, Space Grotesk headings (Bunny Fonts). Keep every text color at WCAG AA contrast or better.
 - **Logo:** source files and usage rules are in `resources/brand/` (see its README). The site uses `logo.svg` for the header and favicon; `build.mjs` copies the logo files into `site/dist/`. Don't redraw or restyle the logo unless the owner asks.
 - **Website hosting:** Spacefast Space `spc_665f172efe5c49a9bd38219f78194f7c` (`pacific-nest`, team Om3g4b1u3's Team), live at https://ai-ed.omegabluecs.com/ (primary custom domain; DNS is two A records at GreenGeeks) and https://pacific-nest.space.fast/. Always republish to this Space after changing site content; never create a new Space.
+
+## Working in phases
+
+- Each phase runs in its **own chat**. A new chat starts by reading `CLAUDE.md`, `SPEC.md` and the latest file in `handoffs/`.
+- **Ending a phase** (do all of these before closing the chat):
+  1. Settle or record every open question that affects the next phase in `SPEC.md` § 9.
+  2. Update `SPEC.md` (status, phase notes, change log), `site/pages/roadmap.md`, and any other affected docs.
+  3. Rebuild and republish the website.
+  4. Write `handoffs/phase-N.md`: the prompt that starts the next phase's chat.
+  5. Save updated `CLAUDE.md`, `SPEC.md` and the handoff to the claude.ai Project.
+- **Related repos:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`) hold course lesson plans and projects. Claude has access to them; follow the same commit rules there.
 
 ## Communication
 

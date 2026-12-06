@@ -37,8 +37,8 @@
     <p class="kicker">About the project</p>
     <h1>Project Specification</h1>
     <p class="subtitle">The goals, scope and decisions behind this guide.</p>
-    <p class="meta">8 min read</p>
-    <div class="prose"><p><strong>Status:</strong> Draft v0.8 — under review
+    <p class="meta">9 min read</p>
+    <div class="prose"><p><strong>Status:</strong> v0.9 — Phase 0 complete; Phase 1 next
 <strong>Last updated:</strong> 2026-12-05</p>
 <h2>1. Purpose</h2>
 <p>Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.</p>
@@ -151,11 +151,14 @@
 <p>Before any guide content is built, everything gets a home:</p>
 <ul>
 <li><strong>Website:</strong> every document is published to a public website hosted on Spacefast at <a href="https://ai-ed.omegabluecs.com/">https://ai-ed.omegabluecs.com/</a>.</li>
+<li><strong>Status: complete (2026-12-05).</strong> Repo, website, custom domain, theme and logo are in place; see <code>handoffs/phase-1.md</code> for the handoff.</li>
 <li><strong>Style:</strong> Medium-style article pages (clean, readable, single column) with a left navigation panel that groups pages by phase. On phones, the panel opens from a menu button.</li>
 <li><strong>Single source:</strong> the markdown files in this repo are the source for the site. <code>site/build.mjs</code> turns them into web pages, and <code>site/nav.json</code> sets the order of the left panel. Adding a page means writing markdown and adding one line to <code>nav.json</code>.</li>
 </ul>
 <h3>Phase 1 — CTE pathway AI guide (first priority)</h3>
 <p>The AI guide for the combined Digital Technology pathway: AP CSP → AP Networking → AP Cybersecurity.</p>
+<p><strong>Order of work:</strong> (1) outline the CTE graduate profile and per-course AI targets for the owner to review, (2) write them in full with rationale and rubrics, (3) write the administrator approval brief that summarizes them.</p>
+<p><strong>Course repositories:</strong> the owner&#39;s course repos (<code>k0b41t/apcsp-course-repo</code>, <code>k0b41t/apnet-course-repo</code>, <code>k0b41t/apsec-course-repo</code>) are available to Claude. They will hold new lesson plans and projects as the three course curriculums are overhauled. This repo (<code>ai-edu</code>) holds the guide itself.</p>
 <table>
 <thead>
 <tr>
@@ -227,9 +230,14 @@
 <li>Every outcome maps to at least one AI4K12 Big Idea.</li>
 </ul>
 <h2>9. Open questions</h2>
-<p>None right now.</p>
+<ol>
+<li><strong>Course curriculum overhaul (for Phase 1 to settle first):</strong> the three course repos will receive new lesson plans and projects. Is that overhaul part of Phase 1, or its own phase after the AI targets are set? And what goes in each course repo versus <code>ai-edu</code>?</li>
+<li><strong>Auto-deploy:</strong> connect <code>k0b41t/ai-edu</code> to the Spacefast Space in the Spacefast dashboard (needs the owner&#39;s signed-in session). Until then, Claude publishes by hand using the steps in <code>CLAUDE.md</code>.</li>
+</ol>
 <h3>Resolved</h3>
 <ul>
+<li><strong>Phase 1 order:</strong> outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)</li>
+<li><strong>Working in phases:</strong> each phase runs in its own chat and ends with a handoff (see <code>CLAUDE.md</code>). (2026-12-05)</li>
 <li><strong>Research base:</strong> start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)</li>
 <li><strong>Audience priority:</strong> the CTE administrator comes first, since she approves adoption. (2026-12-05)</li>
 <li><strong>Sharing and licensing:</strong> fully open source and public, under the MIT License. (2026-12-05)</li>
@@ -251,6 +259,7 @@
 <li>2026-12-05 — v0.6 CTE profile is a self-contained track, separate from the general profile.</li>
 <li>2026-12-05 — v0.7 resolved open questions: living research base, admin-first audience, MIT License.</li>
 <li>2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.</li>
+<li>2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.</li>
 </ul>
 </div>
   </article>

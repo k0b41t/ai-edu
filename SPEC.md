@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.8 — under review
+**Status:** v0.9 — Phase 0 complete; Phase 1 next
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -97,12 +97,17 @@ The design still runs backward from grade 12, and the build order follows the ow
 Before any guide content is built, everything gets a home:
 
 - **Website:** every document is published to a public website hosted on Spacefast at https://ai-ed.omegabluecs.com/.
+- **Status: complete (2026-12-05).** Repo, website, custom domain, theme and logo are in place; see `handoffs/phase-1.md` for the handoff.
 - **Style:** Medium-style article pages (clean, readable, single column) with a left navigation panel that groups pages by phase. On phones, the panel opens from a menu button.
 - **Single source:** the markdown files in this repo are the source for the site. `site/build.mjs` turns them into web pages, and `site/nav.json` sets the order of the left panel. Adding a page means writing markdown and adding one line to `nav.json`.
 
 ### Phase 1 — CTE pathway AI guide (first priority)
 
 The AI guide for the combined Digital Technology pathway: AP CSP → AP Networking → AP Cybersecurity.
+
+**Order of work:** (1) outline the CTE graduate profile and per-course AI targets for the owner to review, (2) write them in full with rationale and rubrics, (3) write the administrator approval brief that summarizes them.
+
+**Course repositories:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`) are available to Claude. They will hold new lesson plans and projects as the three course curriculums are overhauled. This repo (`ai-edu`) holds the guide itself.
 
 | Deliverable | Location |
 |---|---|
@@ -156,10 +161,13 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-None right now.
+1. **Course curriculum overhaul (for Phase 1 to settle first):** the three course repos will receive new lesson plans and projects. Is that overhaul part of Phase 1, or its own phase after the AI targets are set? And what goes in each course repo versus `ai-edu`?
+2. **Auto-deploy:** connect `k0b41t/ai-edu` to the Spacefast Space in the Spacefast dashboard (needs the owner's signed-in session). Until then, Claude publishes by hand using the steps in `CLAUDE.md`.
 
 ### Resolved
 
+- **Phase 1 order:** outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)
+- **Working in phases:** each phase runs in its own chat and ends with a handoff (see `CLAUDE.md`). (2026-12-05)
 - **Research base:** start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)
 - **Audience priority:** the CTE administrator comes first, since she approves adoption. (2026-12-05)
 - **Sharing and licensing:** fully open source and public, under the MIT License. (2026-12-05)
@@ -181,3 +189,4 @@ None right now.
 - 2026-12-05 — v0.6 CTE profile is a self-contained track, separate from the general profile.
 - 2026-12-05 — v0.7 resolved open questions: living research base, admin-first audience, MIT License.
 - 2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.
+- 2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.
