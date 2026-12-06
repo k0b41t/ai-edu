@@ -105,5 +105,6 @@
   "bls-ooh": {
     "snapshot": "http://web.archive.org/web/20261201175457/https://www.bls.gov/ooh/",
     "snapshotChecked": "2026-12-06"
-  }
+  },
+  "mikrotik-chr-licensing": {}
 }
