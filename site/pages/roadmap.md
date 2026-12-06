@@ -24,9 +24,14 @@ Completed December 5, 2026.
 - [Administrator approval brief](../../resources/stakeholders/admin-brief-cte.md)
 - [Source Library](../../resources/sources/README.md): the paper trail for every source
 
-## Phase 1B — Course curriculum overhaul (up next)
+## Phase 1B — Course curriculum overhaul (in progress)
 
-After the Phase 1 targets are approved, each of the three courses is rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
+Started December 5, 2026. Each of the three courses is rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
+
+- Build order: AP Computer Science Principles, then AP Networking, then AP Cybersecurity
+- Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
+- College Board resources (AP Classroom questions, Progress Checks, AI labs) are used as published, with new lessons built around them
+- Next: the AP CSP course outline
 
 ## Phase 2 — High school AI education
 

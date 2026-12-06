@@ -190,15 +190,15 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Any changes she asks for are made before Phase 1B lessons rely on the targets.
+1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Not yet presented (2026-12-05). Phase 1B drafts against the current targets; any changes she asks for are made in the targets first, then carried into the lessons.
 2. **Final AP CSP Course and Exam Description (spring 2027):** re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027.
-3. **Phase 1B setup (settle at the start of Phase 1B):** the order in which the three courses are rebuilt (all three run in 2027–28), the lesson and project template for the course repos, and how the College Board's own resources (AP Classroom, AP CSP AI labs) fit alongside new lessons.
-4. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
-5. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
-6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile; California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
+3. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
+4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
+5. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile; California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
 
 ### Resolved
 
+- **Phase 1B setup:** courses are rebuilt in pathway order, AP CSP → AP Networking → AP Cybersecurity. Each course repo has a folder per unit (`units/NN-name/`) with a unit README (header, College Board topics, AI target IDs), one file per lesson, and `labs/`, `projects/` and `handouts/` folders. College Board resources (AP Classroom topic questions, Progress Checks, the AP CSP AI labs) are used as published: lessons name the resource to use by topic without copying it, and new lessons cover the rest. (2026-12-05)
 - **Student AI accounts:** students use district-approved, district-provisioned AI tools; the guide names AI by type, not product, and states best practices. Safeguards and warnings go in lesson plans. (2026-12-05)
 - **Course sequence:** AI targets build course to course; AP Networking may be skipped with owner approval when a student has shown the needed skills. (2026-12-05)
 - **Sensitive topics in AP courses:** deepfakes, voice cloning and AI's effect on jobs are in scope for these AP courses; safeguards live in lessons and projects. (2026-12-05)
@@ -234,3 +234,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-05 — v0.11 Sources re-checked: added CSTA 2026 standards, College Board course frameworks, NICE AI Security and NIST Cyber AI Profile; AILit domains updated to final names. Course sequence builds (AP Networking skippable with owner approval). Students use district-provisioned AI tools, named by type.
 - 2026-12-05 — v0.12 Added the Source Library: cited sources are saved in the repo when licensing allows, and archived as snapshots otherwise.
 - 2026-12-05 — v0.13 Phase 1 complete: CTE graduate profile, 20 course targets mapped to College Board frameworks, scope and sequence, rationale, rubrics, AI tool access, administrator brief and Source Library published. Open questions for Phase 1B recorded.
+- 2026-12-05 — v0.14 Phase 1B started. Settled the Phase 1B setup question: build order (CSP → Networking → Cybersecurity), folder-per-unit lesson template, and use of College Board resources. Source Library archiver can now try backup download links.
