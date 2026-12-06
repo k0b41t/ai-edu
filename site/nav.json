@@ -119,6 +119,13 @@
       "dir": "apcsp-course-repo",
       "section": "Phase 1B · AP CSP Course (draft)",
       "before": "Resources"
+    },
+    {
+      "slug": "ap-networking-course",
+      "repo": "k0b41t/apnet-course-repo",
+      "dir": "apnet-course-repo",
+      "section": "Phase 1B · AP Networking Course (draft)",
+      "before": "Resources"
     }
   ]
 }

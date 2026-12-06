@@ -32,7 +32,7 @@ Started December 5, 2026. Each of the three courses is rebuilt in its own reposi
 - Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
 - College Board resources (AP Classroom questions, Progress Checks, AI labs) are used as published, with new lessons built around them
 - **AP Computer Science Principles:** outline approved; full course drafted in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days. Units 1 and 2 approved; Units 3–5 and the project are drafted for review. Drafts are published on this site under **Phase 1B · AP CSP Course (draft)**.
-- **AP Networking:** next — source check and outline
+- **AP Networking:** outline approved (MikroTik and RouterOS labs); [course repository](https://github.com/k0b41t/apnet-course-repo) set up with lab safety, the skip check and [Unit 1](/ap-networking-course/units/01-my-connections/) drafted for review. Drafts are published on this site under **Phase 1B · AP Networking Course (draft)**.
 
 ## Phase 2 — High school AI education
 

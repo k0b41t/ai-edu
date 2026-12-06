@@ -42,6 +42,10 @@ jobs:
         with:
           repository: k0b41t/apcsp-course-repo
           path: .courses/apcsp-course-repo
+      - uses: actions/checkout@v4
+        with:
+          repository: k0b41t/apnet-course-repo
+          path: .courses/apnet-course-repo
       - name: Rebuild website
         run: |
           cd site && npm ci && node build.mjs
