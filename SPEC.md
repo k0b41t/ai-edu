@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.2 — under review
+**Status:** Draft v0.3 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -42,6 +42,16 @@ Builds on the general profile for students in Career Technical Education pathway
 **First sector: Information and Communication Technologies (ICT) → Digital Technology.** California is updating its CTE Model Curriculum Standards to align with the Advance CTE National Career Clusters, and the ICT sector becomes the **Digital Technology** career cluster. The profile is written for Digital Technology and maps to the current ICT standards in the meantime. When the new Digital Technology standards are adopted, we update the mapping.
 
 Current ICT pathways for reference: Information Support and Services; Software and Systems Development; Games and Simulation; Networking.
+
+**Lead pathway: the owner's combined Systems + Networking pathway.** The CTE profile is written first for this course sequence, where it can be piloted directly:
+
+| | Courses |
+|---|---|
+| Current Systems pathway | Exploring Computer Science → AP Computer Science Principles |
+| Current Networking pathway | AP Networking → AP Cybersecurity |
+| **Combined pathway (starting next school year)** | **AP CSP → AP Networking → AP Cybersecurity** |
+
+The CTE profile's "I can…" statements are mapped to these three courses, so each course has clear AI outcomes and the sequence builds toward the CTE profile. Exploring CS is kept in view as an on-ramp for the general profile. Other ICT pathways (Information Support and Services, Games and Simulation) may follow later.
 
 Other CTE sectors may follow in later versions.
 
@@ -95,7 +105,7 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 ## 9. Open questions
 
-1. **ICT pathways:** should the CTE profile cover all ICT/Digital Technology pathways equally, or lead with specific ones (e.g., Networking, Software and Systems Development)?
+1. **Course grade levels:** which grades usually take AP CSP, AP Networking and AP Cybersecurity? This sets where the CTE profile meets the 9–12 band milestones.
 2. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
 3. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
 4. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
@@ -105,8 +115,10 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
+- **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway. (2026-12-05)
 
 ## 10. Change log
 
 - 2026-12-05 — v0.1 initial draft from kickoff conversation.
 - 2026-12-05 — v0.2 guide starts at TK; first CTE profile targets ICT → Digital Technology.
+- 2026-12-05 — v0.3 CTE profile leads with the combined AP CSP → AP Networking → AP Cybersecurity pathway.
