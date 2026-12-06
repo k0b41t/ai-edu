@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.11 — Phase 1 in progress
+**Status:** v0.12 — Phase 1 in progress
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -80,7 +80,7 @@ The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research
 - **California CTE standards:** current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.
 - **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
 
-Each framework claim in the guide cites its source and carries a "last verified" date.
+Each framework claim in the guide cites its source and carries a "last verified" date. Every source is also recorded in the **Source Library** (`resources/sources/`): openly licensed documents are saved in the repo and every source gets a permanent web-archive snapshot, so decision makers can follow the paper trail.
 
 **Living research base.** AI and the research on teaching it change quickly. The frameworks above are a starting point, not a fixed list:
 
@@ -218,3 +218,4 @@ _None right now._
 - 2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.
 - 2026-12-05 — v0.10 Phase 1 started. Settled open question 1: course overhaul is Phase 1B (whole course per repo); what-vs-how split between `ai-edu` and course repos.
 - 2026-12-05 — v0.11 Sources re-checked: added CSTA 2026 standards, College Board course frameworks, NICE AI Security and NIST Cyber AI Profile; AILit domains updated to final names. Course sequence builds (AP Networking skippable with owner approval). Students use district-provisioned AI tools, named by type.
+- 2026-12-05 — v0.12 Added the Source Library: cited sources are saved in the repo when licensing allows, and archived as snapshots otherwise.

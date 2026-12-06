@@ -53,6 +53,11 @@
           "navTitle": "Glossary"
         },
         {
+          "slug": "sources",
+          "source": "resources/sources/README.md",
+          "navTitle": "Source library"
+        },
+        {
           "slug": "rubrics-ap-csp",
           "source": "resources/rubrics/cte/ap-csp.md",
           "navTitle": "Rubrics: AP CSP"

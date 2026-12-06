@@ -1,0 +1,45 @@
+name: Fetch sources
+
+# Downloads openly licensed sources into resources/sources/files/ and records
+# Wayback Machine snapshots for every source in resources/sources/sources.lock.json.
+on:
+  push:
+    branches: [main]
+    paths:
+      - resources/sources/sources.json
+      - .github/scripts/fetch_sources.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sources
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and archive
+        run: python .github/scripts/fetch_sources.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Rebuild website
+        run: |
+          cd site && npm ci && node build.mjs
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add resources/sources site/dist
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Archive sources: downloads and Wayback snapshots"
+          git pull --rebase origin main
+          git push origin HEAD:main
