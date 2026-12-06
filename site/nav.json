@@ -7,14 +7,41 @@
     {
       "title": "Start here",
       "pages": [
-        { "slug": "index", "source": "site/pages/home.md", "navTitle": "Welcome" },
-        { "slug": "roadmap", "source": "site/pages/roadmap.md", "navTitle": "Roadmap" }
+        {
+          "slug": "index",
+          "source": "site/pages/home.md",
+          "navTitle": "Welcome"
+        },
+        {
+          "slug": "roadmap",
+          "source": "site/pages/roadmap.md",
+          "navTitle": "Roadmap"
+        }
       ]
     },
     {
       "title": "Phase 1 · CTE Pathway",
       "pages": [
-        { "slug": "cte", "source": "curriculum/cte/overview.md", "navTitle": "Pathway overview" }
+        {
+          "slug": "cte",
+          "source": "curriculum/cte/overview.md",
+          "navTitle": "Pathway overview"
+        },
+        {
+          "slug": "cte-graduate-profile",
+          "source": "curriculum/cte/graduate-profile-cte.md",
+          "navTitle": "Graduate profile"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "pages": [
+        {
+          "slug": "glossary",
+          "source": "resources/glossary.md",
+          "navTitle": "Glossary"
+        }
       ]
     },
     {

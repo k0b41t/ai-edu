@@ -4,7 +4,7 @@ subtitle: AI learning targets for the Digital Technology pathway — AP CSP, AP 
 updated: 2026-12-05
 ---
 
-> **Status: in progress.** This section will fill in as Phase 1 is written. The first piece will be an approval brief for the CTE administrator.
+> **Status: in progress.** Pages appear here as Phase 1 is written. Published so far: the [CTE graduate profile](graduate-profile-cte.md).
 
 ## The pathway
 
