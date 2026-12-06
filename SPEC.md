@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.12 — Phase 1 in progress
+**Status:** v0.13 — Phase 1 complete; Phase 1B next
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -116,11 +116,20 @@ The AI guide for the combined Digital Technology pathway: AP CSP → AP Networki
 
 **Course repositories:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`) are available to Claude. Phase 1 sets the AI targets only; the courses themselves are overhauled in Phase 1B. **What vs. how:** this repo (`ai-edu`) holds what is taught, why and how it is assessed (profile, targets, rationale, rubrics, scope and sequence). The course repos hold how it is taught.
 
+**Status: complete (2026-12-05).** 8 graduate profile statements (P1–P8) and 20 course targets (CSP-1–7, NET-1–6, SEC-1–7), each mapped to its College Board framework and labeled CB (required) or EXT (pathway extension): 16 draw on College Board requirements, 4 are extensions. All published on the website.
+
 | Deliverable | Location |
 |---|---|
 | CTE graduate profile | `curriculum/cte/graduate-profile-cte.md` |
-| AI outcomes per course (AP CSP, AP Networking, AP Cybersecurity) | `curriculum/cte/` |
+| AI targets per course | `curriculum/cte/ap-csp.md`, `ap-networking.md`, `ap-cybersecurity.md` |
 | Pathway scope and sequence | `curriculum/cte/scope-and-sequence.md` |
+| Rationale with citations | `curriculum/cte/rationale.md` |
+| Rubrics (four levels per target) | `resources/rubrics/cte/` |
+| AI tool access best practices | `curriculum/cte/ai-tool-access.md` |
+| Administrator approval brief | `resources/stakeholders/admin-brief-cte.md` |
+| Glossary (started) | `resources/glossary.md` |
+| Source Library | `resources/sources/` (register, saved copies, snapshots) |
+| Approved outline (archived) | `archive/phase-1/outline-cte-targets.md` |
 
 ### Phase 1B — Course curriculum overhaul
 
@@ -181,7 +190,12 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-_None right now._
+1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Any changes she asks for are made before Phase 1B lessons rely on the targets.
+2. **Final AP CSP Course and Exam Description (spring 2027):** re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027.
+3. **Phase 1B setup (settle at the start of Phase 1B):** the order in which the three courses are rebuilt (all three run in 2027–28), the lesson and project template for the course repos, and how the College Board's own resources (AP Classroom, AP CSP AI labs) fit alongside new lessons.
+4. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
+5. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
+6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile; California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
 
 ### Resolved
 
@@ -219,3 +233,4 @@ _None right now._
 - 2026-12-05 — v0.10 Phase 1 started. Settled open question 1: course overhaul is Phase 1B (whole course per repo); what-vs-how split between `ai-edu` and course repos.
 - 2026-12-05 — v0.11 Sources re-checked: added CSTA 2026 standards, College Board course frameworks, NICE AI Security and NIST Cyber AI Profile; AILit domains updated to final names. Course sequence builds (AP Networking skippable with owner approval). Students use district-provisioned AI tools, named by type.
 - 2026-12-05 — v0.12 Added the Source Library: cited sources are saved in the repo when licensing allows, and archived as snapshots otherwise.
+- 2026-12-05 — v0.13 Phase 1 complete: CTE graduate profile, 20 course targets mapped to College Board frameworks, scope and sequence, rationale, rubrics, AI tool access, administrator brief and Source Library published. Open questions for Phase 1B recorded.

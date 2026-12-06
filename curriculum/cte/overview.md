@@ -4,7 +4,7 @@ subtitle: AI learning targets for the Digital Technology pathway — AP CSP, AP 
 updated: 2026-12-05
 ---
 
-> **Status: in progress.** Pages appear here as Phase 1 is written. Published so far: the [administrator approval brief](../../resources/stakeholders/admin-brief-cte.md), the [CTE graduate profile](graduate-profile-cte.md), [AP CSP targets](ap-csp.md), [AP Networking targets](ap-networking.md), [AP Cybersecurity targets](ap-cybersecurity.md), [scope and sequence](scope-and-sequence.md), [AI tool access](ai-tool-access.md) and the [rationale](rationale.md).
+> **Status: Phase 1 complete (December 5, 2026), pending administrator approval.** Published: the [administrator approval brief](../../resources/stakeholders/admin-brief-cte.md), the [CTE graduate profile](graduate-profile-cte.md), [AP CSP targets](ap-csp.md), [AP Networking targets](ap-networking.md), [AP Cybersecurity targets](ap-cybersecurity.md), [scope and sequence](scope-and-sequence.md), [AI tool access](ai-tool-access.md) and the [rationale](rationale.md).
 
 ## The pathway
 

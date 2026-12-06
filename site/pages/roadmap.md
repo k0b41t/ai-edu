@@ -13,24 +13,18 @@ Completed December 5, 2026.
 - This website, live at ai-ed.omegabluecs.com
 - Site design and logo
 
-## Phase 1 — CTE pathway AI guide (in progress)
+## Phase 1 — CTE pathway AI guide ✅
 
-AI learning targets for the combined Digital Technology pathway, planned for the next school year:
+Completed December 5, 2026.
 
-| Course | Typical grade |
-|---|---|
-| AP Computer Science Principles | 9 or 10 |
-| AP Networking | 10 or 11 |
-| AP Cybersecurity | 11 or 12 |
+- [CTE graduate profile](../../curriculum/cte/graduate-profile-cte.md): eight "I can…" statements
+- AI targets for [AP CSP](../../curriculum/cte/ap-csp.md), [AP Networking](../../curriculum/cte/ap-networking.md) and [AP Cybersecurity](../../curriculum/cte/ap-cybersecurity.md), built on the College Board course frameworks
+- [Scope and sequence](../../curriculum/cte/scope-and-sequence.md), [rationale](../../curriculum/cte/rationale.md) and four-level rubrics for every target
+- [AI tool access](../../curriculum/cte/ai-tool-access.md) best practices
+- [Administrator approval brief](../../resources/stakeholders/admin-brief-cte.md)
+- [Source Library](../../resources/sources/README.md): the paper trail for every source
 
-Planned pieces, in order:
-
-1. CTE graduate profile and AI learning targets for each course (outline first, for review)
-2. Pathway scope and sequence
-3. Rationale with citations, and rubrics
-4. Administrator approval brief summarizing all of the above
-
-## Phase 1B — Course curriculum overhaul
+## Phase 1B — Course curriculum overhaul (up next)
 
 After the Phase 1 targets are approved, each of the three courses is rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
 
