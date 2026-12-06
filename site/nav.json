@@ -31,6 +31,16 @@
           "slug": "cte-graduate-profile",
           "source": "curriculum/cte/graduate-profile-cte.md",
           "navTitle": "Graduate profile"
+        },
+        {
+          "slug": "cte-ap-csp",
+          "source": "curriculum/cte/ap-csp.md",
+          "navTitle": "AP CSP targets"
+        },
+        {
+          "slug": "cte-rationale",
+          "source": "curriculum/cte/rationale.md",
+          "navTitle": "Rationale"
         }
       ]
     },
@@ -41,6 +51,11 @@
           "slug": "glossary",
           "source": "resources/glossary.md",
           "navTitle": "Glossary"
+        },
+        {
+          "slug": "rubrics-ap-csp",
+          "source": "resources/rubrics/cte/ap-csp.md",
+          "navTitle": "Rubrics: AP CSP"
         }
       ]
     },
