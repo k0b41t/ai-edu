@@ -53,6 +53,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 - Each unit file opens with: grade band, duration, learning objectives, materials, standards alignment.
 - A shared `resources/glossary.md` defines AI terms once; units link to it rather than redefining.
 - Every page on the website is a markdown file in this repo. Markdown files can start with front matter (`title`, `subtitle`, `updated`). New pages get a line in `site/nav.json`; run `node site/build.mjs` to build the site into `site/dist/`.
+- **Website hosting:** Spacefast Space `spc_665f172efe5c49a9bd38219f78194f7c` (`pacific-nest`, team Om3g4b1u3's Team), live at https://pacific-nest.space.fast/. Always republish to this Space after changing site content; never create a new Space. Planned custom domain: `ai-ed.omegabluecs.com`.
 
 ## Communication
 
