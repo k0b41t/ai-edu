@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.5 — under review
+**Status:** Draft v0.6 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -29,7 +29,7 @@ We start at graduation and plan backward:
 
 ## 3. Two graduate profiles
 
-The guide defines **two exit profiles** that share a common core:
+The guide defines **two separate exit profiles**. The CTE profile is its own track of workforce-focused learning targets, not a layer on top of the general profile, so the two can be built independently.
 
 ### 3a. General graduate profile (all students)
 
@@ -37,7 +37,7 @@ Every graduate can understand, use and question AI as a citizen, learner and con
 
 ### 3b. CTE graduate profile (workforce-ready)
 
-Builds on the general profile for students in Career Technical Education pathways. These graduates can also apply AI tools to real workplace tasks in their industry sector, meet professional and ethical standards for AI use on the job, evaluate AI tools for a workplace need, and explain how AI is changing roles in their field.
+For students in Career Technical Education pathways. These graduates can apply AI tools to real workplace tasks in their industry sector, meet professional and ethical standards for AI use on the job, evaluate AI tools for a workplace need, and explain how AI is changing roles in their field.
 
 **First sector: Information and Communication Technologies (ICT) → Digital Technology.** California is updating its CTE Model Curriculum Standards to align with the Advance CTE National Career Clusters, and the ICT sector becomes the **Digital Technology** career cluster. The profile is written for Digital Technology and maps to the current ICT standards in the meantime. When the new Digital Technology standards are adopted, we update the mapping.
 
@@ -54,7 +54,7 @@ Current ICT pathways for reference: Information Support and Services; Software a
 **Built-in flexibility:** students can take each course in either of two grades. AP students carry a heavy junior year and handle it differently, so the pathway does not assume a fixed grade for any course. This shapes the design:
 
 - AI outcomes for the CTE profile are tied to **courses, not grade levels**.
-- Each course assumes only what students bring from the **earliest** grade in its window (e.g., AP CSP assumes the end-of-grade-8 milestones).
+- CTE learning targets are **self-contained**. They don't assume any general AI literacy instruction, so the pathway works whether or not students have had it.
 - Course outcomes stand on their own, so a student taking AP Networking in grade 10 or 11 gets the same experience.
 
 The CTE profile's "I can…" statements are mapped to these three courses, so each course has clear AI outcomes and the sequence builds toward the CTE profile. Exploring CS is kept in view as an on-ramp for the general profile. Other ICT pathways (Information Support and Services, Games and Simulation) may follow later.
@@ -142,13 +142,13 @@ These are produced with each phase, not saved for the end:
 2. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
 3. **Sharing:** the guide starts with the owner's pathway. Will it later be shared with the district or publicly? This affects how local the examples are.
 4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
-5. **General literacy in Phase 1:** the CTE profile builds on the general profile, which comes in Phase 2. Should Phase 1 include a short draft of the general grade 12 profile as a baseline, or should CTE outcomes cover the general basics on their own?
 
 ### Resolved
 
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
 - **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)
+- **CTE independence:** CTE learning targets are a separate track from the general guide, so Phase 1 (CTE) goes first without waiting for the general profile. (2026-12-05)
 - **Build order:** Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)
 - **Course grade windows:** AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)
 
@@ -159,3 +159,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-05 — v0.3 CTE profile leads with the combined AP CSP → AP Networking → AP Cybersecurity pathway.
 - 2026-12-05 — v0.4 planned for next year's combined pathway; flexible two-grade window per course.
 - 2026-12-05 — v0.5 phased build order; rationale, rubrics and stakeholder docs now in scope.
+- 2026-12-05 — v0.6 CTE profile is a self-contained track, separate from the general profile.
