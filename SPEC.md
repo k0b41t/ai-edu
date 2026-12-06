@@ -198,6 +198,7 @@ These are produced with each phase, not saved for the end:
 
 ### Resolved
 
+- **AP CSP course decisions:** Python is the course language (check it against the College Board's approved list, due summer 2027); optional Unit 5 is taught after the AP Exam; the AI Create Project runs mid March to April 30; deepfakes and voice cloning are taught as detection and harms only, with no student creation. Approved outline archived in `archive/phase-1b/outline-apcsp-course.md`. (2026-12-05)
 - **Phase 1B setup:** courses are rebuilt in pathway order, AP CSP → AP Networking → AP Cybersecurity. Each course repo has a folder per unit (`units/NN-name/`) with a unit README (header, College Board topics, AI target IDs), one file per lesson, and `labs/`, `projects/` and `handouts/` folders. College Board resources (AP Classroom topic questions, Progress Checks, the AP CSP AI labs) are used as published: lessons name the resource to use by topic without copying it, and new lessons cover the rest. (2026-12-05)
 - **Student AI accounts:** students use district-approved, district-provisioned AI tools; the guide names AI by type, not product, and states best practices. Safeguards and warnings go in lesson plans. (2026-12-05)
 - **Course sequence:** AI targets build course to course; AP Networking may be skipped with owner approval when a student has shown the needed skills. (2026-12-05)
@@ -235,3 +236,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-05 — v0.12 Added the Source Library: cited sources are saved in the repo when licensing allows, and archived as snapshots otherwise.
 - 2026-12-05 — v0.13 Phase 1 complete: CTE graduate profile, 20 course targets mapped to College Board frameworks, scope and sequence, rationale, rubrics, AI tool access, administrator brief and Source Library published. Open questions for Phase 1B recorded.
 - 2026-12-05 — v0.14 Phase 1B started. Settled the Phase 1B setup question: build order (CSP → Networking → Cybersecurity), folder-per-unit lesson template, and use of College Board resources. Source Library archiver can now try backup download links.
+- 2026-12-05 — v0.15 AP CSP course outline approved and course repo set up; Unit 1 drafted for owner review.
