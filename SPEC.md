@@ -141,8 +141,8 @@ These are produced with each phase, not saved for the end:
 1. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
 2. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
 3. **Sharing:** the guide starts with the owner's pathway. Will it later be shared with the district or publicly? This affects how local the examples are.
-5. **General literacy in Phase 1:** the CTE profile builds on the general profile, which comes in Phase 2. Should Phase 1 include a short draft of the general grade 12 profile as a baseline, or should CTE outcomes cover the general basics on their own?
 4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+5. **General literacy in Phase 1:** the CTE profile builds on the general profile, which comes in Phase 2. Should Phase 1 include a short draft of the general grade 12 profile as a baseline, or should CTE outcomes cover the general basics on their own?
 
 ### Resolved
 
