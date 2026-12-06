@@ -111,9 +111,9 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 ## 9. Open questions
 
-2. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
-3. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
-4. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
+1. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
+2. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
+3. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
 4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
 
 ### Resolved
