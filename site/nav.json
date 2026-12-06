@@ -43,6 +43,11 @@
           "navTitle": "AP Networking targets"
         },
         {
+          "slug": "cte-ap-cybersecurity",
+          "source": "curriculum/cte/ap-cybersecurity.md",
+          "navTitle": "AP Cybersecurity targets"
+        },
+        {
           "slug": "cte-rationale",
           "source": "curriculum/cte/rationale.md",
           "navTitle": "Rationale"
@@ -71,6 +76,11 @@
           "slug": "rubrics-ap-networking",
           "source": "resources/rubrics/cte/ap-networking.md",
           "navTitle": "Rubrics: AP Networking"
+        },
+        {
+          "slug": "rubrics-ap-cybersecurity",
+          "source": "resources/rubrics/cte/ap-cybersecurity.md",
+          "navTitle": "Rubrics: AP Cybersecurity"
         }
       ]
     },

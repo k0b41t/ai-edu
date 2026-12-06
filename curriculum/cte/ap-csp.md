@@ -128,7 +128,7 @@ Each target has a four-level rubric: [AP CSP rubrics](../../resources/rubrics/ct
 
 ## Sources
 
-All last verified 2026-12-05.
+All last verified 2026-12-05. Saved copies and snapshots are in the [Source Library](../../resources/sources/README.md).
 
 - College Board. *AP Computer Science Principles redesign* (effective fall 2027). https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
 - College Board. *AP Computer Science Principles Course Framework, effective fall 2027* (preview). https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf

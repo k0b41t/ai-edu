@@ -44,6 +44,18 @@ AP Networking launches nationally in 2027–28 [9]. Its framework already asks s
 - **NET-5 How machine learning watches the network (EXT).** The framework covers network monitoring (Topic 4.5) but not machine learning [8]. AP Cybersecurity expects students to understand probabilistic AI threat detection and alert thresholds (LO 3.5.B) [10], and NIST names AI-enabled cyber defense as a core focus area [13]. Teaching it here develops P1 and P5 and matches AI4K12 Big Ideas 1 and 3 [1].
 - **NET-6 AI on the network, and AI in network jobs (EXT).** AI services place new demands on network planning and growth (Topics 3.1, 4.6) [8] and on ICT B6.0 (assess network applications and infrastructure) [14]. The careers strand continues P8, which the CSTA/AI4K12 priorities [2] and NIST's workforce analysis [18] support.
 
+## AP Cybersecurity
+
+AP Cybersecurity is the completer course, so it assesses mastery of P1–P6 and P8. Its framework has two AI topics and repeats "with and without the support of AI" across its risk-analysis skills [10], and its credential validates the same skill [11].
+
+- **SEC-1 Analyze risk with and without AI (CB).** Skills 1.A, 1.C and 1.D ask students to identify, evaluate and document risks with and without AI support, and Collaborate skill 4.C asks them to implement AI as a collaboration tool [10]. The AP Cybersecurity credential validates "identifying, evaluating, and documenting threats and solutions with and without the support of artificial intelligence" [11]. This is mastery evidence for P2 and P3.
+- **SEC-2 Recognize AI-enabled attacks (CB).** Topic 1.4 covers voice cloning and impersonation, AI-generated phishing, AI-driven reconnaissance and AI-enhanced malware, with protections [10]. NIST names thwarting AI-enabled attacks as one of three focus areas of its Cyber AI Profile [13]. The owner approved deepfakes and voice cloning as topics for these AP students, with safeguards written into lessons.
+- **SEC-3 Attacks on AI systems, and controls (CB + EXT).** Topic 1.4 includes prompt extraction from language models and poisoning of training data [10]. Applying layered controls to AI applications and agents extends Topics 5.1, 5.2 and 5.5 and matches NIST's "securing AI systems" focus area [13] and the NICE AI Security Competency Area [12].
+- **SEC-4 Use AI in cyber defense (CB).** Topic 1.5 covers AI reviewing firewall rules, analyzing code, suggesting detection rules and sorting events, with human review required [10]. This matches NIST's AI-enabled cyber defense focus area [13].
+- **SEC-5 AI threat detection and alert thresholds (CB).** LO 3.5.B explains that AI detection models are probabilistic and that organizations set alert thresholds that trade missed attacks against false alerts [10]. It completes P1 by applying how AI works to a security decision.
+- **SEC-6 Law, policy and recommending AI for security (EXT).** Skills 2.C–2.D ask students to evaluate risk-management strategies [10]; the pathway extends this to AI tools and policies. California's model AI policy and guidance set the privacy, acceptable-use and accountability expectations students apply [15][16], and ICT 8.3 and 8.8 call for ethical and legal practice [14]. This is mastery evidence for P4 and P6.
+- **SEC-7 AI and cybersecurity careers (EXT).** NIST's NICE program reports that AI is reshaping cybersecurity work and has added AI security knowledge and skills to the NICE Framework [12][18]. The target completes P8 and supports ICT 3.0 (career planning) [14].
+
 ## Sources
 
 All last verified 2026-12-05. Saved copies and permanent snapshots are in the [Source Library](../../resources/sources/README.md).
