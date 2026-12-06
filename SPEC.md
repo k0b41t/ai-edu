@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** Draft v0.4 — under review
+**Status:** Draft v0.5 — under review
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -82,18 +82,44 @@ Each framework claim in the guide cites its source and carries a "last verified"
 
 The scope and sequence shows, for each milestone, where it is taught (which subject or standalone unit).
 
-## 6. Version 1 deliverables
+## 6. Build order and deliverables
 
-| # | Deliverable | Location |
-|---|---|---|
-| 1 | General graduate profile | `curriculum/graduate-profile-general.md` |
-| 2 | CTE graduate profile | `curriculum/graduate-profile-cte.md` |
-| 3 | Band milestones (end of 2, 5, 8, 12) | `curriculum/milestones.md` |
-| 4 | K–12 scope and sequence map | `curriculum/scope-and-sequence.md` |
-| 5 | Shared glossary | `resources/glossary.md` |
-| 6 | Teacher-facing overview | `README.md` |
+The design still runs backward from grade 12, and the build order follows the owner's teaching load, starting where the guide can be used first.
 
-**Out of scope for v1:** full lesson plans, teacher PD materials, standalone parent/admin guides. These come in later versions.
+### Phase 1 — CTE pathway AI guide (first priority)
+
+The AI guide for the combined Digital Technology pathway: AP CSP → AP Networking → AP Cybersecurity.
+
+| Deliverable | Location |
+|---|---|
+| CTE graduate profile | `curriculum/cte/graduate-profile-cte.md` |
+| AI outcomes per course (AP CSP, AP Networking, AP Cybersecurity) | `curriculum/cte/` |
+| Pathway scope and sequence | `curriculum/cte/scope-and-sequence.md` |
+
+### Phase 2 — High school AI education (second priority)
+
+AI literacy for all 9–12 students, with math as the first subject for integrated lessons.
+
+| Deliverable | Location |
+|---|---|
+| General graduate profile | `curriculum/graduate-profile-general.md` |
+| Grade 9–12 milestones | `curriculum/milestones.md` |
+| Integrated AI lessons in high school math | `curriculum/9-12/math/` |
+
+### Phase 3 — Grades 8 down to TK
+
+Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets milestones and a scope and sequence that lead into the band above.
+
+### Built alongside every phase
+
+These are produced with each phase, not saved for the end:
+
+- **Rationale:** why each outcome is included, with citations to research and policy.
+- **Rubrics:** for assessing each outcome. They live in `resources/rubrics/`.
+- **Stakeholder documents:** short, cited documents for administrators, families and students. They explain what is being taught, why, and how AI is used safely. They live in `resources/stakeholders/`.
+- **Glossary:** `resources/glossary.md`, grown as terms are introduced.
+
+**Not in scope for now:** teacher PD materials.
 
 ## 7. Accessibility for all stakeholders
 
@@ -106,14 +132,16 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 
 - A parent can read the general graduate profile and understand what their child will learn.
 - A teacher can find their grade and see what students should already know, what to teach now, and what comes next.
-- Every grade 12 outcome traces back to TK–2 foundations in the scope and sequence.
+- Every grade 12 outcome traces back to TK–2 foundations in the scope and sequence (once Phase 3 is complete).
+- Every outcome has a written rationale with citations and a rubric.
 - Every outcome maps to at least one AI4K12 Big Idea.
 
 ## 9. Open questions
 
 1. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
 2. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
-3. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
+3. **Sharing:** the guide starts with the owner's pathway. Will it later be shared with the district or publicly? This affects how local the examples are.
+5. **General literacy in Phase 1:** the CTE profile builds on the general profile, which comes in Phase 2. Should Phase 1 include a short draft of the general grade 12 profile as a baseline, or should CTE outcomes cover the general basics on their own?
 4. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
 
 ### Resolved
@@ -121,6 +149,7 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 - **TK or K?** The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)
 - **First CTE sector:** ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)
 - **Lead pathway:** the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)
+- **Build order:** Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)
 - **Course grade windows:** AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)
 
 ## 10. Change log
@@ -129,3 +158,4 @@ The scope and sequence shows, for each milestone, where it is taught (which subj
 - 2026-12-05 — v0.2 guide starts at TK; first CTE profile targets ICT → Digital Technology.
 - 2026-12-05 — v0.3 CTE profile leads with the combined AP CSP → AP Networking → AP Cybersecurity pathway.
 - 2026-12-05 — v0.4 planned for next year's combined pathway; flexible two-grade window per course.
+- 2026-12-05 — v0.5 phased build order; rationale, rubrics and stakeholder docs now in scope.

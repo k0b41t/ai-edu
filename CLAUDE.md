@@ -38,11 +38,12 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 ├── SPEC.md            # objectives, scope, deliverables
 ├── README.md          # overview for teachers
 ├── curriculum/
+│   ├── cte/           # CTE pathway AI guide (Phase 1)
 │   ├── tk-2/
 │   ├── 3-5/
 │   ├── 6-8/
 │   └── 9-12/
-├── resources/         # shared glossaries, rubrics, templates
+├── resources/         # glossary, rubrics/, stakeholders/, templates
 └── archive/           # superseded material
 ```
 
