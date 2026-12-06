@@ -1,0 +1,100 @@
+# SPEC.md — AI Education K–12 Curriculum Guide
+
+**Status:** Draft v0.1 — under review
+**Last updated:** 2026-12-05
+
+## 1. Purpose
+
+Build a vertically aligned K–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from kindergarten through graduation.
+
+The guide must be readable and useful to **every stakeholder**: teachers, administrators, students, parents and families, and community/industry partners.
+
+## 2. Design approach: backward design (12 → K)
+
+We start at graduation and plan backward:
+
+1. **Define the graduate.** What does an AI-literate graduate know, do and value at the end of grade 12?
+2. **Set band milestones.** What must be true at the end of grades 8, 5 and 2 for students to reach that graduate profile?
+3. **Map the progression.** Lay out a scope and sequence showing how each strand develops band by band.
+4. **Then write units.** Lessons are written only after the profiles and scope are agreed (a later phase).
+
+### Grade bands
+
+| Band | Grades | Emphasis |
+|---|---|---|
+| Early | K–2 | Unplugged, play-based. Noticing AI, patterns, people vs. machines |
+| Elementary | 3–5 | Simple data and rules, how machines "learn", fairness basics |
+| Middle | 6–8 | Training data, bias, building simple models, media and deepfakes |
+| High | 9–12 | How modern AI works, responsible use, designing AI solutions, careers |
+
+## 3. Two graduate profiles
+
+The guide defines **two exit profiles** that share a common core:
+
+### 3a. General graduate profile (all students)
+
+Every graduate can understand, use and question AI as a citizen, learner and consumer. This covers how AI works at a conceptual level, using AI tools honestly and effectively, checking AI output, recognizing bias and misinformation, protecting privacy, and judging AI's effects on society.
+
+### 3b. CTE graduate profile (workforce-ready)
+
+Builds on the general profile for students in Career Technical Education pathways. These graduates can also apply AI tools to real workplace tasks in their industry sector, meet professional and ethical standards for AI use on the job, evaluate AI tools for a workplace need, and explain how AI is changing roles in their field.
+
+Both profiles are written as clear "I can…" statements. Each statement also gets a plain-language version for families.
+
+## 4. Frameworks and research base
+
+The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research and policy also inform it:
+
+- **AI4K12 Five Big Ideas** (primary alignment): Perception; Representation & Reasoning; Learning; Natural Interaction; Societal Impact.
+- **OECD / European Commission AILit Framework** (2026): *Empowering Learners for the Age of AI*, an international reference for primary and secondary AI literacy.
+- **UNESCO AI Competency Framework for Students** (2024): 12 competencies across four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) at three levels (Understand, Apply, Create).
+- **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
+
+Each framework claim in the guide cites its source and carries a "last verified" date.
+
+## 5. Delivery model: both integrated and standalone
+
+- **Integrated:** short AI lessons embedded in ELA, math, science, history–social science and the arts, in every grade.
+- **Standalone:** dedicated AI units in upper grades, plus pathway-specific modules for CTE.
+
+The scope and sequence shows, for each milestone, where it is taught (which subject or standalone unit).
+
+## 6. Version 1 deliverables
+
+| # | Deliverable | Location |
+|---|---|---|
+| 1 | General graduate profile | `curriculum/graduate-profile-general.md` |
+| 2 | CTE graduate profile | `curriculum/graduate-profile-cte.md` |
+| 3 | Band milestones (end of 2, 5, 8, 12) | `curriculum/milestones.md` |
+| 4 | K–12 scope and sequence map | `curriculum/scope-and-sequence.md` |
+| 5 | Shared glossary | `resources/glossary.md` |
+| 6 | Teacher-facing overview | `README.md` |
+
+**Out of scope for v1:** full lesson plans, teacher PD materials, standalone parent/admin guides. These come in later versions.
+
+## 7. Accessibility for all stakeholders
+
+- Plain language first; technical terms link to the glossary.
+- Each major document opens with a short "What this means for…" summary for students, families and administrators.
+- Works in print, on phones and with screen readers.
+- Translation-ready (simple sentences, no idioms); Spanish is a likely first translation.
+
+## 8. Success criteria for v1
+
+- A parent can read the general graduate profile and understand what their child will learn.
+- A teacher can find their grade and see what students should already know, what to teach now, and what comes next.
+- Every grade 12 outcome traces back to K–2 foundations in the scope and sequence.
+- Every outcome maps to at least one AI4K12 Big Idea.
+
+## 9. Open questions
+
+1. **TK or K?** California includes transitional kindergarten. Should the guide start at TK?
+2. **CTE sectors:** which CTE pathways should the CTE profile target first? All of California's industry sectors, or your school's pathways?
+3. **Research base:** besides AILit and UNESCO, are there specific studies or organizations (e.g., TeachAI, ISTE, CSTA) to draw on?
+4. **Audience priority:** if a document can only be written for one audience first, who comes first, teachers or families?
+5. **Local fit:** is this guide for one school, one district, or meant to be shared publicly?
+6. **Licensing:** should the guide carry an open license (e.g., CC BY-SA) so other schools can adapt it?
+
+## 10. Change log
+
+- 2026-12-05 — v0.1 initial draft from kickoff conversation.
