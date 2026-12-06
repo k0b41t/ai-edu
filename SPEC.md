@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.10 — Phase 1 in progress
+**Status:** v0.11 — Phase 1 in progress
 **Last updated:** 2026-12-05
 
 ## 1. Purpose
@@ -51,6 +51,10 @@ Current ICT pathways for reference: Information Support and Services; Software a
 | AP Networking | 10 or 11 | 10–11 |
 | AP Cybersecurity | 11 or 12 | 11–12 |
 
+**Course sequence:** the AI targets build from AP CSP to AP Networking to AP Cybersecurity. Exception: with the owner's approval, a student who has already shown the needed skills may skip AP Networking and go straight to AP Cybersecurity.
+
+**AI tool access:** courses use AI tools the district approves and provisions; the school is currently piloting a chat assistant and a source-grounded notebook assistant with students. The guide names AI by type (chat, notebook, coding, agentic, open-weight, local), not by product, and states best practices for safe access.
+
 **Built-in flexibility:** students can take each course in either of two grades. AP students carry a heavy junior year and handle it differently, so the pathway does not assume a fixed grade for any course. This shapes the design:
 
 - AI outcomes for the CTE profile are tied to **courses, not grade levels**.
@@ -68,8 +72,11 @@ Both profiles are written as clear "I can…" statements. Each statement also ge
 The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research and policy also inform it:
 
 - **AI4K12 Five Big Ideas** (primary alignment): Perception; Representation & Reasoning; Learning; Natural Interaction; Societal Impact.
-- **OECD / European Commission AILit Framework** (2026): *Empowering Learners for the Age of AI*, an international reference for primary and secondary AI literacy.
+- **OECD / European Commission AILit Framework** (final, June 2026): *Empowering Learners for the Age of AI*, an international reference for primary and secondary AI literacy. Four domains: Engage with AI, Create with AI, Manage AI, Shape AI (19 competences).
 - **UNESCO AI Competency Framework for Students** (2024): 12 competencies across four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) at three levels (Understand, Apply, Create).
+- **CSTA PK–12 Computer Science Standards** (2026 revision, released July 2026), which integrate AI, informed by the CSTA/AI4K12 *AI Learning Priorities for All K–12 Students* (2025).
+- **College Board course frameworks** (Phase 1): each course's AI targets are mapped to and taught within its College Board requirements: AP CSP (redesigned, effective fall 2027), AP Networking (national launch 2027–28) and AP Cybersecurity (effective fall 2026).
+- **NIST cybersecurity workforce and AI sources** (Phase 1): the NICE Workforce Framework's AI Security Competency Area and the draft NIST Cyber AI Profile (IR 8596).
 - **California CTE standards:** current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.
 - **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
 
@@ -178,6 +185,11 @@ _None right now._
 
 ### Resolved
 
+- **Student AI accounts:** students use district-approved, district-provisioned AI tools; the guide names AI by type, not product, and states best practices. Safeguards and warnings go in lesson plans. (2026-12-05)
+- **Course sequence:** AI targets build course to course; AP Networking may be skipped with owner approval when a student has shown the needed skills. (2026-12-05)
+- **Sensitive topics in AP courses:** deepfakes, voice cloning and AI's effect on jobs are in scope for these AP courses; safeguards live in lessons and projects. (2026-12-05)
+- **College Board alignment:** each course's AI targets map to its College Board framework and are taught within it. (2026-12-05)
+
 - **Course curriculum overhaul:** its own phase (Phase 1B), right after Phase 1. Each course repo holds the whole course, AI and non-AI. `ai-edu` holds what, why and how assessed; course repos hold how taught, linking back by target ID. (2026-12-05)
 - **Auto-deploy:** the Spacefast Space is connected to `k0b41t/ai-edu`; every push to `main` publishes `site/dist/`. (2026-12-05)
 - **Phase 1 order:** outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)
@@ -205,3 +217,4 @@ _None right now._
 - 2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.
 - 2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.
 - 2026-12-05 — v0.10 Phase 1 started. Settled open question 1: course overhaul is Phase 1B (whole course per repo); what-vs-how split between `ai-edu` and course repos.
+- 2026-12-05 — v0.11 Sources re-checked: added CSTA 2026 standards, College Board course frameworks, NICE AI Security and NIST Cyber AI Profile; AILit domains updated to final names. Course sequence builds (AP Networking skippable with owner approval). Students use district-provisioned AI tools, named by type.

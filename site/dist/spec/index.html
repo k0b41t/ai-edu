@@ -37,8 +37,8 @@
     <p class="kicker">About the project</p>
     <h1>Project Specification</h1>
     <p class="subtitle">The goals, scope and decisions behind this guide.</p>
-    <p class="meta">10 min read</p>
-    <div class="prose"><p><strong>Status:</strong> v0.10 — Phase 1 in progress
+    <p class="meta">12 min read</p>
+    <div class="prose"><p><strong>Status:</strong> v0.11 — Phase 1 in progress
 <strong>Last updated:</strong> 2026-12-05</p>
 <h2>1. Purpose</h2>
 <p>Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.</p>
@@ -114,6 +114,8 @@
 <td>11–12</td>
 </tr>
 </tbody></table>
+<p><strong>Course sequence:</strong> the AI targets build from AP CSP to AP Networking to AP Cybersecurity. Exception: with the owner&#39;s approval, a student who has already shown the needed skills may skip AP Networking and go straight to AP Cybersecurity.</p>
+<p><strong>AI tool access:</strong> courses use AI tools the district approves and provisions; the school is currently piloting a chat assistant and a source-grounded notebook assistant with students. The guide names AI by type (chat, notebook, coding, agentic, open-weight, local), not by product, and states best practices for safe access.</p>
 <p><strong>Built-in flexibility:</strong> students can take each course in either of two grades. AP students carry a heavy junior year and handle it differently, so the pathway does not assume a fixed grade for any course. This shapes the design:</p>
 <ul>
 <li>AI outcomes for the CTE profile are tied to <strong>courses, not grade levels</strong>.</li>
@@ -127,8 +129,11 @@
 <p>The curriculum aligns primarily to <strong>AI4K12&#39;s Five Big Ideas</strong>. Current research and policy also inform it:</p>
 <ul>
 <li><strong>AI4K12 Five Big Ideas</strong> (primary alignment): Perception; Representation &amp; Reasoning; Learning; Natural Interaction; Societal Impact.</li>
-<li><strong>OECD / European Commission AILit Framework</strong> (2026): <em>Empowering Learners for the Age of AI</em>, an international reference for primary and secondary AI literacy.</li>
+<li><strong>OECD / European Commission AILit Framework</strong> (final, June 2026): <em>Empowering Learners for the Age of AI</em>, an international reference for primary and secondary AI literacy. Four domains: Engage with AI, Create with AI, Manage AI, Shape AI (19 competences).</li>
 <li><strong>UNESCO AI Competency Framework for Students</strong> (2024): 12 competencies across four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) at three levels (Understand, Apply, Create).</li>
+<li><strong>CSTA PK–12 Computer Science Standards</strong> (2026 revision, released July 2026), which integrate AI, informed by the CSTA/AI4K12 <em>AI Learning Priorities for All K–12 Students</em> (2025).</li>
+<li><strong>College Board course frameworks</strong> (Phase 1): each course&#39;s AI targets are mapped to and taught within its College Board requirements: AP CSP (redesigned, effective fall 2027), AP Networking (national launch 2027–28) and AP Cybersecurity (effective fall 2026).</li>
+<li><strong>NIST cybersecurity workforce and AI sources</strong> (Phase 1): the NICE Workforce Framework&#39;s AI Security Competency Area and the draft NIST Cyber AI Profile (IR 8596).</li>
 <li><strong>California CTE standards:</strong> current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.</li>
 <li><strong>California context:</strong> AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).</li>
 </ul>
@@ -260,20 +265,42 @@
 <p><em>None right now.</em></p>
 <h3>Resolved</h3>
 <ul>
-<li><strong>Course curriculum overhaul:</strong> its own phase (Phase 1B), right after Phase 1. Each course repo holds the whole course, AI and non-AI. <code>ai-edu</code> holds what, why and how assessed; course repos hold how taught, linking back by target ID. (2026-12-05)</li>
-<li><strong>Auto-deploy:</strong> the Spacefast Space is connected to <code>k0b41t/ai-edu</code>; every push to <code>main</code> publishes <code>site/dist/</code>. (2026-12-05)</li>
-<li><strong>Phase 1 order:</strong> outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)</li>
-<li><strong>Working in phases:</strong> each phase runs in its own chat and ends with a handoff (see <code>CLAUDE.md</code>). (2026-12-05)</li>
-<li><strong>Research base:</strong> start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)</li>
-<li><strong>Audience priority:</strong> the CTE administrator comes first, since she approves adoption. (2026-12-05)</li>
-<li><strong>Sharing and licensing:</strong> fully open source and public, under the MIT License. (2026-12-05)</li>
-<li><strong>TK or K?</strong> The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)</li>
-<li><strong>First CTE sector:</strong> ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)</li>
-<li><strong>Lead pathway:</strong> the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)</li>
-<li><strong>Website:</strong> Phase 0 publishes everything to a Spacefast-hosted site with Medium-style articles and a left nav, live at ai-ed.omegabluecs.com. (2026-12-05)</li>
-<li><strong>CTE independence:</strong> CTE learning targets are a separate track from the general guide, so Phase 1 (CTE) goes first without waiting for the general profile. (2026-12-05)</li>
-<li><strong>Build order:</strong> Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)</li>
-<li><strong>Course grade windows:</strong> AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)</li>
+<li><p><strong>Student AI accounts:</strong> students use district-approved, district-provisioned AI tools; the guide names AI by type, not product, and states best practices. Safeguards and warnings go in lesson plans. (2026-12-05)</p>
+</li>
+<li><p><strong>Course sequence:</strong> AI targets build course to course; AP Networking may be skipped with owner approval when a student has shown the needed skills. (2026-12-05)</p>
+</li>
+<li><p><strong>Sensitive topics in AP courses:</strong> deepfakes, voice cloning and AI&#39;s effect on jobs are in scope for these AP courses; safeguards live in lessons and projects. (2026-12-05)</p>
+</li>
+<li><p><strong>College Board alignment:</strong> each course&#39;s AI targets map to its College Board framework and are taught within it. (2026-12-05)</p>
+</li>
+<li><p><strong>Course curriculum overhaul:</strong> its own phase (Phase 1B), right after Phase 1. Each course repo holds the whole course, AI and non-AI. <code>ai-edu</code> holds what, why and how assessed; course repos hold how taught, linking back by target ID. (2026-12-05)</p>
+</li>
+<li><p><strong>Auto-deploy:</strong> the Spacefast Space is connected to <code>k0b41t/ai-edu</code>; every push to <code>main</code> publishes <code>site/dist/</code>. (2026-12-05)</p>
+</li>
+<li><p><strong>Phase 1 order:</strong> outline the CTE graduate profile and course targets first; the admin approval brief comes after and summarizes them. (2026-12-05)</p>
+</li>
+<li><p><strong>Working in phases:</strong> each phase runs in its own chat and ends with a handoff (see <code>CLAUDE.md</code>). (2026-12-05)</p>
+</li>
+<li><p><strong>Research base:</strong> start with AI4K12, AILit and UNESCO; stay open to new research and update outcomes as it emerges. (2026-12-05)</p>
+</li>
+<li><p><strong>Audience priority:</strong> the CTE administrator comes first, since she approves adoption. (2026-12-05)</p>
+</li>
+<li><p><strong>Sharing and licensing:</strong> fully open source and public, under the MIT License. (2026-12-05)</p>
+</li>
+<li><p><strong>TK or K?</strong> The guide starts at TK. Planning still runs backward from grade 12. (2026-12-05)</p>
+</li>
+<li><p><strong>First CTE sector:</strong> ICT, which is transitioning to the Digital Technology career cluster. (2026-12-05)</p>
+</li>
+<li><p><strong>Lead pathway:</strong> the combined AP CSP → AP Networking → AP Cybersecurity pathway, planned as it runs starting next school year. (2026-12-05)</p>
+</li>
+<li><p><strong>Website:</strong> Phase 0 publishes everything to a Spacefast-hosted site with Medium-style articles and a left nav, live at ai-ed.omegabluecs.com. (2026-12-05)</p>
+</li>
+<li><p><strong>CTE independence:</strong> CTE learning targets are a separate track from the general guide, so Phase 1 (CTE) goes first without waiting for the general profile. (2026-12-05)</p>
+</li>
+<li><p><strong>Build order:</strong> Phase 1 CTE pathway, Phase 2 high school (math first), Phase 3 grades 8 down to TK; rationale, rubrics and stakeholder docs built alongside. (2026-12-05)</p>
+</li>
+<li><p><strong>Course grade windows:</strong> AP CSP 9–10, AP Networking 10–11, AP Cybersecurity 11–12; outcomes tied to courses, not grades. (2026-12-05)</p>
+</li>
 </ul>
 <h2>10. Change log</h2>
 <ul>
@@ -287,6 +314,7 @@
 <li>2026-12-05 — v0.8 added Phase 0: website on Spacefast built from repo markdown.</li>
 <li>2026-12-05 — v0.9 Phase 0 complete: website live at ai-ed.omegabluecs.com with dashboard theme and logo; Phase 1 order set; course repos noted.</li>
 <li>2026-12-05 — v0.10 Phase 1 started. Settled open question 1: course overhaul is Phase 1B (whole course per repo); what-vs-how split between <code>ai-edu</code> and course repos.</li>
+<li>2026-12-05 — v0.11 Sources re-checked: added CSTA 2026 standards, College Board course frameworks, NICE AI Security and NIST Cyber AI Profile; AILit domains updated to final names. Course sequence builds (AP Networking skippable with owner approval). Students use district-provisioned AI tools, named by type.</li>
 </ul>
 </div>
   </article>

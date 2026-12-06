@@ -24,8 +24,8 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 
 - **Age-appropriate.** Language, examples and activities match the grade band (TK–2, 3–5, 6–8, 9–12). Younger bands emphasize unplugged, play-based activities.
 - **Accurate and current.** Claims about AI capabilities, tools, laws or policies are checked against sources and cited. Dated facts carry a "last verified" date.
-- **Tool-neutral.** Teach concepts, not products. When a specific tool is used, note a free or offline alternative.
-- **Safe and private by design.** No activity requires students to create accounts, share personal data, or use tools outside their district's policy. Note age requirements (e.g., COPPA, under-13) wherever a tool is mentioned.
+- **Tool-neutral.** Teach concepts, not products. Name AI by **type**, not brand: chat assistant, source-grounded notebook assistant, coding assistant, agentic tool, open-weight model, local model, no-code model trainer, AI-enabled detection tool. When a specific tool is used, note a free or offline alternative.
+- **Safe and private by design.** Students use AI tools only through **district-approved, district-provisioned** access (e.g., school-managed accounts set up for students 13–17 under the provider's terms). No activity asks students to create their own accounts, share personal data, or use tools outside their district's policy. Note age requirements (e.g., COPPA, under-13, provider terms for minors) wherever a tool type is used. The guide states best practices for safe AI access; specific safeguards and warnings live in the lesson plans and projects.
 - **Inclusive and accessible.** Examples reflect diverse students; materials work with screen readers and printed copies; low-tech/no-device options are provided.
 - **Ethics woven in.** Each unit touches on responsible use (bias, fairness, privacy, honesty about AI-generated work), not only a standalone ethics unit.
 - **Standards-aligned where practical.** Map to recognized frameworks (e.g., AI4K12 "Five Big Ideas", CSTA) when the spec calls for it.
