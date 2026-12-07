@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      # the website also publishes the course repos' drafts (see site/nav.json "courses")
+      # the website also publishes the course repos (see site/nav.json "courses")
       - uses: actions/checkout@v4
         with:
           repository: k0b41t/apcsp-course-repo

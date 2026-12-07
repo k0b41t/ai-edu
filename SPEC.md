@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.19 — Phase 1B complete; Phase 2 next
+**Status:** v0.20 — Phase 1B complete; Phase 2 next
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -203,7 +203,7 @@ These are produced with each phase, not saved for the end:
 2. **Final AP CSP Course and Exam Description (spring 2027):** re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027. Also check CSP-1's College Board codes: it cites LO 1.3.A, which in the preview covers the human decisions behind AI tools, while the target's rule-based vs. trained and probabilistic content matches 4.5.A/4.5.B and practice 5.E. Course lessons follow the preview's exam pseudocode (zero-based lists, `=` assignment, lowercase `and`/`or`/`not`, `procedure`, `return`, `random(a, b)`); recheck it against the final reference sheet.
 3. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
 4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
-5. **Source Library gaps:** the OECD/EC AILit framework PDF still fails to download (HTTP 403); the owner can drop a copy into `resources/sources/files/`. Some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
+5. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
 6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
 7. **Phase 2 setup (settle at the start of Phase 2):** which high school math courses get integrated AI lessons first; whether those lessons live in `ai-edu` (`curriculum/9-12/math/`, per § 6) or in a math course repo; which standards they map to alongside AI4K12, AILit and UNESCO (for example, California's math standards and framework); and whether the general graduate profile is drafted and approved before the grade 9–12 milestones (backward design suggests yes).
 
@@ -255,3 +255,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.17 AP Networking course drafted in full (Units 1–4, lab safety and setup, skip check) in `k0b41t/apnet-course-repo`, and published as draft pages on the website. Added MikroTik's CHR licensing page to the Source Library.
 - 2026-12-06 — v0.18 AP Cybersecurity course drafted in full (Units 1–6, attack-lab safety, lab platform, tested Python lab tools including a mock vulnerable AI app for the SEC-3 prompt-injection lab) in `k0b41t/apsec-course-repo`, and published as draft pages on the website. All 24 College Board topics and SEC-1 to SEC-7 are mapped. SEC-6 and SEC-7 "Where taught" now point to Unit 6 (after the AP Exam), as approved in the outline.
 - 2026-12-06 — v0.19 Phase 1B complete: all three courses approved and published as course sections on the website. Open questions for Phase 2 recorded (§ 9 items 5 and 7).
+- 2026-12-06 — v0.20 Saved the final AILit Framework PDF (CC BY 4.0, from the owner) to the Source Library, with the framework site's download link added. The left navigation now folds into collapsible sections.
