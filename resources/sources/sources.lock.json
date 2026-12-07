@@ -136,5 +136,88 @@
   "lbnl-data-center-2024": {
     "snapshot": "http://web.archive.org/web/20261207073158/https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
     "snapshotChecked": "2026-12-07"
+  },
+  "google-age-access": {
+    "snapshot": "http://web.archive.org/web/20260312034634/https://support.google.com/a/answer/10651918",
+    "snapshotChecked": "2026-12-07"
+  },
+  "google-gemini-classroom-2026": {
+    "snapshot": "http://web.archive.org/web/20261207073528/https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html",
+    "snapshotChecked": "2026-12-07"
+  },
+  "google-notebooklm-younger": {
+    "snapshot": "http://web.archive.org/web/20261207073605/https://blog.google/feed/notebooklm-is-now-available-to-younger-users/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "google-gemini-api-terms": {
+    "snapshot": "http://web.archive.org/web/20261102111737/https://ai.google.dev/gemini-api/terms",
+    "snapshotChecked": "2026-12-07"
+  },
+  "ms-copilot-study-learn-2026": {},
+  "ms-copilot-education": {},
+  "truemade-ai-age-table-2026": {
+    "snapshot": "http://web.archive.org/web/20261207073754/https://www.truemadeai.com/resources/ai-product-age-and-consent-requirements-k12",
+    "snapshotChecked": "2026-12-07"
+  },
+  "eset-chatgpt-teens": {
+    "snapshot": "http://web.archive.org/web/20261207073841/https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "edupetal-claude-teachers": {
+    "snapshot": "http://web.archive.org/web/20261207073906/https://www.edupetal.com/2026/10/04/anthropic-claude-for-teachers-a-complete-guide-for-k-12-educators/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "khanmigo": {
+    "snapshot": "http://web.archive.org/web/20261207073920/https://www.khanmigo.ai/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "magicschool-faq": {
+    "snapshot": "http://web.archive.org/web/20261207073954/https://www.magicschool.ai/faq",
+    "snapshotChecked": "2026-12-07"
+  },
+  "schoolai-privacy-2026": {
+    "snapshot": "http://web.archive.org/web/20261207074022/https://schoolai.com/blog/ai-tools-with-student-privacy-protections",
+    "snapshotChecked": "2026-12-07"
+  },
+  "adobe-express-k12-2025": {
+    "snapshot": "http://web.archive.org/web/20260517193105/https://www.adobe.com/express/learn/blog/bts-k12-2025",
+    "snapshotChecked": "2026-12-07"
+  },
+  "canva-ai-admin-controls": {},
+  "esafety-canva": {
+    "snapshot": "http://web.archive.org/web/20260312093202/https://www.esafety.gov.au/key-topics/esafety-guide/canva",
+    "snapshotChecked": "2026-12-07"
+  },
+  "midjourney-tos": {
+    "snapshot": "http://web.archive.org/web/20250202114538/https://docs.midjourney.com/docs/terms-of-service",
+    "snapshotChecked": "2026-12-07"
+  },
+  "github-copilot-students": {
+    "snapshot": "http://web.archive.org/web/20261207074258/https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+    "snapshotChecked": "2026-12-07"
+  },
+  "teachable-machine": {
+    "snapshot": "http://web.archive.org/web/20261201020403/https://teachablemachine.withgoogle.com/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "lmstudio-free-for-work": {
+    "snapshot": "http://web.archive.org/web/20261207074407/https://lmstudio.ai/blog/free-for-work",
+    "snapshotChecked": "2026-12-07"
+  },
+  "ollama": {
+    "snapshot": "http://web.archive.org/web/20261206160830/https://ollama.com/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "wazuh": {
+    "snapshot": "http://web.archive.org/web/20261201205837/https://wazuh.com/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "security-onion": {
+    "snapshot": "http://web.archive.org/web/20261207074546/https://securityonionsolutions.com/",
+    "snapshotChecked": "2026-12-07"
+  },
+  "talkingpoints-translation": {
+    "snapshot": "http://web.archive.org/web/20261207074614/https://talkingpts.org/translations/",
+    "snapshotChecked": "2026-12-07"
   }
 }
