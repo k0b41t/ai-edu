@@ -108,5 +108,25 @@
     "snapshot": "http://web.archive.org/web/20261201175457/https://www.bls.gov/ooh/",
     "snapshotChecked": "2026-12-06"
   },
-  "mikrotik-chr-licensing": {}
+  "mikrotik-chr-licensing": {},
+  "ca-ccssm-2013": {
+    "snapshot": "http://web.archive.org/web/20261120060329/https://www.cde.ca.gov/be/st/ss/documents/ccssmathstandardaug2013.pdf",
+    "snapshotChecked": "2026-12-07"
+  },
+  "ca-ab-2876": {
+    "snapshot": "http://web.archive.org/web/20261207053905/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2876",
+    "snapshotChecked": "2026-12-07"
+  },
+  "ca-ab-1159": {
+    "snapshot": "http://web.archive.org/web/20260226110806/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1159",
+    "snapshotChecked": "2026-12-07"
+  },
+  "ca-sb-1119": {
+    "snapshot": "http://web.archive.org/web/20261207054128/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+    "snapshotChecked": "2026-12-07"
+  },
+  "brookings-ca-ai-2026": {
+    "snapshot": "http://web.archive.org/web/20261207054143/https://www.brookings.edu/wp-content/uploads/2026/11/REPORT_Redesigning-Californias-education-systems-for-an-AI-world_2026_11_25.pdf",
+    "snapshotChecked": "2026-12-07"
+  }
 }
