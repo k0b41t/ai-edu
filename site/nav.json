@@ -173,6 +173,13 @@
       "dir": "apsec-course-repo",
       "section": "AP Cybersecurity Course",
       "before": "Resources"
+    },
+    {
+      "slug": "integrated-math-1-course",
+      "repo": "k0b41t/math1-course-repo",
+      "dir": "math1-course-repo",
+      "section": "Integrated Math 1 Course",
+      "before": "Resources"
     }
   ]
 }

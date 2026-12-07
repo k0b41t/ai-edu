@@ -25,7 +25,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 - **Age-appropriate.** Language, examples and activities match the grade band (TK–2, 3–5, 6–8, 9–12). Younger bands emphasize unplugged, play-based activities.
 - **Accurate and current.** Claims about AI capabilities, tools, laws or policies are checked against sources and cited. Dated facts carry a "last verified" date.
 - **Paper trail.** Every source used (research, frameworks, policy, PDFs, web pages) is cited and added to `resources/sources/sources.json`. Openly licensed and public-domain documents are saved in `resources/sources/files/`; copyrighted ones are linked and archived as Wayback Machine snapshots. The `fetch-sources` GitHub workflow does the downloading and archiving, and publishes the Source Library page.
-- **Tool-neutral.** Teach concepts, not products. Name AI by **type**, not brand: chat assistant, source-grounded notebook assistant, coding assistant, agentic tool, open-weight model, local model, no-code model trainer, AI-enabled detection tool. When a specific tool is used, note a free or offline alternative.
+- **Tool-neutral.** Teach concepts, not products. Name AI by **type**, not brand: chat assistant, source-grounded notebook assistant, coding assistant, agentic tool, open-weight model, local model, no-code model trainer, AI-enabled detection tool. When a specific tool is used, note a free or offline alternative. **One exception:** the AI tools page (`resources/ai-tools.md`) names real products, grouped by purpose and use-case, each with a "last verified" date, its age terms and a free or offline option where one exists. Lessons and course repos stay tool-neutral and link to that page for examples.
 - **Safe and private by design.** Students use AI tools only through **district-approved, district-provisioned** access (e.g., school-managed accounts set up for students 13–17 under the provider's terms). No activity asks students to create their own accounts, share personal data, or use tools outside their district's policy. Note age requirements (e.g., COPPA, under-13, provider terms for minors) wherever a tool type is used. The guide states best practices for safe AI access; specific safeguards and warnings live in the lesson plans and projects.
 - **Inclusive and accessible.** Examples reflect diverse students; materials work with screen readers and printed copies; low-tech/no-device options are provided.
 - **Ethics woven in.** Each unit touches on responsible use (bias, fairness, privacy, honesty about AI-generated work), not only a standalone ethics unit.
@@ -69,7 +69,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
   3. Rebuild and republish the website.
   4. Write `handoffs/phase-N.md`: the prompt that starts the next phase's chat.
   5. Save updated `CLAUDE.md`, `SPEC.md` and the handoff to the claude.ai Project.
-- **Related repos:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`) hold course lesson plans and projects. Claude has access to them; follow the same commit rules there.
+- **Related repos:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`, `k0b41t/math1-course-repo`) hold course lesson plans and projects. The site build reads them from `../<repo>` locally, so clone all four before building. Claude has access to them; follow the same commit rules there.
 
 ## Communication
 

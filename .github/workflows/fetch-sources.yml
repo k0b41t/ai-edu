@@ -50,6 +50,10 @@ jobs:
         with:
           repository: k0b41t/apsec-course-repo
           path: .courses/apsec-course-repo
+      - uses: actions/checkout@v4
+        with:
+          repository: k0b41t/math1-course-repo
+          path: .courses/math1-course-repo
       - name: Rebuild website
         run: |
           cd site && npm ci && node build.mjs

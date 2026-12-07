@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.26 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.27 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -217,10 +217,12 @@ These are produced with each phase, not saved for the end:
 4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
 5. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
 6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
-7. **Math course repo:** created by the owner (2026-12-06). Claude sets it up and adds it to the site build (`nav.json` → `"courses"` and the CI checkout) once the course outline is approved.
+7. **Instructional materials adoption (watch):** the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.
 
 ### Resolved
 
+- **Integrated Math 1 course decisions:** the district is in an instructional-materials adoption cycle, so the course is program-neutral (original problems; the adopted program's sections are added by topic after adoption) and keeps the common Mathematics I unit order: 1 Relationships Between Quantities (~25 days), 2 Linear and Exponential Relationships (~35), 3 Reasoning with Equations (~18), 4 Descriptive Statistics (~32), 5 Congruence, Proof and Constructions (~32), 6 Connecting Algebra and Geometry Through Coordinates (~15). Unit assessments are built by the teacher in Omega Assessment from a blueprint in each unit. Tools are named by type. The course is published as a course section. (2026-12-06)
+- **AI tools page:** a new guide page, `resources/ai-tools.md`, lists real AI products grouped by the four purposes and then by use-case, each with a last-verified date, age terms and free or offline options. It is the one exception to the tool-neutral rule; lessons stay tool-neutral and link to it. (2026-12-06)
 - **Integrated Math 1:** eight AI targets (M1-1 to M1-8), one per grade 9 milestone, built on Math I standards. `k0b41t/math1-course-repo` holds the entire course (every unit, AI and non-AI), like the AP course repos. AI lessons take about 12–15 class days, mostly inside regular lessons. Model training is a teacher demonstration, with notes for adapting to student training. Later courses use M2-x and M3-x. Approved outline archived in `archive/phase-2/outline-integrated-math-1-targets.md`. (2026-12-06)
 - **Grade 9–12 milestones:** three checkpoints per statement (9, 10, 11–12). Math is the high school home for all eight statements, including G6 (math teachers in the owner's setting also teach basic CS); other subjects are suggested homes until their lessons are written. For TK–8, G6 topics (privacy, safety, healthy chatbot use) are planned for advisory or health time (carry into Phase 3). The guide is written as one complete TK–12 plan for administrator review, so grade 9 milestones assume the grade 6–8 foundations rather than no prior instruction. (2026-12-06)
 - **Four purposes for AI in a school:** the Phase 2 administrator brief opens with the four purposes (running the school, teaching, learning, specialized learning) and the pitfalls of one tool or policy for all of them. A district's general-purpose assistant should be the floor for every class; CTE, AP and advanced electives may need specialized tools of their field. Purposes 1 and 2 are described only; teacher PD and district policy stay out of scope. Written before the G1–G8 rationale and rubrics, which come before the milestones. (2026-12-06)
@@ -279,3 +281,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.24 Published the rationale and four-level rubrics for G1–G8. Corrected the profile's AB 2876 wording: the law directs the commission to *consider* adding AI literacy when frameworks are next revised.
 - 2026-12-06 — v0.25 Published the grade 9–12 milestones (24, carried by Integrated Math 1–3). Recorded for Phase 3: G6 topics live in advisory or health time in TK–8.
 - 2026-12-06 — v0.26 Published the Integrated Math 1 AI targets (M1-1 to M1-8) and rubrics. The math course repo will hold the entire Integrated Math 1 course.
+- 2026-12-06 — v0.27 Set up `k0b41t/math1-course-repo` (course guide, templates, Unit 1 drafted) and published it as the Integrated Math 1 Course section. Added the AI tools page as the one exception to the tool-neutral rule (CLAUDE.md updated).
