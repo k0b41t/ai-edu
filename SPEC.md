@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.20 — Phase 1B complete; Phase 2 next
+**Status:** v0.21 — Phase 2 in progress
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -78,6 +78,7 @@ The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research
 - **College Board course frameworks** (Phase 1): each course's AI targets are mapped to and taught within its College Board requirements: AP CSP (redesigned, effective fall 2027), AP Networking (national launch 2027–28) and AP Cybersecurity (effective fall 2026).
 - **NIST cybersecurity workforce and AI sources** (Phase 1): the NICE Workforce Framework's AI Security Competency Area and the draft NIST Cyber AI Profile (IR 8596).
 - **California CTE standards:** current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.
+- **California Common Core State Standards for Mathematics** (Phase 2): the Integrated Math 1 content standards and the Standards for Mathematical Practice, for the integrated math AI lessons.
 - **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
 
 Each framework claim in the guide cites its source and carries a "last verified" date. Every source is also recorded in the **Source Library** (`resources/sources/`): openly licensed documents are saved in the repo and every source gets a permanent web-archive snapshot, so decision makers can follow the paper trail.
@@ -157,11 +158,16 @@ Lessons in the course repos tag the AI target IDs they teach and link back to th
 
 AI literacy for all 9–12 students, with math as the first subject for integrated lessons.
 
+**Order of work:** (1) outline the general graduate profile for the owner to review, (2) write and approve the profile, (3) derive the grade 9–12 milestones from it, (4) write the integrated math lessons.
+
+**First math course: Integrated Math 1.** It is the course nearly every 9th grader takes, so the lessons reach every student. The lessons map to the CA CCSS for Mathematics (Integrated Math 1 content standards and the Standards for Mathematical Practice) alongside AI4K12, AILit and UNESCO. Following the Phase 1B split, `ai-edu` holds what is taught, why and how it is assessed (the math AI targets, rationale and rubrics), and the new course repo `k0b41t/math1-course-repo` holds the lessons. The course is published on the website as a course section, like the AP courses.
+
 | Deliverable | Location |
 |---|---|
 | General graduate profile | `curriculum/graduate-profile-general.md` |
 | Grade 9–12 milestones | `curriculum/milestones.md` |
-| Integrated AI lessons in high school math | `curriculum/9-12/math/` |
+| Integrated Math 1 AI targets, rationale and rubrics | `curriculum/9-12/math/`, `resources/rubrics/9-12/math/` |
+| Integrated AI lessons in Integrated Math 1 | `k0b41t/math1-course-repo` |
 
 ### Phase 3 — Grades 8 down to TK
 
@@ -205,10 +211,11 @@ These are produced with each phase, not saved for the end:
 4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
 5. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
 6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
-7. **Phase 2 setup (settle at the start of Phase 2):** which high school math courses get integrated AI lessons first; whether those lessons live in `ai-edu` (`curriculum/9-12/math/`, per § 6) or in a math course repo; which standards they map to alongside AI4K12, AILit and UNESCO (for example, California's math standards and framework); and whether the general graduate profile is drafted and approved before the grade 9–12 milestones (backward design suggests yes).
+7. **Math course repo (owner action):** the owner creates the empty repo `k0b41t/math1-course-repo`. Claude then sets it up and adds it to the site build (`nav.json` → `"courses"` and the CI checkout).
 
 ### Resolved
 
+- **Phase 2 setup:** Integrated Math 1 gets integrated AI lessons first. The lessons live in a new course repo, `k0b41t/math1-course-repo`, published on the website as a course section; `ai-edu` keeps the math AI targets, rationale and rubrics. They map to the CA CCSS for Mathematics alongside AI4K12, AILit and UNESCO. The general graduate profile is approved before the grade 9–12 milestones are drafted. (2026-12-06)
 - **Phase 1B close:** all three courses approved by the owner. Course pages are published on the website as regular course sections (no draft labels). The site rebuilds only on pushes to `main`; no scheduled rebuilds. (2026-12-06)
 - **AP Cybersecurity course decisions:** labs use MikroTik equipment and an isolated virtual lab (Linux and RouterOS virtual machines and target containers, reset from snapshots); Raspberry Pis are for small projects. Attack labs follow authorization, isolation and consent rules on a lab network with no route to the school network. The prompt-injection lab uses a small open-weight model on a teacher-managed lab server, with a mock fallback. SEC-6, SEC-7 and a capstone come after the AP Exam (Unit 6). Pacing about 16 / 24 / 34 / 30 / 40 days, plus about 15 after the exam. Approved outline archived in `archive/phase-1b/outline-apsec-course.md`. (2026-12-06)
 - **AP Networking course decisions:** labs use MikroTik equipment running RouterOS, plus RouterOS in virtual machines; Raspberry Pis are used for small servers and projects. The practical check of NET-1 to NET-5 for students who skip AP Networking lives in the AP Networking course repo. Unit pacing is about 30 / 45 / 50 / 40 days. The course follows the College Board's 2026–27 pilot framework, checked against the owner's pilot copy (February 2026). Approved outline archived in `archive/phase-1b/outline-apnet-course.md`. (2026-12-06)
@@ -256,3 +263,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.18 AP Cybersecurity course drafted in full (Units 1–6, attack-lab safety, lab platform, tested Python lab tools including a mock vulnerable AI app for the SEC-3 prompt-injection lab) in `k0b41t/apsec-course-repo`, and published as draft pages on the website. All 24 College Board topics and SEC-1 to SEC-7 are mapped. SEC-6 and SEC-7 "Where taught" now point to Unit 6 (after the AP Exam), as approved in the outline.
 - 2026-12-06 — v0.19 Phase 1B complete: all three courses approved and published as course sections on the website. Open questions for Phase 2 recorded (§ 9 items 5 and 7).
 - 2026-12-06 — v0.20 Saved the final AILit Framework PDF (CC BY 4.0, from the owner) to the Source Library, with the framework site's download link added. The left navigation now folds into collapsible sections.
+- 2026-12-06 — v0.21 Phase 2 started. Settled the Phase 2 setup: Integrated Math 1 first, lessons in a new course repo (`k0b41t/math1-course-repo`) published as a course section, mapped to the CA CCSS for Mathematics; general graduate profile approved before the milestones.
