@@ -81,6 +81,16 @@
           "slug": "graduate-profile",
           "source": "curriculum/graduate-profile-general.md",
           "navTitle": "General graduate profile"
+        },
+        {
+          "slug": "rationale",
+          "source": "curriculum/rationale-general.md",
+          "navTitle": "Rationale"
+        },
+        {
+          "slug": "rubrics-general",
+          "source": "resources/rubrics/general.md",
+          "navTitle": "Rubrics"
         }
       ]
     },

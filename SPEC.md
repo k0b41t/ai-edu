@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.23 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.24 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -171,7 +171,7 @@ AI literacy for all 9–12 students, with math as the first subject for integrat
 | Integrated Math 1 AI targets, rationale and rubrics | `curriculum/9-12/math/`, `resources/rubrics/9-12/math/` |
 | Integrated AI lessons in Integrated Math 1 | `k0b41t/math1-course-repo` |
 
-**General graduate profile: approved and published (2026-12-06).** Eight statements, G1–G8, mapped to AI4K12, all 19 AILit competences and UNESCO's student competencies. G6 includes healthy chatbot use; deepfakes are taught as detection and harms only. Approved outline archived in `archive/phase-2/outline-graduate-profile-general.md`.
+**General graduate profile: approved and published (2026-12-06).** Eight statements, G1–G8, mapped to AI4K12, all 19 AILit competences and UNESCO's student competencies. G6 includes healthy chatbot use; deepfakes are taught as detection and harms only. Approved outline archived in `archive/phase-2/outline-graduate-profile-general.md`. Rationale (`curriculum/rationale-general.md`) and four-level rubrics (`resources/rubrics/general.md`) published 2026-12-06; the rationale records that AI literacy is integrated into subjects, not a separate course.
 
 ### Phase 3 — Grades 8 down to TK
 
@@ -272,3 +272,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.21 Phase 2 started. Settled the Phase 2 setup: Integrated Math 1 first, lessons in a new course repo (`k0b41t/math1-course-repo`) published as a course section, mapped to the CA CCSS for Mathematics; general graduate profile approved before the milestones.
 - 2026-12-06 — v0.22 Sources re-checked for Phase 2 (no changes to AI4K12, AILit, UNESCO or CSTA 2026; CDE's AI legislative report not yet posted). Added AB 1159, SB 1119, AB 2876, the Brookings California report and the CA CCSS for Mathematics to the Source Library. General graduate profile (G1–G8) approved and published; the general and CTE profiles do not overlap.
 - 2026-12-06 — v0.23 Started the Phase 2 administrator brief (`resources/stakeholders/admin-brief-general.md`) with "Four purposes for AI in a school" and the pitfalls of one solution for every purpose. Order set: G1–G8 rationale and rubrics before the milestones.
+- 2026-12-06 — v0.24 Published the rationale and four-level rubrics for G1–G8. Corrected the profile's AB 2876 wording: the law directs the commission to *consider* adding AI literacy when frameworks are next revised.

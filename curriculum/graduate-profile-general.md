@@ -113,11 +113,11 @@ Every statement also maps to the 2026 CSTA PK–12 Computer Science Standards at
 
 ## Why these eight
 
-- **California expects it.** State law requires the Instructional Quality Commission to bring AI literacy into the math, science and history–social science frameworks when they are next revised (AB 2876), and the CDE model policy treats AI literacy as a core academic competency.
+- **California is moving toward it.** State law directs the Instructional Quality Commission to consider adding AI literacy to the math, science and history–social science frameworks when they are next revised (AB 2876), and the CDE model policy treats AI literacy as a core academic competency.
 - **The frameworks agree.** AI4K12's Five Big Ideas, the AILit Framework and UNESCO's student competencies all combine understanding how AI works, using it well, checking it, and judging its effect on people and society.
 - **Students' data and safety need protecting.** New California laws limit how education technology companies may use student information to train AI (AB 1159, 2026) and set child-safety rules for companion chatbots (SB 1119, "Adam's Law", 2026). G6 teaches students the habits these laws assume.
 
-A full rationale with citations for each statement comes with the rubrics.
+The full [rationale](rationale-general.md) gives the reasons and citations for each statement, and the [rubrics](../resources/rubrics/general.md) describe four levels for each.
 
 ## Sources
 
