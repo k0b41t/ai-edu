@@ -48,11 +48,29 @@ body::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 3px; bac
 .sidebar .brand img { grid-row: 1 / 3; display: block; width: 36px; height: 36px; }
 .sidebar .brand span { grid-column: 2; }
 .sidebar .brand small { grid-column: 2; display: block; font-family: var(--body); font-weight: 400; font-size: .82rem; color: var(--muted); margin-top: 2px; letter-spacing: 0; }
-.nav-section { margin-bottom: 22px; }
+.nav-section { margin-bottom: 10px; }
+.nav-section > summary, .nav-sub > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
+  padding: 8px 12px; border-radius: 8px;
+}
+.nav-section > summary::-webkit-details-marker, .nav-sub > summary::-webkit-details-marker { display: none; }
+.nav-section > summary::after, .nav-sub > summary::after {
+  content: ""; margin-left: auto; width: 7px; height: 7px; flex: none;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(-45deg); transition: transform .15s ease;
+}
+.nav-section[open] > summary::after, .nav-sub[open] > summary::after { transform: rotate(45deg); }
+.nav-section > summary:hover, .nav-sub > summary:hover { background: rgba(255, 255, 255, .05); }
+.nav-section > summary:focus-visible, .nav-sub > summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .nav-section h2 {
   font-family: var(--body); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-  color: var(--muted); margin: 0 0 6px 12px;
+  color: var(--muted); margin: 0;
 }
+.nav-section[open] > summary h2 { color: var(--heading); }
+.nav-section > ul { margin-bottom: 12px; }
+.nav-sub > summary { color: var(--text); font-size: .98rem; line-height: 1.35; padding: 9px 12px; }
+.nav-sub > ul { padding-left: 12px; border-left: 1px solid var(--rule); margin-left: 12px; }
+@media (prefers-reduced-motion: reduce) { .nav-section > summary::after, .nav-sub > summary::after { transition: none; } }
 .nav-section ul { list-style: none; margin: 0; padding: 0; }
 .nav-section a {
   position: relative; display: block; padding: 9px 12px; border-radius: 8px; color: var(--text);

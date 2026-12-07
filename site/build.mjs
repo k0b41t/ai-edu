@@ -129,16 +129,27 @@ function loadPage(p) {
 }
 
 function navHtml(current) {
+  // Sections collapse to keep the left column short. A section opens when it holds
+  // the current page; "Start here" is always open. Course guide pages fold into
+  // their own sub-group under each course.
+  const link = (p) => {
+    const active = p.slug === current.slug || p.slug === current.navParent;
+    return `<li><a href="${urlFor(p.slug)}"${active ? ' aria-current="page"' : ""}>${esc(p.navTitle || p.title || titles.get(p.slug))}</a></li>`;
+  };
+  const holds = (list) => list.some((p) => p.slug === current.slug || p.slug === current.navParent);
   return nav.sections
-    .map((s) => {
-      const items = s.pages
-        .filter((p) => !p.hidden)
-        .map((p) => {
-          const active = p.slug === current.slug || p.slug === current.navParent;
-          return `<li><a href="${urlFor(p.slug)}"${active ? ' aria-current="page"' : ""}>${esc(p.navTitle || p.title || titles.get(p.slug))}</a></li>`;
-        })
-        .join("");
-      return `<div class="nav-section"><h2>${esc(s.title)}</h2><ul>${items}</ul></div>`;
+    .map((s, i) => {
+      const shown = s.pages.filter((p) => !p.hidden);
+      const guide = shown.filter((p) => p.courseRepo && p.source.includes("/course-guide/"));
+      const main = shown.filter((p) => !guide.includes(p));
+      let items = main.map(link).join("");
+      if (guide.length) {
+        const sub = `<li><details class="nav-sub"${holds(guide) ? " open" : ""}><summary>Course guide</summary><ul>${guide.map(link).join("")}</ul></details></li>`;
+        const first = main.length ? link(main[0]) : "";
+        items = first + sub + main.slice(1).map(link).join("");
+      }
+      const open = i === 0 || holds(s.pages);
+      return `<details class="nav-section"${open ? " open" : ""}><summary><h2>${esc(s.title)}</h2></summary><ul>${items}</ul></details>`;
     })
     .join("");
 }
