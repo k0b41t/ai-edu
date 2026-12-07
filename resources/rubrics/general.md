@@ -4,7 +4,7 @@ subtitle: Four-level rubrics for statements G1 to G8.
 updated: 2026-12-06
 ---
 
-**How to use.** **Proficient** describes a graduate who meets the statement. **Advanced** goes beyond it, usually by applying the skill to a new situation or helping others with it. Students build toward Proficient across grades 9–12; the grade 9–12 milestones (coming next) set what to expect at each step, so a ninth grader at Developing is on track.
+**How to use.** **Proficient** describes a graduate who meets the statement. **Advanced** goes beyond it, usually by applying the skill to a new situation or helping others with it. Students build toward Proficient across grades 9–12; the [grade 9–12 milestones](../../curriculum/milestones.md) set what to expect at each step, so a ninth grader at Developing is on track.
 
 - **Score the student's work, not the AI's.** Where AI was used, score the student's own checking, explanation and disclosure.
 - **The no-AI alternative is scored the same way.** A student who completes the no-AI version can reach every level.

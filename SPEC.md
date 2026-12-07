@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.24 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.25 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -173,6 +173,8 @@ AI literacy for all 9–12 students, with math as the first subject for integrat
 
 **General graduate profile: approved and published (2026-12-06).** Eight statements, G1–G8, mapped to AI4K12, all 19 AILit competences and UNESCO's student competencies. G6 includes healthy chatbot use; deepfakes are taught as detection and harms only. Approved outline archived in `archive/phase-2/outline-graduate-profile-general.md`. Rationale (`curriculum/rationale-general.md`) and four-level rubrics (`resources/rubrics/general.md`) published 2026-12-06; the rationale records that AI literacy is integrated into subjects, not a separate course.
 
+**Grade 9–12 milestones: published (2026-12-06).** 24 milestones in `curriculum/milestones.md`: three checkpoints per statement (end of grades 9, 10 and 12; grades 11–12 share one), with the end-of-grade-12 milestone matching Proficient in the rubric. Integrated Math 1, 2 and 3 carry the high school milestones, including G6; other subjects are listed as suggested homes. Approved outline archived in `archive/phase-2/outline-milestones.md`.
+
 ### Phase 3 — Grades 8 down to TK
 
 Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets milestones and a scope and sequence that lead into the band above.
@@ -219,6 +221,7 @@ These are produced with each phase, not saved for the end:
 
 ### Resolved
 
+- **Grade 9–12 milestones:** three checkpoints per statement (9, 10, 11–12). Math is the high school home for all eight statements, including G6 (math teachers in the owner's setting also teach basic CS); other subjects are suggested homes until their lessons are written. For TK–8, G6 topics (privacy, safety, healthy chatbot use) are planned for advisory or health time (carry into Phase 3). The guide is written as one complete TK–12 plan for administrator review, so grade 9 milestones assume the grade 6–8 foundations rather than no prior instruction. (2026-12-06)
 - **Four purposes for AI in a school:** the Phase 2 administrator brief opens with the four purposes (running the school, teaching, learning, specialized learning) and the pitfalls of one tool or policy for all of them. A district's general-purpose assistant should be the floor for every class; CTE, AP and advanced electives may need specialized tools of their field. Purposes 1 and 2 are described only; teacher PD and district policy stay out of scope. Written before the G1–G8 rationale and rubrics, which come before the milestones. (2026-12-06)
 - **General graduate profile:** eight statements (G1–G8) approved. No separate design statement for every student (design is at the evaluate-and-improve level in G7). G6 includes healthy chatbot use (emotional reliance and companionship, turning to trusted adults). Deepfakes: detection and harms only, no student creation. AI and jobs is in G8 for all students. The general and CTE profiles do not overlap (§ 3a). (2026-12-06)
 - **Phase 2 setup:** Integrated Math 1 gets integrated AI lessons first. The lessons live in a new course repo, `k0b41t/math1-course-repo`, published on the website as a course section; `ai-edu` keeps the math AI targets, rationale and rubrics. They map to the CA CCSS for Mathematics alongside AI4K12, AILit and UNESCO. The general graduate profile is approved before the grade 9–12 milestones are drafted. (2026-12-06)
@@ -273,3 +276,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.22 Sources re-checked for Phase 2 (no changes to AI4K12, AILit, UNESCO or CSTA 2026; CDE's AI legislative report not yet posted). Added AB 1159, SB 1119, AB 2876, the Brookings California report and the CA CCSS for Mathematics to the Source Library. General graduate profile (G1–G8) approved and published; the general and CTE profiles do not overlap.
 - 2026-12-06 — v0.23 Started the Phase 2 administrator brief (`resources/stakeholders/admin-brief-general.md`) with "Four purposes for AI in a school" and the pitfalls of one solution for every purpose. Order set: G1–G8 rationale and rubrics before the milestones.
 - 2026-12-06 — v0.24 Published the rationale and four-level rubrics for G1–G8. Corrected the profile's AB 2876 wording: the law directs the commission to *consider* adding AI literacy when frameworks are next revised.
+- 2026-12-06 — v0.25 Published the grade 9–12 milestones (24, carried by Integrated Math 1–3). Recorded for Phase 3: G6 topics live in advisory or health time in TK–8.

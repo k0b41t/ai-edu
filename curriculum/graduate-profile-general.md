@@ -16,7 +16,7 @@ This profile describes **every** high school graduate, whatever their courses or
 
 **How it fits with the CTE profile.** Students in a Career Technical Education pathway are students first, so they meet this profile too. The [CTE graduate profile](cte/graduate-profile-cte.md) adds only what future employees need to use AI on the job in ICT careers. General students do not need the CTE targets, and the two profiles do not repeat each other.
 
-The statements are reached across grades 9–12 through short AI lessons inside regular subjects. The grade 9–12 milestones (coming next) show what students can do at each step. The guide then works backward to grades 8, 5 and 2, so the foundations start in TK.
+The statements are reached across grades 9–12 through short AI lessons inside regular subjects. The [grade 9–12 milestones](milestones.md) show what students can do at each step. The guide then works backward to grades 8, 5 and 2, so the foundations start in TK.
 
 ## The eight statements
 

@@ -83,6 +83,11 @@
           "navTitle": "General graduate profile"
         },
         {
+          "slug": "milestones",
+          "source": "curriculum/milestones.md",
+          "navTitle": "Grade 9–12 milestones"
+        },
+        {
           "slug": "rationale",
           "source": "curriculum/rationale-general.md",
           "navTitle": "Rationale"

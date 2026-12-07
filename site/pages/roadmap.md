@@ -43,8 +43,8 @@ AI literacy for every grade 9–12 student, starting with integrated lessons in 
 - [General graduate profile](../../curriculum/graduate-profile-general.md): eight "I can…" statements for every graduate ✅
 - [Administrator brief](../../resources/stakeholders/admin-brief-general.md), starting with the four purposes for AI in a school ✅
 - [Rationale](../../curriculum/rationale-general.md) and [rubrics](../../resources/rubrics/general.md) for the general profile ✅
-- Grade 9–12 milestones (next)
-- AI targets, rationale and rubrics for Integrated Math 1, with the lessons in a new course repository
+- [Grade 9–12 milestones](../../curriculum/milestones.md): three checkpoints for each statement, carried by Integrated Math 1, 2 and 3 ✅
+- AI targets, rationale and rubrics for Integrated Math 1, with the lessons in a new course repository (next)
 
 ## Phase 3 — Grades 8 down to TK
 
