@@ -96,6 +96,16 @@
           "slug": "rubrics-general",
           "source": "resources/rubrics/general.md",
           "navTitle": "Rubrics"
+        },
+        {
+          "slug": "integrated-math-1",
+          "source": "curriculum/9-12/math/integrated-math-1.md",
+          "navTitle": "Integrated Math 1 targets"
+        },
+        {
+          "slug": "rubrics-integrated-math-1",
+          "source": "resources/rubrics/9-12/math/integrated-math-1.md",
+          "navTitle": "Integrated Math 1 rubrics"
         }
       ]
     },

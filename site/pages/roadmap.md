@@ -44,7 +44,8 @@ AI literacy for every grade 9–12 student, starting with integrated lessons in 
 - [Administrator brief](../../resources/stakeholders/admin-brief-general.md), starting with the four purposes for AI in a school ✅
 - [Rationale](../../curriculum/rationale-general.md) and [rubrics](../../resources/rubrics/general.md) for the general profile ✅
 - [Grade 9–12 milestones](../../curriculum/milestones.md): three checkpoints for each statement, carried by Integrated Math 1, 2 and 3 ✅
-- AI targets, rationale and rubrics for Integrated Math 1, with the lessons in a new course repository (next)
+- [Integrated Math 1 AI targets](../../curriculum/9-12/math/integrated-math-1.md) (M1-1 to M1-8) and [rubrics](../../resources/rubrics/9-12/math/integrated-math-1.md) ✅
+- The full Integrated Math 1 course, every unit with the AI targets woven in, in its own [course repository](https://github.com/k0b41t/math1-course-repo) (next)
 
 ## Phase 3 — Grades 8 down to TK
 
