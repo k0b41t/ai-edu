@@ -128,5 +128,13 @@
   "brookings-ca-ai-2026": {
     "snapshot": "http://web.archive.org/web/20261207054143/https://www.brookings.edu/wp-content/uploads/2026/11/REPORT_Redesigning-Californias-education-systems-for-an-AI-world_2026_11_25.pdf",
     "snapshotChecked": "2026-12-07"
+  },
+  "iea-energy-and-ai-2025": {
+    "snapshot": "http://web.archive.org/web/20261207073109/https://www.iea.org/reports/energy-and-ai",
+    "snapshotChecked": "2026-12-07"
+  },
+  "lbnl-data-center-2024": {
+    "snapshot": "http://web.archive.org/web/20261207073158/https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+    "snapshotChecked": "2026-12-07"
   }
 }
