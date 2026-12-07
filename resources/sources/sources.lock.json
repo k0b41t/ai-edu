@@ -20,7 +20,9 @@
     "bytes": 3298695
   },
   "oecd-ec-ailit-2026": {
-    "downloadError": "https://apo.org.au/sites/default/files/resource-files/2026-06/apo-nid334878.pdf: HTTP Error 403: Forbidden"
+    "file": "resources/sources/files/oecd-ec-ailit-2026.pdf",
+    "sha256": "b55049dd59eca6caadb7e40e4845d1330e1257fef4e09b1f219ed2638fa93eb5",
+    "bytes": 11231219
   },
   "ailit-interactive": {
     "snapshot": "http://web.archive.org/web/20261206065236/https://ailiteracyframework.org/frameworks/",

@@ -1,7 +1,7 @@
 ---
 title: Source Library
 subtitle: Every source this guide relies on, with saved copies and permanent snapshots.
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 This is the paper trail for the guide. Each source has its original link, a permanent [Wayback Machine](https://web.archive.org/) snapshot of the page as it stood when it was used, and the date it was last verified.
@@ -17,7 +17,7 @@ The list is kept in `resources/sources/sources.json`. A GitHub workflow download
 | AI4K12 grade band progression charts | AI4K12 Initiative, ongoing | [link](https://ai4k12.org/gradeband-progression-charts/) | link only | [snapshot](http://web.archive.org/web/20261206065041/https://ai4k12.org/gradeband-progression-charts/) | See site | 2026-12-05 |
 | AI Learning Priorities for All K-12 Students | CSTA and AI4K12, 2025 | [link](https://csteachers.org/AI-Priorities-for-All-K-12-Students-Report-from-CSTA-AI4K12) | [saved copy](https://github.com/k0b41t/ai-edu/blob/main/resources/sources/files/csta-ai-priorities-2025.pdf) | pending | CC BY-NC-SA 4.0 | 2026-12-05 |
 | 2026 CSTA PK-12 Computer Science Standards | Computer Science Teachers Association, 2026-07 | [link](https://csteachers.org/2026-csta-pk-12-computer-science-standards/) | [saved copy](https://github.com/k0b41t/ai-edu/blob/main/resources/sources/files/csta-standards-2026.pdf) | pending | CC BY-NC-SA 4.0 | 2026-12-05 |
-| Empowering learners for the age of AI: An AI literacy framework for primary and secondary education (AILit Framework) | OECD / European Union, 2026 | [link](https://doi.org/10.1787/65cd27d4-en) | download failed | pending | CC BY 4.0 | 2026-12-05 |
+| Empowering learners for the age of AI: An AI literacy framework for primary and secondary education (AILit Framework) | OECD / European Union, 2026 | [link](https://doi.org/10.1787/65cd27d4-en) | [saved copy](https://github.com/k0b41t/ai-edu/blob/main/resources/sources/files/oecd-ec-ailit-2026.pdf) | pending | CC BY 4.0 | 2026-12-06 |
 | Interactive AILit Framework (competence list) | OECD / European Commission / CodeAI, 2026 | [link](https://ailiteracyframework.org/frameworks/) | link only | [snapshot](http://web.archive.org/web/20261206065236/https://ailiteracyframework.org/frameworks/) | See site | 2026-12-05 |
 | AI competency framework for students | UNESCO, 2024 | [link](https://unesdoc.unesco.org/ark:/48223/pf0000391105) | [saved copy](https://github.com/k0b41t/ai-edu/blob/main/resources/sources/files/unesco-ai-cfs-2024.pdf) | [snapshot](http://web.archive.org/web/20261206072816/https://unesdoc.unesco.org/ark:/48223/pf0000391105) | CC BY-SA 3.0 IGO | 2026-12-05 |
 | AP Computer Science Principles redesign (effective fall 2027) | College Board, 2026-11 | [link](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign) | link only | [snapshot](http://web.archive.org/web/20261120020940/https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign) | Copyright College Board; link and archive only | 2026-12-05 |
