@@ -25,6 +25,8 @@ updated: 2026-12-06
 
 An example of how the purposes connect: in a CTE pathway for future teachers, the skills of purpose 2 (teaching with AI) would become purpose 4 learning targets for students.
 
+Examples of real tools for each purpose, with their age terms, are on the [AI tools page](../ai-tools.md).
+
 ## Pitfalls of one solution for every purpose
 
 ### Confusing the purposes

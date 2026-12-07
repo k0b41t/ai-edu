@@ -118,6 +118,11 @@
           "navTitle": "Glossary"
         },
         {
+          "slug": "ai-tools",
+          "source": "resources/ai-tools.md",
+          "navTitle": "AI tools by purpose"
+        },
+        {
           "slug": "sources",
           "source": "resources/sources/README.md",
           "navTitle": "Source library"
