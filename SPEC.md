@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.21 — Phase 2 in progress
+**Status:** v0.22 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -34,6 +34,8 @@ The guide defines **two separate exit profiles**. The CTE profile is its own tra
 ### 3a. General graduate profile (all students)
 
 Every graduate can understand, use and question AI as a citizen, learner and consumer. This covers how AI works at a conceptual level, using AI tools honestly and effectively, checking AI output, recognizing bias and misinformation, protecting privacy, and judging AI's effects on society.
+
+**No overlap with the CTE profile.** The general profile covers AI for every student as a learner and citizen, with no workplace targets. CTE students are students too, so they meet the general profile; the CTE profile adds only what future employees need to use AI in ICT careers. General students do not need the CTE targets.
 
 ### 3b. CTE graduate profile (workforce-ready)
 
@@ -79,7 +81,7 @@ The curriculum aligns primarily to **AI4K12's Five Big Ideas**. Current research
 - **NIST cybersecurity workforce and AI sources** (Phase 1): the NICE Workforce Framework's AI Security Competency Area and the draft NIST Cyber AI Profile (IR 8596).
 - **California CTE standards:** current ICT Model Curriculum Standards, and the Digital Technology career cluster standards now being developed by CDE.
 - **California Common Core State Standards for Mathematics** (Phase 2): the Integrated Math 1 content standards and the Standards for Mathematical Practice, for the integrated math AI lessons.
-- **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), and the CDE model AI policy (June 2026).
+- **California context:** AB 2876 (AI literacy in state curriculum frameworks), CDE AI guidance (Dec 2025), the CDE model AI policy (June 2026), AB 1159 (2026, limits on using student data to train AI) and SB 1119 (2026, "Adam's Law", child safety for companion chatbots). Brookings' *Redesigning California's education systems for an AI world* (Nov 2026) is registered for the Phase 2 rationale.
 
 Each framework claim in the guide cites its source and carries a "last verified" date. Every source is also recorded in the **Source Library** (`resources/sources/`): openly licensed documents are saved in the repo and every source gets a permanent web-archive snapshot, so decision makers can follow the paper trail.
 
@@ -169,6 +171,8 @@ AI literacy for all 9–12 students, with math as the first subject for integrat
 | Integrated Math 1 AI targets, rationale and rubrics | `curriculum/9-12/math/`, `resources/rubrics/9-12/math/` |
 | Integrated AI lessons in Integrated Math 1 | `k0b41t/math1-course-repo` |
 
+**General graduate profile: approved and published (2026-12-06).** Eight statements, G1–G8, mapped to AI4K12, all 19 AILit competences and UNESCO's student competencies. G6 includes healthy chatbot use; deepfakes are taught as detection and harms only. Approved outline archived in `archive/phase-2/outline-graduate-profile-general.md`.
+
 ### Phase 3 — Grades 8 down to TK
 
 Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets milestones and a scope and sequence that lead into the band above.
@@ -215,6 +219,7 @@ These are produced with each phase, not saved for the end:
 
 ### Resolved
 
+- **General graduate profile:** eight statements (G1–G8) approved. No separate design statement for every student (design is at the evaluate-and-improve level in G7). G6 includes healthy chatbot use (emotional reliance and companionship, turning to trusted adults). Deepfakes: detection and harms only, no student creation. AI and jobs is in G8 for all students. The general and CTE profiles do not overlap (§ 3a). (2026-12-06)
 - **Phase 2 setup:** Integrated Math 1 gets integrated AI lessons first. The lessons live in a new course repo, `k0b41t/math1-course-repo`, published on the website as a course section; `ai-edu` keeps the math AI targets, rationale and rubrics. They map to the CA CCSS for Mathematics alongside AI4K12, AILit and UNESCO. The general graduate profile is approved before the grade 9–12 milestones are drafted. (2026-12-06)
 - **Phase 1B close:** all three courses approved by the owner. Course pages are published on the website as regular course sections (no draft labels). The site rebuilds only on pushes to `main`; no scheduled rebuilds. (2026-12-06)
 - **AP Cybersecurity course decisions:** labs use MikroTik equipment and an isolated virtual lab (Linux and RouterOS virtual machines and target containers, reset from snapshots); Raspberry Pis are for small projects. Attack labs follow authorization, isolation and consent rules on a lab network with no route to the school network. The prompt-injection lab uses a small open-weight model on a teacher-managed lab server, with a mock fallback. SEC-6, SEC-7 and a capstone come after the AP Exam (Unit 6). Pacing about 16 / 24 / 34 / 30 / 40 days, plus about 15 after the exam. Approved outline archived in `archive/phase-1b/outline-apsec-course.md`. (2026-12-06)
@@ -264,3 +269,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.19 Phase 1B complete: all three courses approved and published as course sections on the website. Open questions for Phase 2 recorded (§ 9 items 5 and 7).
 - 2026-12-06 — v0.20 Saved the final AILit Framework PDF (CC BY 4.0, from the owner) to the Source Library, with the framework site's download link added. The left navigation now folds into collapsible sections.
 - 2026-12-06 — v0.21 Phase 2 started. Settled the Phase 2 setup: Integrated Math 1 first, lessons in a new course repo (`k0b41t/math1-course-repo`) published as a course section, mapped to the CA CCSS for Mathematics; general graduate profile approved before the milestones.
+- 2026-12-06 — v0.22 Sources re-checked for Phase 2 (no changes to AI4K12, AILit, UNESCO or CSTA 2026; CDE's AI legislative report not yet posted). Added AB 1159, SB 1119, AB 2876, the Brookings California report and the CA CCSS for Mathematics to the Source Library. General graduate profile (G1–G8) approved and published; the general and CTE profiles do not overlap.

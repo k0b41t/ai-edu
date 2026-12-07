@@ -70,6 +70,16 @@
       ]
     },
     {
+      "title": "Phase 2 · High School",
+      "pages": [
+        {
+          "slug": "graduate-profile",
+          "source": "curriculum/graduate-profile-general.md",
+          "navTitle": "General graduate profile"
+        }
+      ]
+    },
+    {
       "title": "Resources",
       "pages": [
         {

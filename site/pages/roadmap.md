@@ -36,11 +36,13 @@ Completed December 6, 2026. Each of the three courses was rebuilt in its own rep
 - **AP Cybersecurity:** full course approved (MikroTik and an isolated virtual lab; attack-lab safety rules), in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer.
 - All three courses are published on this site under **AP CSP Course**, **AP Networking Course** and **AP Cybersecurity Course**.
 
-## Phase 2 — High school AI education (next)
+## Phase 2 — High school AI education (in progress)
 
-- General graduate profile for all students
-- Grade 9–12 milestones
-- AI lessons inside high school math
+AI literacy for every grade 9–12 student, starting with integrated lessons in Integrated Math 1.
+
+- [General graduate profile](../../curriculum/graduate-profile-general.md): eight "I can…" statements for every graduate ✅
+- Grade 9–12 milestones (next)
+- AI targets, rationale and rubrics for Integrated Math 1, with the lessons in a new course repository
 
 ## Phase 3 — Grades 8 down to TK
 
