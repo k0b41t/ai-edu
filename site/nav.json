@@ -78,6 +78,16 @@
           "navTitle": "Administrator brief"
         },
         {
+          "slug": "family-guide",
+          "source": "resources/stakeholders/family-guide-general.md",
+          "navTitle": "Family guide"
+        },
+        {
+          "slug": "student-guide",
+          "source": "resources/stakeholders/student-guide-general.md",
+          "navTitle": "Student guide"
+        },
+        {
           "slug": "graduate-profile",
           "source": "curriculum/graduate-profile-general.md",
           "navTitle": "General graduate profile"

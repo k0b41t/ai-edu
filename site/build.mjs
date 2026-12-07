@@ -88,7 +88,8 @@ const urlFor = (slug) => (slug === "index" ? "/" : `/${slug}/`);
 const sourceToUrl = new Map(pages.map((p) => [posix.normalize(p.source), urlFor(p.slug)]));
 
 function rewriteLinks(html, sourcePath) {
-  return html.replace(/href="([^"#:]+(?:\.md|\/))(#[^"]*)?"/g, (m, href, hash = "") => {
+  // Root-relative links (starting with "/") already point at site URLs; leave them alone.
+  return html.replace(/href="(?!\/)([^"#:]+(?:\.md|\/))(#[^"]*)?"/g, (m, href, hash = "") => {
     let target = posix.normalize(posix.join(posix.dirname(sourcePath), href));
     if (href.endsWith("/")) target = posix.join(target, "README.md");
     const url = sourceToUrl.get(target);
@@ -96,9 +97,12 @@ function rewriteLinks(html, sourcePath) {
     const course = target.match(/^courses\/([^/]+)\/(.*)$/);
     if (course) {
       const c = (nav.courses || []).find((x) => x.slug === course[1]);
+      // A folder with no README page links to the folder on GitHub.
+      if (c && href.endsWith("/")) return `href="https://github.com/${c.repo}/tree/main/${course[2].replace(/\/?README\.md$/, "")}${hash}"`;
       if (c) return `href="https://github.com/${c.repo}/blob/main/${course[2]}${hash}"`;
       console.warn(`Broken link in ${sourcePath}: ${href}`);
     }
+    if (href.endsWith("/") && !existsSync(join(REPO, target))) return `href="${nav.repoUrl}/tree/main/${target.replace(/\/?README\.md$/, "")}${hash}"`;
     return `href="${nav.repoUrl}/blob/main/${target}${hash}"`;
   });
 }

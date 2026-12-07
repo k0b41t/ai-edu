@@ -16,6 +16,8 @@ node build.mjs     # writes the site to site/dist/
 
 Pages are listed in `site/nav.json`. Each entry points to a markdown file anywhere in the repo.
 
+The site also publishes four course repositories (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`, `k0b41t/math1-course-repo`). Clone them next to this repo (`../<repo>`) before building, or their pages are left out.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

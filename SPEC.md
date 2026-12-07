@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.29 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.30 — Phase 2 complete; Phase 3 next
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -170,10 +170,14 @@ AI literacy for all 9–12 students, with math as the first subject for integrat
 | Grade 9–12 milestones | `curriculum/milestones.md` |
 | Integrated Math 1 AI targets, rationale and rubrics | `curriculum/9-12/math/`, `resources/rubrics/9-12/math/` |
 | The full Integrated Math 1 course, with AI lessons woven in | `k0b41t/math1-course-repo` |
+| Administrator brief (with the four purposes for AI in a school), family guide, student guide | `resources/stakeholders/admin-brief-general.md`, `family-guide-general.md`, `student-guide-general.md` |
+| AI tools by purpose and use-case | `resources/ai-tools.md` |
 
 **General graduate profile: approved and published (2026-12-06).** Eight statements, G1–G8, mapped to AI4K12, all 19 AILit competences and UNESCO's student competencies. G6 includes healthy chatbot use; deepfakes are taught as detection and harms only. Approved outline archived in `archive/phase-2/outline-graduate-profile-general.md`. Rationale (`curriculum/rationale-general.md`) and four-level rubrics (`resources/rubrics/general.md`) published 2026-12-06; the rationale records that AI literacy is integrated into subjects, not a separate course.
 
 **Grade 9–12 milestones: published (2026-12-06).** 24 milestones in `curriculum/milestones.md`: three checkpoints per statement (end of grades 9, 10 and 12; grades 11–12 share one), with the end-of-grade-12 milestone matching Proficient in the rubric. Integrated Math 1, 2 and 3 carry the high school milestones, including G6; other subjects are listed as suggested homes. Approved outline archived in `archive/phase-2/outline-milestones.md`.
+
+**Status: complete (2026-12-06).** All Phase 2 deliverables are published and approved by the owner. Integrated Math 1 is written in full (six units, about 157 days; every Mathematics I standard and M1 target mapped; assessment blueprints for Omega Assessment). Integrated Math 2 and 3, which carry the grade 10 and grade 12 milestones, are not yet built (§ 9 item 8).
 
 ### Phase 3 — Grades 8 down to TK
 
@@ -211,13 +215,16 @@ These are produced with each phase, not saved for the end:
 
 ## 9. Open questions
 
-1. **Administrator approval (owner action):** the owner presents the approval brief to the CTE administrator. Not yet presented (checked 2026-12-06). The three courses are built on the current targets; any changes she asks for are made in the targets first, then carried into the course lessons.
+1. **Administrator approval (owner action):** the owner presents the approval briefs: the CTE brief (`resources/stakeholders/admin-brief-cte.md`) and the Phase 2 brief (`resources/stakeholders/admin-brief-general.md`). Neither presented yet (checked 2026-12-06). Any changes requested are made in the targets first, then carried into the course lessons.
 2. **Final AP CSP Course and Exam Description (spring 2027):** re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027. Also check CSP-1's College Board codes: it cites LO 1.3.A, which in the preview covers the human decisions behind AI tools, while the target's rule-based vs. trained and probabilistic content matches 4.5.A/4.5.B and practice 5.E. Course lessons follow the preview's exam pseudocode (zero-based lists, `=` assignment, lowercase `and`/`or`/`not`, `procedure`, `return`, `random(a, b)`); recheck it against the final reference sheet.
-3. **CSTA 2026 standard IDs:** targets cite CSTA at the framework level only. Decide whether to map each target to specific 2026 CSTA standard IDs.
+3. **CSTA 2026 standard IDs:** targets and the general profile cite CSTA at the framework level only. CSTA publishes an *AI in the Foundational Standards* list that tags AI-related standards. Decide whether to map targets to specific 2026 CSTA standard IDs; this matters more in Phase 3, where CS standards may carry middle school milestones.
 4. **Saving California documents:** CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.
 5. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
-6. **Watch list:** CDE's AI legislative report (due December 2026); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping.
+6. **Watch list:** CDE's AI legislative report (due December 2026; not posted as of 2026-12-06); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping; any revision of the California mathematics framework under AB 2876; SB 1119 requirements taking effect July 1, 2027.
 7. **Instructional materials adoption (watch):** the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.
+8. **Integrated Math 2 and 3:** the milestones assign grade 10 and grade 12 checkpoints to Integrated Math 2 and 3 (targets M2-x and M3-x), but those courses aren't built. Decide when: before Phase 3, alongside it, or after.
+9. **AI tools page upkeep:** product terms change often (for example, GitHub paused new Copilot student sign-ups in April 2026). Decide how often to re-verify `resources/ai-tools.md` (suggested: at the start of each phase and each semester), and whether to replace the few secondary sources with providers' own policy pages.
+10. **Phase 3 setup (settle at the start of Phase 3):** band order (6–8, then 3–5, then TK–2, per § 6); which subjects carry the middle school milestones (math again, CS, science, or a mix) and whether those courses get course repos; how AI activities work for students **under 13**, where most AI tools have no school-managed accounts (unplugged activities, teacher demonstrations, or tools built for under-13 use under COPPA); advisory or health time for privacy, safety and healthy chatbot use (decided for TK–8, § 9 Resolved); and whether each band's profile and milestones are approved before lessons, as in Phase 2.
 
 ### Resolved
 
@@ -284,3 +291,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.27 Set up `k0b41t/math1-course-repo` (course guide, templates, Unit 1 drafted) and published it as the Integrated Math 1 Course section. Added the AI tools page as the one exception to the tool-neutral rule (CLAUDE.md updated).
 - 2026-12-06 — v0.28 Published the AI tools page (`resources/ai-tools.md`): real products grouped by the four purposes and use-case, with age terms, school-account availability and free or offline options, all verified 2026-12-06. Published Integrated Math 1 Unit 2.
 - 2026-12-06 — v0.29 Integrated Math 1 course written in full in `k0b41t/math1-course-repo` (Units 1–6, about 157 days, every Mathematics I standard and M1 target mapped) and published as the Integrated Math 1 Course section. Units 1, 3 and 4 reviewed by the owner; Units 2, 5 and 6 drafted.
+- 2026-12-06 — v0.30 Phase 2 complete: administrator brief finished (request, outcomes, reasons, assessment, safety, what approval involves), family and student guides published, three glossary terms added. Open questions for Phase 3 recorded (§ 9 items 1, 3, 6, 8–10). Handoff written in `handoffs/phase-3.md`. Fixed two site-build link bugs: root-relative links (such as `/ap-csp-course/`) were sent to GitHub instead of the site page, and links to folders without a page (such as `handouts/`) went to missing files; they now point to the folder on GitHub.

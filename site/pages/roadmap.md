@@ -36,21 +36,21 @@ Completed December 6, 2026. Each of the three courses was rebuilt in its own rep
 - **AP Cybersecurity:** full course approved (MikroTik and an isolated virtual lab; attack-lab safety rules), in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer.
 - All three courses are published on this site under **AP CSP Course**, **AP Networking Course** and **AP Cybersecurity Course**.
 
-## Phase 2 — High school AI education (in progress)
+## Phase 2 — High school AI education ✅
 
-AI literacy for every grade 9–12 student, starting with integrated lessons in Integrated Math 1.
+Completed December 6, 2026. AI literacy for every grade 9–12 student, starting with integrated lessons in Integrated Math 1.
 
 - [General graduate profile](../../curriculum/graduate-profile-general.md): eight "I can…" statements for every graduate ✅
-- [Administrator brief](../../resources/stakeholders/admin-brief-general.md), starting with the four purposes for AI in a school ✅
+- [Administrator brief](../../resources/stakeholders/admin-brief-general.md), including the four purposes for AI in a school, plus a [family guide](../../resources/stakeholders/family-guide-general.md) and a [student guide](../../resources/stakeholders/student-guide-general.md) ✅
 - [Rationale](../../curriculum/rationale-general.md) and [rubrics](../../resources/rubrics/general.md) for the general profile ✅
 - [Grade 9–12 milestones](../../curriculum/milestones.md): three checkpoints for each statement, carried by Integrated Math 1, 2 and 3 ✅
 - [Integrated Math 1 AI targets](../../curriculum/9-12/math/integrated-math-1.md) (M1-1 to M1-8) and [rubrics](../../resources/rubrics/9-12/math/integrated-math-1.md) ✅
 - The full [Integrated Math 1 course](/integrated-math-1-course/), every unit with the AI targets woven in, in its own [course repository](https://github.com/k0b41t/math1-course-repo): six units, about 157 days, with every Mathematics I standard and every M1 target mapped ✅
 - [AI tools by purpose](../../resources/ai-tools.md): real products grouped by purpose and use-case, with age terms ✅
 
-## Phase 3 — Grades 8 down to TK
+## Phase 3 — Grades 8 down to TK (next)
 
-Working backward through grades 6–8, 3–5 and TK–2.
+Working backward through grades 6–8, 3–5 and TK–2, so that students arrive in grade 9 ready for the high school milestones. Privacy, safety and healthy chatbot use are planned for advisory or health time in these grades.
 
 ## Built alongside every phase
 

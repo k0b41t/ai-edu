@@ -27,6 +27,7 @@ The guide names AI by **type**, not by product, so it stays useful as tools chan
 - **Automation:** letting a machine do a task on its own, with little or no human involvement.
 - **Bias (in AI):** a pattern of unfair or inaccurate results, often caused by training data that leaves out or misrepresents some people or situations.
 - **Companion chatbot:** a chatbot designed to act like a friend or partner and hold ongoing, personal conversations. It can feel caring, but it is software, not a person.
+- **Data center:** a building full of computers that run AI and other online services; it uses electricity for computing and for cooling.
 - **Data poisoning:** an attack that slips bad examples into a model's training data so the model learns the wrong thing.
 - **Deepfake:** realistic fake audio, video or images made with AI, often of a real person.
 - **Deterministic algorithm:** an algorithm that always gives the same output for the same input. Compare *probabilistic algorithm*.
@@ -36,6 +37,7 @@ The guide names AI by **type**, not by product, so it stays useful as tools chan
 - **Hallucination:** a confident-sounding answer from an AI tool that is false or made up, such as a fake fact or citation.
 - **Human in the loop:** a setup in which a person reviews or approves AI output before it is used.
 - **Large language model (LLM):** a generative AI model trained on large amounts of text that predicts likely next words; the engine behind most chat assistants.
+- **Line of best fit:** the line that makes a model's errors (residuals) as small as possible for a set of data; the simplest example of a model learned from data.
 - **Machine learning (ML):** a way of building AI in which a computer finds patterns in example data instead of following rules a person wrote.
 - **Model:** the trained pattern-finder at the center of an AI system; it takes input and produces output.
 - **Probabilistic algorithm:** an algorithm that uses chance or likelihood, so the same input can give different outputs. Generative AI is probabilistic.
@@ -43,6 +45,7 @@ The guide names AI by **type**, not by product, so it stays useful as tools chan
 - **Prompt extraction:** an attack that tricks an AI system into revealing its hidden instructions or private data.
 - **Prompt injection:** an attack that hides instructions in text an AI system reads, so the AI follows the attacker instead of its user.
 - **Recommendation system:** AI that predicts what a person is likely to want, such as the next video, song or product, from their past activity and data about other people.
+- **Residual:** the error of one prediction: the actual value minus the predicted value.
 - **Rule-based system:** software that follows if-then rules written by people. Compare *machine learning*.
 - **Sandbox:** an isolated practice environment where software can run without affecting real systems or data.
 - **Synthetic media:** images, audio, video or text made or changed by AI. Deepfakes are one kind.
