@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.28 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.29 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -283,3 +283,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.26 Published the Integrated Math 1 AI targets (M1-1 to M1-8) and rubrics. The math course repo will hold the entire Integrated Math 1 course.
 - 2026-12-06 — v0.27 Set up `k0b41t/math1-course-repo` (course guide, templates, Unit 1 drafted) and published it as the Integrated Math 1 Course section. Added the AI tools page as the one exception to the tool-neutral rule (CLAUDE.md updated).
 - 2026-12-06 — v0.28 Published the AI tools page (`resources/ai-tools.md`): real products grouped by the four purposes and use-case, with age terms, school-account availability and free or offline options, all verified 2026-12-06. Published Integrated Math 1 Unit 2.
+- 2026-12-06 — v0.29 Integrated Math 1 course written in full in `k0b41t/math1-course-repo` (Units 1–6, about 157 days, every Mathematics I standard and M1 target mapped) and published as the Integrated Math 1 Course section. Units 1, 3 and 4 reviewed by the owner; Units 2, 5 and 6 drafted.
