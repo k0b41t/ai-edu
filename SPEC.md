@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.22 — Phase 2 in progress (general graduate profile approved)
+**Status:** v0.23 — Phase 2 in progress (general graduate profile approved)
 **Last updated:** 2026-12-06
 
 ## 1. Purpose
@@ -219,6 +219,7 @@ These are produced with each phase, not saved for the end:
 
 ### Resolved
 
+- **Four purposes for AI in a school:** the Phase 2 administrator brief opens with the four purposes (running the school, teaching, learning, specialized learning) and the pitfalls of one tool or policy for all of them. A district's general-purpose assistant should be the floor for every class; CTE, AP and advanced electives may need specialized tools of their field. Purposes 1 and 2 are described only; teacher PD and district policy stay out of scope. Written before the G1–G8 rationale and rubrics, which come before the milestones. (2026-12-06)
 - **General graduate profile:** eight statements (G1–G8) approved. No separate design statement for every student (design is at the evaluate-and-improve level in G7). G6 includes healthy chatbot use (emotional reliance and companionship, turning to trusted adults). Deepfakes: detection and harms only, no student creation. AI and jobs is in G8 for all students. The general and CTE profiles do not overlap (§ 3a). (2026-12-06)
 - **Phase 2 setup:** Integrated Math 1 gets integrated AI lessons first. The lessons live in a new course repo, `k0b41t/math1-course-repo`, published on the website as a course section; `ai-edu` keeps the math AI targets, rationale and rubrics. They map to the CA CCSS for Mathematics alongside AI4K12, AILit and UNESCO. The general graduate profile is approved before the grade 9–12 milestones are drafted. (2026-12-06)
 - **Phase 1B close:** all three courses approved by the owner. Course pages are published on the website as regular course sections (no draft labels). The site rebuilds only on pushes to `main`; no scheduled rebuilds. (2026-12-06)
@@ -270,3 +271,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.20 Saved the final AILit Framework PDF (CC BY 4.0, from the owner) to the Source Library, with the framework site's download link added. The left navigation now folds into collapsible sections.
 - 2026-12-06 — v0.21 Phase 2 started. Settled the Phase 2 setup: Integrated Math 1 first, lessons in a new course repo (`k0b41t/math1-course-repo`) published as a course section, mapped to the CA CCSS for Mathematics; general graduate profile approved before the milestones.
 - 2026-12-06 — v0.22 Sources re-checked for Phase 2 (no changes to AI4K12, AILit, UNESCO or CSTA 2026; CDE's AI legislative report not yet posted). Added AB 1159, SB 1119, AB 2876, the Brookings California report and the CA CCSS for Mathematics to the Source Library. General graduate profile (G1–G8) approved and published; the general and CTE profiles do not overlap.
+- 2026-12-06 — v0.23 Started the Phase 2 administrator brief (`resources/stakeholders/admin-brief-general.md`) with "Four purposes for AI in a school" and the pitfalls of one solution for every purpose. Order set: G1–G8 rationale and rubrics before the milestones.
