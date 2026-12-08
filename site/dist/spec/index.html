@@ -37,10 +37,10 @@
     <p class="kicker">About the project</p>
     <h1>Project Specification</h1>
     <p class="subtitle">The goals, scope and decisions behind this guide.</p>
-    <p class="meta">24 min read</p>
+    <p class="meta">25 min read</p>
     
-    <div class="prose"><p><strong>Status:</strong> v0.30 — Phase 2 complete; Phase 3 next
-<strong>Last updated:</strong> 2026-12-06</p>
+    <div class="prose"><p><strong>Status:</strong> v0.31 — Phase 3 in progress (setup settled)
+<strong>Last updated:</strong> 2026-12-07</p>
 <h2 id="1-purpose">1. Purpose</h2>
 <p>Build a vertically aligned TK–12 AI curriculum guide. Every grade level builds on the one before it, and each step is easy to trace from transitional kindergarten (TK) through graduation.</p>
 <p>The guide must be readable and useful to <strong>every stakeholder</strong>: teachers, administrators, students, parents and families, and community/industry partners.</p>
@@ -314,6 +314,18 @@
 <p><strong>Status: complete (2026-12-06).</strong> All Phase 2 deliverables are published and approved by the owner. Integrated Math 1 is written in full (six units, about 157 days; every Mathematics I standard and M1 target mapped; assessment blueprints for Omega Assessment). Integrated Math 2 and 3, which carry the grade 10 and grade 12 milestones, are not yet built (§ 9 item 8).</p>
 <h3 id="phase-3--grades-8-down-to-tk">Phase 3 — Grades 8 down to TK</h3>
 <p>Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets milestones and a scope and sequence that lead into the band above.</p>
+<p><strong>Setup (settled 2026-12-07).</strong></p>
+<ul>
+<li><strong>Band order:</strong> 6–8, then 3–5, then TK–2. Each band&#39;s milestones are approved by the owner before its lessons are written, as in Phase 2.</li>
+<li><strong>Grades 6–8 have two routes,</strong> because middle schools in the district may use either one:<ul>
+<li><strong>Math 6, 7 and 8</strong> carry the milestones in every school. Their AI lessons live in this repo under <code>curriculum/6-8/</code> and slot into any adopted math program; there is no full-course rewrite.</li>
+<li><strong>Exploring Computer Science (ECS)</strong>, an elective, in its own course repo <code>k0b41t/ecs-course-repo</code>, built like the other course repos (whole course, AI and non-AI). It starts from existing ECS curricula, with AI integrated. The original course hub was archived there on 2026-12-07.</li>
+<li>Privacy, safety and healthy chatbot use (G6 topics) stay in advisory or health time.</li>
+</ul>
+</li>
+<li><strong>Students under 13:</strong> every AI activity works as an unplugged activity or a teacher demonstration. Students use AI hands-on only with tools the district provisions for under-13 use under COPPA, and every such activity has a no-AI alternative.</li>
+<li><strong>Standards:</strong> Phase 3 milestones and lessons map to specific CSTA 2026 standard IDs, alongside AI4K12, AILit and UNESCO. Grades 9–12 stay at the framework level for now.</li>
+</ul>
 <h3 id="built-alongside-every-phase">Built alongside every phase</h3>
 <p>These are produced with each phase, not saved for the end:</p>
 <ul>
@@ -342,19 +354,23 @@
 </ul>
 <h2 id="9-open-questions">9. Open questions</h2>
 <ol>
-<li><strong>Administrator approval (owner action):</strong> the owner presents the approval briefs: the CTE brief (<code>resources/stakeholders/admin-brief-cte.md</code>) and the Phase 2 brief (<code>resources/stakeholders/admin-brief-general.md</code>). Neither presented yet (checked 2026-12-06). Any changes requested are made in the targets first, then carried into the course lessons.</li>
+<li><strong>Administrator approval (owner action):</strong> the owner presents the approval briefs: the CTE brief (<code>resources/stakeholders/admin-brief-cte.md</code>) and the Phase 2 brief (<code>resources/stakeholders/admin-brief-general.md</code>). Neither presented yet (checked 2026-12-07). Any changes requested are made in the targets first, then carried into the course lessons.</li>
 <li><strong>Final AP CSP Course and Exam Description (spring 2027):</strong> re-verify CSP topic and practice codes against the final CED, and read the required AI labs and AI Create Project rules, which the fall 2027 preview did not include. The approved text-based language list is due summer 2027. Also check CSP-1&#39;s College Board codes: it cites LO 1.3.A, which in the preview covers the human decisions behind AI tools, while the target&#39;s rule-based vs. trained and probabilistic content matches 4.5.A/4.5.B and practice 5.E. Course lessons follow the preview&#39;s exam pseudocode (zero-based lists, <code>=</code> assignment, lowercase <code>and</code>/<code>or</code>/<code>not</code>, <code>procedure</code>, <code>return</code>, <code>random(a, b)</code>); recheck it against the final reference sheet.</li>
-<li><strong>CSTA 2026 standard IDs:</strong> targets and the general profile cite CSTA at the framework level only. CSTA publishes an <em>AI in the Foundational Standards</em> list that tags AI-related standards. Decide whether to map targets to specific 2026 CSTA standard IDs; this matters more in Phase 3, where CS standards may carry middle school milestones.</li>
 <li><strong>Saving California documents:</strong> CDE documents are linked and archived, not saved as copies, because their reuse terms were not confirmed. The owner may decide to save copies.</li>
 <li><strong>Source Library gaps:</strong> some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next <code>fetch-sources</code> run.</li>
 <li><strong>Watch list:</strong> CDE&#39;s AI legislative report (due December 2026; not posted as of 2026-12-06); the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-06); California Digital Technology standards (State Board approval proposed November 2027), which will need a new mapping; any revision of the California mathematics framework under AB 2876; SB 1119 requirements taking effect July 1, 2027.</li>
 <li><strong>Instructional materials adoption (watch):</strong> the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.</li>
-<li><strong>Integrated Math 2 and 3:</strong> the milestones assign grade 10 and grade 12 checkpoints to Integrated Math 2 and 3 (targets M2-x and M3-x), but those courses aren&#39;t built. Decide when: before Phase 3, alongside it, or after.</li>
-<li><strong>AI tools page upkeep:</strong> product terms change often (for example, GitHub paused new Copilot student sign-ups in April 2026). Decide how often to re-verify <code>resources/ai-tools.md</code> (suggested: at the start of each phase and each semester), and whether to replace the few secondary sources with providers&#39; own policy pages.</li>
-<li><strong>Phase 3 setup (settle at the start of Phase 3):</strong> band order (6–8, then 3–5, then TK–2, per § 6); which subjects carry the middle school milestones (math again, CS, science, or a mix) and whether those courses get course repos; how AI activities work for students <strong>under 13</strong>, where most AI tools have no school-managed accounts (unplugged activities, teacher demonstrations, or tools built for under-13 use under COPPA); advisory or health time for privacy, safety and healthy chatbot use (decided for TK–8, § 9 Resolved); and whether each band&#39;s profile and milestones are approved before lessons, as in Phase 2.</li>
 </ol>
 <h3 id="resolved">Resolved</h3>
 <ul>
+<li><p><strong>Phase 3 setup:</strong> band order 6–8, then 3–5, then TK–2, with each band&#39;s milestones approved before its lessons. Grades 6–8 have two routes: AI lessons for Math 6, 7 and 8 in <code>curriculum/6-8/</code>, and the Exploring Computer Science elective in <code>k0b41t/ecs-course-repo</code>, rebuilt from existing ECS curricula with AI integrated. Students under 13 get unplugged activities and teacher demonstrations; hands-on use only with district-provisioned tools built for under-13 use under COPPA, always with a no-AI alternative. G6 topics stay in advisory or health time. (2026-12-07)</p>
+</li>
+<li><p><strong>CSTA 2026 standard IDs:</strong> Phase 3 milestones and lessons map to specific CSTA 2026 standard IDs; grades 9–12 stay at the framework level for now. (2026-12-07)</p>
+</li>
+<li><p><strong>Integrated Math 2 and 3:</strong> built after Phase 3, as the next phase. (2026-12-07)</p>
+</li>
+<li><p><strong>AI tools page upkeep:</strong> <code>resources/ai-tools.md</code> is re-verified at the start of each phase and each semester. (2026-12-07)</p>
+</li>
 <li><p><strong>Integrated Math 1 course decisions:</strong> the district is in an instructional-materials adoption cycle, so the course is program-neutral (original problems; the adopted program&#39;s sections are added by topic after adoption) and keeps the common Mathematics I unit order: 1 Relationships Between Quantities (<del>25 days), 2 Linear and Exponential Relationships (</del>35), 3 Reasoning with Equations (<del>18), 4 Descriptive Statistics (</del>32), 5 Congruence, Proof and Constructions (<del>32), 6 Connecting Algebra and Geometry Through Coordinates (</del>15). Unit assessments are built by the teacher in Omega Assessment from a blueprint in each unit. Tools are named by type. The course is published as a course section. (2026-12-06)</p>
 </li>
 <li><p><strong>AI tools page:</strong> a new guide page, <code>resources/ai-tools.md</code>, lists real AI products grouped by the four purposes and then by use-case, each with a last-verified date, age terms and free or offline options. It is the one exception to the tool-neutral rule; lessons stay tool-neutral and link to it. (2026-12-06)</p>
@@ -447,7 +463,8 @@
 <li>2026-12-06 — v0.27 Set up <code>k0b41t/math1-course-repo</code> (course guide, templates, Unit 1 drafted) and published it as the Integrated Math 1 Course section. Added the AI tools page as the one exception to the tool-neutral rule (CLAUDE.md updated).</li>
 <li>2026-12-06 — v0.28 Published the AI tools page (<code>resources/ai-tools.md</code>): real products grouped by the four purposes and use-case, with age terms, school-account availability and free or offline options, all verified 2026-12-06. Published Integrated Math 1 Unit 2.</li>
 <li>2026-12-06 — v0.29 Integrated Math 1 course written in full in <code>k0b41t/math1-course-repo</code> (Units 1–6, about 157 days, every Mathematics I standard and M1 target mapped) and published as the Integrated Math 1 Course section. Units 1, 3 and 4 reviewed by the owner; Units 2, 5 and 6 drafted.</li>
-<li>2026-12-06 — v0.30 Phase 2 complete: administrator brief finished (request, outcomes, reasons, assessment, safety, what approval involves), family and student guides published, three glossary terms added. Open questions for Phase 3 recorded (§ 9 items 1, 3, 6, 8–10). Handoff written in <code>handoffs/phase-3.md</code>.</li>
+<li>2026-12-06 — v0.30 Phase 2 complete: administrator brief finished (request, outcomes, reasons, assessment, safety, what approval involves), family and student guides published, three glossary terms added. Open questions for Phase 3 recorded (§ 9 items 1, 3, 6, 8–10). Handoff written in <code>handoffs/phase-3.md</code>. Fixed two site-build link bugs: root-relative links (such as <code>/ap-csp-course/</code>) were sent to GitHub instead of the site page, and links to folders without a page (such as <code>handouts/</code>) went to missing files; they now point to the folder on GitHub.</li>
+<li>2026-12-07 — v0.31 Phase 3 started. Settled the Phase 3 setup: band order with approval per band; two routes for grades 6–8 (Math 6–8 AI lessons in this repo, and the Exploring Computer Science elective in <code>k0b41t/ecs-course-repo</code>); under-13 use limited to unplugged activities, teacher demonstrations and COPPA-compliant district tools; CSTA 2026 standard IDs for Phase 3; Integrated Math 2 and 3 after Phase 3; AI tools page re-verified each phase and semester. Archived the original ECS course hub in the ECS repo.</li>
 </ul>
 </div>
   </article>
