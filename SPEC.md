@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.32 — Phase 3 in progress (setup settled, sources re-checked)
+**Status:** v0.33 — Phase 3 in progress (grade 6–8 milestones outlined)
 **Last updated:** 2026-12-07
 
 ## 1. Purpose
@@ -187,8 +187,10 @@ Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets miles
 
 - **Band order:** 6–8, then 3–5, then TK–2. Each band's milestones are approved by the owner before its lessons are written, as in Phase 2.
 - **Grades 6–8 have two routes,** because middle schools in the district may use either one:
-  - **Math 6, 7 and 8** carry the milestones in every school. Their AI lessons live in this repo under `curriculum/6-8/` and slot into any adopted math program; there is no full-course rewrite.
-  - **Exploring Computer Science (ECS)**, an elective, in its own course repo `k0b41t/ecs-course-repo`, built like the other course repos (whole course, AI and non-AI). It starts from existing ECS curricula, with AI integrated. The original course hub was archived there on 2026-12-07.
+  - **Math 6, 7 and 8** carry the milestones in every school, including schools that offer ECS. Their AI lessons live in this repo under `curriculum/6-8/` and slot into any adopted math program; there is no full-course rewrite.
+  - **Exploring Computer Science (ECS)**, a grade 8 elective, in its own course repo `k0b41t/ecs-course-repo`, built like the other course repos (whole course, AI and non-AI). It carries all eight end-of-grade-8 milestones and goes deeper. ECS is moving out of the district's high schools, so the course is an AI-integrated version of the owner's own ECS course, adapted over eight years of teaching it. The original course hub was archived there on 2026-12-07.
+  - **Checkpoints:** end of grades 6, 7 and 8. The end-of-grade-8 milestone matches Proficient on one grade 6–8 rubric per statement, the same rubric whether a student got there through three years of math or the one-year ECS elective.
+  - **Model training:** a teacher demonstration in math. In ECS, students may train small models in a no-account browser tool that trains on the device, using objects, drawings or sounds, never students' faces or voices.
   - Privacy, safety and healthy chatbot use (G6 topics) stay in advisory or health time.
 - **Students under 13:** every AI activity works as an unplugged activity or a teacher demonstration. Students use AI hands-on only with tools the district provisions for under-13 use under COPPA, and every such activity has a no-AI alternative.
 - **Standards:** Phase 3 milestones and lessons map to specific CSTA 2026 standard IDs, alongside AI4K12, AILit and UNESCO. Grades 9–12 stay at the framework level for now.
@@ -304,3 +306,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-06 — v0.30 Phase 2 complete: administrator brief finished (request, outcomes, reasons, assessment, safety, what approval involves), family and student guides published, three glossary terms added. Open questions for Phase 3 recorded (§ 9 items 1, 3, 6, 8–10). Handoff written in `handoffs/phase-3.md`. Fixed two site-build link bugs: root-relative links (such as `/ap-csp-course/`) were sent to GitHub instead of the site page, and links to folders without a page (such as `handouts/`) went to missing files; they now point to the folder on GitHub.
 - 2026-12-07 — v0.31 Phase 3 started. Settled the Phase 3 setup: band order with approval per band; two routes for grades 6–8 (Math 6–8 AI lessons in this repo, and the Exploring Computer Science elective in `k0b41t/ecs-course-repo`); under-13 use limited to unplugged activities, teacher demonstrations and COPPA-compliant district tools; CSTA 2026 standard IDs for Phase 3; Integrated Math 2 and 3 after Phase 3; AI tools page re-verified each phase and semester. Archived the original ECS course hub in the ECS repo.
 - 2026-12-07 — v0.32 Phase 3 source check. No changes to AI4K12 (charts unchanged since 2024), AILit (final June 2026), UNESCO (2024) or the NIST Cyber AI Profile (still a draft). CDE's AI legislative report is now posted (watch list updated). CSTA 2026 "AI in the Foundational Standards" list added for Phase 3 standard IDs. COPPA's amended rule has applied since April 22, 2026. AI tools page age terms re-verified: the Gemini app and NotebookLM are open to all ages on Workspace for Education accounts, Copilot Student sign-ups reopened June 17, 2026, and a new note lists the tools that allow students under 13.
+- 2026-12-07 — v0.33 Grade 6–8 setup: three checkpoints (end of grades 6, 7 and 8) with one grade 6–8 rubric, Proficient at the end of grade 8 for both routes. Math 6–8 carries the milestones in every school; ECS is a grade 8 elective built from the owner's own ECS course, where students may train small models with no-account, on-device tools (no faces or voices).
