@@ -1,7 +1,7 @@
 ---
 title: AI Tools by Purpose and Use-Case
-subtitle: Real products, grouped by the four purposes for AI in a school, with age terms and free or offline options. Last verified 2026-12-06.
-updated: 2026-12-06
+subtitle: Real products, grouped by the four purposes for AI in a school, with age terms and free or offline options. Last verified 2026-12-07.
+updated: 2026-12-07
 ---
 
 ## What this means for…
@@ -13,9 +13,10 @@ updated: 2026-12-06
 ## How to read this page
 
 - **Organized by purpose, then use-case.** The four purposes are explained in the [administrator brief](stakeholders/admin-brief-general.md): running the school, teaching, learning, and specialized learning.
-- **This page is the one place the guide names products.** Products change quickly. Every entry was checked on **2026-12-06**; check the provider's current terms before adopting anything.
+- **This page is the one place the guide names products.** Products change quickly. Age terms were re-checked on **2026-12-07** (other details on 2026-12-06); check the provider's current terms before adopting anything. The guide re-checks this page at the start of each phase and each semester.
 - **Age terms** describe what the provider allows, not what a district must allow. Under-13 students are covered by COPPA, and California law limits how education companies may use student data to train AI (AB 1159, 2026).
 - **"Student-facing"** means the provider offers school-managed student accounts. Many strong tools are for adults only.
+- **Students under 13** (most students in TK through grade 7): a few learning tools allow them on school-managed accounts, under the school's COPPA consent. As of 2026-12-07: the Gemini app and NotebookLM on Google Workspace for Education accounts, Khanmigo through a district partnership, MagicSchool's MagicStudent and SchoolAI Spaces through school enablement, Canva for Education with a teacher's invitation, Adobe Express for Education, and Teachable Machine (no account). Microsoft Copilot Chat, ChatGPT, Claude and Midjourney do not allow them. The guide's TK–8 lessons use unplugged activities and teacher demonstrations first; students use AI hands-on only through tools like these that the district provisions for under-13 use.
 - **Not exhaustive.** New tools appear every month. To add one, use the checklist at the end of this page.
 
 ## 1 · Running the school
@@ -47,10 +48,10 @@ Purpose 3 tools must have school-managed student accounts. **Free or offline opt
 
 | Use-case | Tool | Student age terms | Notes |
 |---|---|---|---|
-| Explanation, practice and feedback | Gemini for Education (Google Workspace for Education) | 13+ for the Gemini app (or the local minimum age); under-18 users get stricter content policies | Covered by the Workspace for Education terms. Since August 10, 2026, Gemini in Classroom is available to K-12 students where the admin has granted access. |
+| Explanation, practice and feedback | Gemini for Education (Google Workspace for Education) | All ages on Workspace for Education accounts (a core service since June 20, 2025), where the admin turns it on; under-18 users get stricter content policies and a separate youth experience. Consumer Gemini: 13+ | Covered by the Workspace for Education terms; chats aren't human-reviewed or used to train models. Since August 10, 2026, Gemini in Classroom is available to K-12 students where the admin has granted access, and a student hub in the Gemini app reached all ages in October 2026. |
 | Explanation, practice and feedback | Microsoft Copilot Chat (Microsoft 365 education) | 13–17 when IT sets the student age group; not available under 13 | Admins can lock Copilot Chat to its Study and Learn mode for students (November 2026). |
 | Explanation, practice and feedback | ChatGPT (OpenAI) | 13+ with parent or guardian permission; 13–17 placed in ChatGPT for Teens since August 18, 2026 | Consumer accounts, not school-managed for K-12 students. Not a district-provisioned option for general classes. |
-| Explanation, practice and feedback | Claude (Anthropic) | 18+ only | No under-18 path; not a student option. |
+| Explanation, practice and feedback | Claude (Anthropic) | 18+ only | No under-18 path; not a student option. Claude for Teachers is educator-only. |
 | Studying from class sources | NotebookLM (Google) | All ages on Workspace for Education accounts; 13+ for consumer accounts | Stricter content policies for under-18 users; chats and uploads aren't human-reviewed or used to train models. |
 | Tutoring | Khanmigo (Khan Academy) | Through district partnerships | Classroom access only through school or district implementations; district admins see chat summaries. |
 | Teacher-guided AI spaces | MagicSchool (MagicStudent) · SchoolAI | Through school enablement | Students can't create accounts on their own. |
@@ -72,7 +73,7 @@ These programs teach how a field actually uses AI, so they need that field's too
 
 | Use-case | Tool | Age terms | Notes |
 |---|---|---|---|
-| Coding assistant | GitHub Copilot (Student plan, GitHub Education) | Verified students 13+ | Free for verified students. New student sign-ups were paused starting April 20, 2026; check current status. |
+| Coding assistant | GitHub Copilot (Student plan, GitHub Education) | Verified students 13+ | Free for verified students. New student sign-ups were paused from April 20, 2026 and began reopening gradually on June 17, 2026. |
 | Agentic coding tools | Claude Code (Anthropic) · Gemini CLI and Gemini API (Google) | 18+ | Adult-only. Teacher demonstration, or use an open-weight model locally. |
 | Running models locally | Ollama | No account | Free, open source (MIT). Runs open-weight models on a school computer or server, so prompts stay on site. |
 | Running models locally | LM Studio | No account | Free for home and work use since July 8, 2025; the desktop app is proprietary. |
@@ -97,9 +98,10 @@ These programs teach how a field actually uses AI, so they need that field's too
 
 ## Sources
 
-All last verified 2026-12-06.
+Age terms last verified 2026-12-07; other details 2026-12-06.
 
-- Google. *Control access to Google services by age* (Workspace Admin Help). https://support.google.com/a/answer/10651918
+- Google. *Control access to Google services by age* (Workspace Admin Help, updated Dec. 3, 2026). https://support.google.com/a/answer/10651918
+- Google. *The Gemini app is now available to all education users* (Workspace Updates, June 20, 2025). https://workspaceupdates.googleblog.com/2025/06/the-gemini-app-is-now-available-for-all-google-workspace-for-education-users.html
 - Google. *Gemini in Google Classroom is expanding to users of all ages* (Workspace Updates, Aug. 4, 2026). https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html
 - Google. *NotebookLM is now available to younger users.* https://blog.google/feed/notebooklm-is-now-available-to-younger-users/
 - Google. *Gemini API Additional Terms of Service.* https://ai.google.dev/gemini-api/terms
@@ -107,15 +109,18 @@ All last verified 2026-12-06.
 - Microsoft. *Copilot in education.* https://www.microsoft.com/education/products/copilot-in-education
 - Truemade AI. *AI Product Age and Consent Requirements for K-12: A Dated Table (2026).* https://www.truemadeai.com/resources/ai-product-age-and-consent-requirements-k12
 - ESET. *Is ChatGPT safe for kids? What ChatGPT for Teens changes.* https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/
+- Anthropic. *Claude for Teachers* (July 14, 2026). https://www.anthropic.com/news/claude-for-teachers
+- Anthropic. *Consumer Terms of Service* (minimum age). https://www.anthropic.com/legal/consumer-terms
 - Edupetal. *Anthropic Claude for Teachers: A Complete Guide for K-12 Educators* (Oct. 2026). https://www.edupetal.com/2026/10/04/anthropic-claude-for-teachers-a-complete-guide-for-k-12-educators/
 - Khan Academy. *Khanmigo.* https://www.khanmigo.ai/
-- MagicSchool. *Frequently Asked Questions* and *Trust.* https://magicschool.ai/faq
+- MagicSchool. *Frequently Asked Questions*, *Trust* and *Notice of practices relating to children's online privacy.* https://magicschool.ai/faq
 - SchoolAI. *AI Tools With Student Privacy Protections* (June 2026). https://schoolai.com/blog/ai-tools-with-student-privacy-protections
 - Adobe. *New Adobe Express features for K-12 teachers and students* (2025). https://www.adobe.com/express/learn/blog/bts-k12-2025
 - Canva. *Change access to Magic and AI features.* https://www.canva.com/help/magic-features-admin-controls/
 - eSafety Commissioner (Australia). *Canva.* https://esafety.gov.au/key-topics/esafety-guide/canva
 - Midjourney. *Terms of Service* (effective May 27, 2026). https://docs.midjourney.com/docs/terms-of-service
 - GitHub. *Access GitHub Copilot for free as a student* and *GitHub Education for students.* https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students
+- GitHub. *Copilot individual plan sign-ups are reopening* (changelog, June 17, 2026). https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/
 - Google. *Teachable Machine.* https://teachablemachine.withgoogle.com/
 - LM Studio. *LM Studio is free for use at work* (July 8, 2025). https://lmstudio.ai/blog/free-for-work
 - Ollama. https://ollama.com/
