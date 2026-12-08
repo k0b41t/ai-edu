@@ -62,6 +62,11 @@ Working backward through grades 6–8, 3–5 and TK–2, so that students arrive
 
 A short side phase to design the guide's learning-robot character: a robot "pet" that students teach with examples. It stays clearly a machine, never a friend. Phase X settles its name, look and reference art, and the AI unit's name. Phase 3 then resumes with the character built in.
 
+- **Robot family named:** Blip (TK–2), Ping (3–5), Jank (6–8) and Proto (9–12), a new robot each year that students teach and then retire
+- **Approved so far:** Blip and Proto, each with four poses
+- **Classroom first:** the [Bot Builder](/ap-csp-course/projects/bot-builder/) team project uses 24 Proto parts
+- **Next:** Ping and Jank, the character guide and the AI unit's name
+
 ## Built alongside every phase
 
 Rationale, rubrics, a shared glossary, and short cited guides for administrators, teachers, students and families.
