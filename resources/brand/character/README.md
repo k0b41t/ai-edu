@@ -1,0 +1,28 @@
+# Learning-robot characters (in progress)
+
+Phase X is designing the guide's learning robots. This folder holds the art as it is approved. The full character guide (personality rules, do's and don'ts, how lessons talk about the robots) comes at the end of Phase X.
+
+## The robots, one per grade band
+
+Each grade gets a new robot with more built-in features, named for its band and numbered by grade. Students carry their own instructions and examples forward, not the robot.
+
+| Band | Robot | Versions | Status |
+|---|---|---|---|
+| TK–2 | **Blip** | Blip TK, K, 1, 2 (labels to be settled) | Look approved 2026-12-07 |
+| 3–5 | **Ping** | Ping 3, 4, 5 | Name approved; look in progress |
+| 6–8 | **Jank** | Jank 6, 7, 8 | Name approved; look in progress |
+| 9–12 | **Proto** | Proto 9–12 | Name approved; look in progress |
+
+Always write Jank with its number (Jank 6). Never "Janky," and never reference other characters, brands or artists in prompts or materials.
+
+## Blip
+
+- `blip/poses/`: confused, learning, sorting and retrained (transparent PNG, 1024 px). Expressions are icons on the screen, never a face.
+- `blip/parts/blip-source.png`: the owner's image-generator picture the art comes from. `blip-cutout.png`: the same picture with the background removed.
+
+## How the art is made
+
+1. The owner explores looks in an image generator (age 13+ tools; students don't use them) and picks one.
+2. `tools/cutout.py` removes the background. `tools/blip_pose.py` splits the robot into parts (antenna, body, each lower leg), clears the screen and poses the parts with a new screen icon.
+
+**Rights note:** the art starts from AI-generated pictures, which generally can't be copyrighted under current U.S. Copyright Office guidance; the owner's selection and edits may be protected to the extent of the human contribution. The owner chose this approach on 2026-12-07. The art is shared with the guide under its MIT License. Re-check the guidance when the art is final.
