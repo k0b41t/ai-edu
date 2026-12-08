@@ -183,7 +183,10 @@
     "snapshot": "http://web.archive.org/web/20260517193105/https://www.adobe.com/express/learn/blog/bts-k12-2025",
     "snapshotChecked": "2026-12-07"
   },
-  "canva-ai-admin-controls": {},
+  "canva-ai-admin-controls": {
+    "snapshot": "http://web.archive.org/web/20261208050432/https://www.canva.com/help/magic-features-admin-controls/",
+    "snapshotChecked": "2026-12-08"
+  },
   "esafety-canva": {
     "snapshot": "http://web.archive.org/web/20260312093202/https://www.esafety.gov.au/key-topics/esafety-guide/canva",
     "snapshotChecked": "2026-12-07"
@@ -219,5 +222,38 @@
   "talkingpoints-translation": {
     "snapshot": "http://web.archive.org/web/20261207074614/https://talkingpts.org/translations/",
     "snapshotChecked": "2026-12-07"
+  },
+  "csm-teens-ai-companions-2025": {
+    "snapshot": "http://web.archive.org/web/20261027224452/https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
+    "snapshotChecked": "2026-12-08"
+  },
+  "techcrunch-teens-ai-companions-2025": {
+    "snapshot": "http://web.archive.org/web/20261208050528/https://techcrunch.com/2025/07/21/72-of-u-s-teens-have-used-ai-companions-study-finds/",
+    "snapshotChecked": "2026-12-08"
+  },
+  "cde-ai-leg-report-2026": {
+    "snapshot": "http://web.archive.org/web/20261208050608/https://www.cde.ca.gov/ci/pl/ailegreport.asp",
+    "snapshotChecked": "2026-12-08"
+  },
+  "csta-ai-foundational-2026": {},
+  "ftc-coppa-rule-2025": {
+    "snapshot": "http://web.archive.org/web/20261208050654/https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule",
+    "snapshotChecked": "2026-12-08"
+  },
+  "google-gemini-all-ages-2025": {
+    "snapshot": "http://web.archive.org/web/20261208050725/https://workspaceupdates.googleblog.com/2025/06/the-gemini-app-is-now-available-for-all-google-workspace-for-education-users.html",
+    "snapshotChecked": "2026-12-08"
+  },
+  "github-copilot-signups-reopen-2026": {
+    "snapshot": "http://web.archive.org/web/20260714160847/https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/",
+    "snapshotChecked": "2026-12-08"
+  },
+  "anthropic-claude-for-teachers": {
+    "snapshot": "http://web.archive.org/web/20261208050824/https://www.anthropic.com/news/claude-for-teachers",
+    "snapshotChecked": "2026-12-08"
+  },
+  "anthropic-consumer-terms": {
+    "snapshot": "http://web.archive.org/web/20261208050855/https://www.anthropic.com/legal/consumer-terms",
+    "snapshotChecked": "2026-12-08"
   }
 }
