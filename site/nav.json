@@ -120,6 +120,21 @@
       ]
     },
     {
+      "title": "Phase 3 · Grades 8 to TK",
+      "pages": [
+        {
+          "slug": "milestones-6-8",
+          "source": "curriculum/6-8/milestones.md",
+          "navTitle": "Grade 6–8 milestones"
+        },
+        {
+          "slug": "rubrics-6-8",
+          "source": "resources/rubrics/6-8/general.md",
+          "navTitle": "Grade 6–8 rubrics"
+        }
+      ]
+    },
+    {
       "title": "Resources",
       "pages": [
         {

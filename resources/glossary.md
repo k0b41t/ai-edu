@@ -25,6 +25,7 @@ The guide names AI by **type**, not by product, so it stays useful as tools chan
 - **Artificial intelligence (AI):** computer systems that do tasks that normally take human judgment, such as recognizing images, understanding language or making predictions.
 - **Augmentation:** using AI to help a person do a task while the person stays in charge. Compare *automation*.
 - **Automation:** letting a machine do a task on its own, with little or no human involvement.
+- **Classification:** sorting an input into a category, such as "cat" or "dog." Many AI models are classifiers.
 - **Bias (in AI):** a pattern of unfair or inaccurate results, often caused by training data that leaves out or misrepresents some people or situations.
 - **Companion chatbot:** a chatbot designed to act like a friend or partner and hold ongoing, personal conversations. It can feel caring, but it is software, not a person.
 - **Data center:** a building full of computers that run AI and other online services; it uses electricity for computing and for cooling.
@@ -40,6 +41,7 @@ The guide names AI by **type**, not by product, so it stays useful as tools chan
 - **Line of best fit:** the line that makes a model's errors (residuals) as small as possible for a set of data; the simplest example of a model learned from data.
 - **Machine learning (ML):** a way of building AI in which a computer finds patterns in example data instead of following rules a person wrote.
 - **Model:** the trained pattern-finder at the center of an AI system; it takes input and produces output.
+- **Phishing:** a message that pretends to come from someone you trust so that you click a link or share information. AI can make phishing messages more convincing.
 - **Probabilistic algorithm:** an algorithm that uses chance or likelihood, so the same input can give different outputs. Generative AI is probabilistic.
 - **Prompt:** the instructions or question a person gives to a generative AI tool.
 - **Prompt extraction:** an attack that tricks an AI system into revealing its hidden instructions or private data.

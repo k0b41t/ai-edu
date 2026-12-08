@@ -1,7 +1,7 @@
 ---
 title: Roadmap
 subtitle: Where the guide stands and what comes next.
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ## Phase 0 — Foundation ✅
@@ -48,9 +48,13 @@ Completed December 6, 2026. AI literacy for every grade 9–12 student, starting
 - The full [Integrated Math 1 course](/integrated-math-1-course/), every unit with the AI targets woven in, in its own [course repository](https://github.com/k0b41t/math1-course-repo): six units, about 157 days, with every Mathematics I standard and every M1 target mapped ✅
 - [AI tools by purpose](../../resources/ai-tools.md): real products grouped by purpose and use-case, with age terms ✅
 
-## Phase 3 — Grades 8 down to TK (next)
+## Phase 3 — Grades 8 down to TK (in progress)
 
-Working backward through grades 6–8, 3–5 and TK–2, so that students arrive in grade 9 ready for the high school milestones. Privacy, safety and healthy chatbot use are planned for advisory or health time in these grades.
+Working backward through grades 6–8, 3–5 and TK–2, so that students arrive in grade 9 ready for the high school milestones. Privacy, safety and healthy chatbot use are taught in advisory or health time in these grades. Most students in TK through grade 7 are under 13, so these grades rely on unplugged activities and teacher demonstrations.
+
+- [Grade 6–8 milestones](../../curriculum/6-8/milestones.md): three checkpoints for each statement (end of grades 6, 7 and 8), carried by Math 6, 7 and 8 in every school and by the Exploring Computer Science elective in grade 8 ✅
+- [Grade 6–8 rubrics](../../resources/rubrics/6-8/general.md): one rubric per statement, Proficient at the end of grade 8 ✅
+- Next: AI lessons for Math 6, 7 and 8, one unit at a time; the Exploring Computer Science course in its own repository; then grades 3–5 and TK–2
 
 ## Built alongside every phase
 

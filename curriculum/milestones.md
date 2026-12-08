@@ -14,7 +14,7 @@ updated: 2026-12-06
 
 - **Three checkpoints for each statement:** end of grade 9, end of grade 10 and end of grade 12. Grades 11 and 12 share a checkpoint because students' course loads vary most in those years.
 - **The end-of-grade-12 milestone is the graduate level.** It matches **Proficient** in the rubric for that statement. Earlier milestones are the steps toward it.
-- **Each milestone builds on the band below.** Students arrive in grade 9 with the grade 6–8 foundations described in the guide's middle school band.
+- **Each milestone builds on the band below.** Students arrive in grade 9 with the foundations in the [grade 6–8 milestones](6-8/milestones.md).
 - **Where each milestone is taught.** Mathematics is the home for the high school AI lessons, including privacy, safety and wellbeing (G6). Integrated Math 1, 2 and 3 carry the milestones in grades 9, 10 and 11–12. Other subjects are listed as **suggested** homes where a milestone fits naturally; they become firm when lessons are written for those subjects.
 - **Every AI activity has a no-AI alternative,** and students use only district-approved, district-provisioned AI tools ([AI tool access](cte/ai-tool-access.md)).
 
