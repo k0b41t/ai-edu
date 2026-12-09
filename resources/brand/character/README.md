@@ -10,12 +10,12 @@ Each grade gets a new robot with more built-in features, named for its band and 
 |---|---|---|---|
 | TK–2 | **Blip** | Blip TK, K, 1, 2 (labels to be settled) | Look approved 2026-12-07 |
 | 3–5 | **Ping** | Ping 3, 4, 5 | Name approved; look in progress |
-| 6–8 | **Jank** | Jank 6, 7, 8 | Name approved; look in progress |
+| 6–8 | **Jank** | Jank 6, 7, 8 | Working image chosen 2026-12-08 (`jank/parts/jank-source.png`); more art later |
 | 9–12 | **Proto** | Proto 9–12 | Look approved 2026-12-07 |
 
 Always write Jank with its number (Jank 6). Never "Janky," and never reference other characters, brands or artists in prompts or materials.
 
-**One family, growing up.** Every robot is a screen-faced machine with a cyan rim light on one side and magenta on the other. Each band upgrades the hardware: Blip is a basic monitor on peg legs with one antenna; Proto is the same body plan with every input and output upgraded (a sensor array, mic grilles, ports, hover instead of legs). Ping and Jank sit between them.
+**One family, growing up.** Every robot is a screen-faced machine with a cyan rim light on one side and magenta on the other. Each band upgrades the hardware: Blip is a basic monitor on peg legs with one antenna; Proto is the same body plan with every input and output upgraded (a sensor array, mic grilles, ports, hover instead of legs). Ping and Jank sit between them: Ping adds treads and a dish antenna; Jank keeps those and adds **senses** (a two-lens camera pod on top and a speaker grille on the front), so it can see, hear and talk back. Hover and the big curved screen stay Proto's. No robot has arms.
 
 **Faces:** only Proto (grades 9–12) shows eyes on its screen. Blip, Ping and Jank show icons only, never a face, so younger students see a machine, not a friend.
 
