@@ -64,7 +64,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
 ## Working in phases
 
 - Each phase runs in its **own chat**. A new chat starts by reading `CLAUDE.md`, `SPEC.md` and the latest file in `handoffs/`.
-- **Side phases** (such as Phase UX-1, character design) pause a main phase. They get their own handoff, and the paused phase restarts from a re-entry note (for example, `handoffs/phase-3-resume.md`), which the side phase updates before it ends.
+- **Side phases** (such as Phase UX-1b, the learning robots, and Phase UX-2, document conversion) pause a main phase. They get their own handoff, and the paused phase restarts from a re-entry note (for example, `handoffs/phase-3-resume.md`), which the side phase updates before it ends.
 - **Ending a phase** (do all of these before closing the chat):
   1. Settle or record every open question that affects the next phase in `SPEC.md` § 9.
   2. Update `SPEC.md` (status, phase notes, change log), `site/pages/roadmap.md`, and any other affected docs.

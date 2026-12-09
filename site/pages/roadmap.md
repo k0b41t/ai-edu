@@ -58,15 +58,22 @@ Working backward through grades 6–8, 3–5 and TK–2, so that students arrive
 - A three-week AI unit outlined for ECS and for middle school wheel electives (grades 6–8)
 - Paused for Phase UX-1, then next: the AI unit, the ECS course in its own repository, AI lessons for Math 6, 7 and 8, then grades 3–5 and TK–2
 
-## Phase UX-1 — Character design and document style (in progress)
+## Phase UX-1a — Character design and document style (complete)
 
-A short side phase to design the guide's learning-robot character: a robot "pet" that students teach with examples. It stays clearly a machine, never a friend. Phase UX-1 settles its name, look and reference art, and the AI unit's name. Phase 3 then resumes with the character built in.
+A short side phase that designed the guide's learning robots and one look for class documents. The robots stay clearly machines, never friends.
 
 - **Robot family named:** Blip (TK–2), Ping (3–5), Jank (6–8) and Proto (9–12), a new robot each year that students teach and then retire
-- **Approved so far:** Blip and Proto, each with four poses
+- **Approved:** Blip and Proto, each with four poses
 - **Classroom first:** the [Bot Builder](/ap-csp-course/projects/bot-builder/) team project uses 24 Proto parts
-- **Document style:** Student Guides settled (template, fonts and a PDF tool, first used for Bot Builder); other documents next
-- **Next:** Ping and Jank, the character guide and the AI unit's name
+- **Document style:** Student Guide, Scenario and Project templates, with fonts and a PDF tool; students always get the PDF
+
+## Phase UX-1b — Finish the learning robots (next)
+
+- Ping and Jank art, the character guide and the AI unit's name; Phase 3 resumes after it
+
+## Phase UX-2 — Course documents in the new style (next)
+
+- Student PDFs for the AP Networking and AP Cybersecurity scenarios and the course projects, one course at a time
 
 ## Built alongside every phase
 
