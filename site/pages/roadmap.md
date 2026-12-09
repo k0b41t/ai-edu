@@ -76,9 +76,19 @@ Completed December 8, 2026.
 - **Same brain, different shells:** each grade's robot looks a little different, and what students taught it carries over
 - **Class documents** show each band's robot in the title bar; the grades 6–8 AI unit is named **Teach an AI**
 
-## Phase UX-2 — Course documents in the new style (next)
+## Phase UX-2 — Course documents in the new style (complete)
 
-- Student PDFs for the AP Networking and AP Cybersecurity scenarios and the course projects, one course at a time
+Completed December 8, 2026. Students now get a PDF in the new document style for every course scenario and project; the steps stay in the teacher versions.
+
+- **AP Networking:** four scenarios, from S1A - The Sluggish Laptop to S4A - Grocery Downtime
+- **AP Cybersecurity:** four scenarios and the capstone, set at the course's made-up lab companies, Snapgram and WorstBuy, where they fit
+- **AP CSP:** the three unit projects and the AI Create Project
+- **Integrated Math 1:** the data and AI project
+- **This website** now uses the documents' Lexend headings
+
+## Phase UX-3 — Lab sheets and handouts (later)
+
+- Styles for lab sheets and handouts, agreed first, then the labs, logs and checklists converted
 
 ## Built alongside every phase
 

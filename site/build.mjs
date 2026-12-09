@@ -207,7 +207,7 @@ function render(page, i) {
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:image" content="https://ai-ed.omegabluecs.com/logo-512.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
-<link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|space-grotesk:500,700&display=swap">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible:400,400i,700,700i|lexend:500,600,700&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <script src="/app.js" defer></script>
 </head>

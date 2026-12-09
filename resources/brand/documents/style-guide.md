@@ -13,7 +13,16 @@ How AI Education documents look and read. Three student document types are settl
 | `fonts/` | The four font families (official, unmodified files) and their Open Font Licenses. |
 | `images/` | Placeholder images for the template. |
 
-**First example in use:** the Bot Builder student guide in `k0b41t/apcsp-course-repo` (`projects/bot-builder/student-guide.md` and `.pdf`).
+**First example in use:** the Bot Builder student guide in `k0b41t/apcsp-course-repo` (`projects/bot-builder/student-guide.md` and `.pdf`). Phase UX-2 (2026-12-08) converted the AP Networking and AP Cybersecurity scenarios, the capstone, the AP CSP projects and the Integrated Math 1 data project; see each course repo's `-student` files.
+
+## Converting an existing document
+
+- **Name it next to the teacher file:** `name-student.md` and `name-student.pdf`. Scenarios use a short prefix (`s1a-device-recovery-walkthrough-student.md`); a project in its own folder uses `student-guide.md`.
+- **Rewrite, don't restyle.** Keep goals, limits, checkpoints and scoring; leave steps, hints and answers in the teacher file.
+- **Link it.** The teacher file gains a **Student version** line under its header table, linking the PDF and the web page.
+- **Titles fit on one line of about 22 characters** before they reach the band robot. Shorten by hand ("S4A - Grocery Downtime"); scenario titles start with their code ("S2A - Snapgram Labs").
+- **Scoring tables** use the guide's rubric levels; where a row scores an AI target, follow that target's rubric wording.
+- **A choose-one scenario** (several College Board cases) is one document whose "What you have" lists the cases.
 
 ## How to make a Student Guide
 
@@ -47,7 +56,7 @@ A Student Guide is what a teacher hands to students or teams. It states **goals,
 
 ## What a Scenario is
 
-A Scenario is a realistic case: an organization has a problem, students play a role, work from the evidence they're given and hand over a decision, fix or recommendation. Used for the AP Networking and AP Cybersecurity scenarios and anything like them. Like a Student Guide, it states goals and limits, not steps. All organizations, people and evidence are made up.
+A Scenario is a realistic case: an organization has a problem, students play a role, work from the evidence they're given and hand over a decision, fix or recommendation. Used for the AP Networking and AP Cybersecurity scenarios and anything like them. Like a Student Guide, it states goals and limits, not steps. All organizations, people and evidence are made up. AP Cybersecurity uses two made-up lab companies, **Snapgram** and, for brick-and-mortar store cases, **WorstBuy** (rules in that repo's `course-guide/lab-company.md`). Never borrow a fictional brand from a film or show, and search any new name for a real company, trademark or cybercrime group first.
 
 | # | Section | |
 |---|---|---|
@@ -164,5 +173,6 @@ Orbitron, Lexend, Atkinson Hyperlegible and JetBrains Mono are all under the SIL
 
 ## Still to decide
 
-- Styles for other documents: lab sheets, handouts, teacher guides, family and administrator documents.
-- Whether the website adopts these document fonts (it uses Space Grotesk headings today).
+- Styles for other documents: lab sheets, handouts, teacher guides, family and administrator documents. A Lab Sheet type (numbered steps, safety notes, a results table) and a Handout type (logs, checklists, reference cards) are planned for a later side phase, agreed with the owner before any conversion.
+
+**Settled (2026-12-08):** the website uses Lexend headings, so the site and the PDFs share Lexend and Atkinson Hyperlegible; Orbitron stays in the PDFs.

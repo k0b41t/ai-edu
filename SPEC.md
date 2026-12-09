@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.41 — Phase UX-1b complete (all four learning robots, character guide); next: Phase 3 resumes (`handoffs/phase-3-resume.md`); Phase UX-2 (convert course documents) can run before or after it
+**Status:** v0.42 — Phase UX-2 complete (course scenarios and projects converted to student PDFs; site headings in Lexend); next: Phase 3 resumes (`handoffs/phase-3-resume.md`); Lab Sheet and Handout styles wait for a later side phase (`handoffs/phase-ux-3.md`)
 **Last updated:** 2026-12-08
 
 ## 1. Purpose
@@ -240,9 +240,28 @@ Ping and Jank art (from the owner's image-generator pictures, cut and posed like
 - **Character guide** (`resources/brand/character/README.md`) and **reference sheet** approved: personality rules (a machine that learns from examples, never a friend; "Does it know you?" is always no), do's and don'ts, how lessons talk about each robot, the 8 screen states, parts and file naming, and a whiteboard drawing guide. The owner may revise them in a later pass.
 - Still open, carried to Phase UX-2 (§ 9 item 7): styles for other document types and whether the website adopts the document fonts.
 
-### Phase UX-2 — Convert course documents to the new style (side phase, next)
+### Phase UX-2 — Convert course documents to the new style (side phase, complete 2026-12-08)
 
-Student documents, always shared as PDFs, for the course scenarios and projects: AP Networking's 4 scenarios, AP Cybersecurity's 4 scenarios and capstone, AP CSP's 3 unit projects and the AI Create Project, and the Integrated Math 1 data project, one course at a time with owner review. Student versions state goals and limits; steps stay in the teacher versions. Lab Sheet and Handout styles may follow. Handoff: `handoffs/phase-ux-2.md`. Phase UX-1b is complete; UX-2 can run before or after the rest of Phase 3.
+Student documents, always shared as PDFs, for the course scenarios and projects, one course at a time with owner review. Student versions state goals and limits; steps stay in the teacher versions. Handoff: `handoffs/phase-ux-2.md`.
+
+**Converted (2026-12-08)**
+
+- **AP Networking, 4 Scenarios:** S1A - The Sluggish Laptop, S2A - Lab Down Mid-Class, S3A - Game Day Network (with made-up event details), S4A - Grocery Downtime. Each has a made-up organization.
+- **AP Cybersecurity, 4 Scenarios and the capstone:** S2A - Snapgram Labs; S3, S4 and S5, each one document listing its College Board cases with made-up organizations; the capstone as a Project ("Secure It, End to End"). Attack-lab safety rules are in a Heads up box in each.
+- **AP CSP, 4 Projects:** the Unit 1 mini app, the Unit 2 paired build, the Unit 3 practice project, and the AI Create Project's student guide, restyled as a Project and checked against its README and teacher notes (the earlier guide is in the course repo's `archive/`).
+- **Integrated Math 1, 1 Project:** the data and AI project.
+
+**Decisions (2026-12-08)**
+
+- **Naming:** a student version sits next to its teacher file as `name-student.md` and `.pdf`; scenarios use a short prefix (`s1a-…-student`); a project in its own folder uses `student-guide.md`. The teacher file gains a Student version line linking the PDF.
+- **Titles:** scenario titles start with their code ("S1A - The Sluggish Laptop"); titles are kept to about 22 characters by hand so they clear the robot (no automatic shrinking).
+- **Scoring:** each student document has a full four-level scoring table; rows that score an AI target follow that target's rubric.
+- **Lab companies (AP Cybersecurity):** **Snapgram**, a made-up photo- and video-sharing company, is the default for scenarios, projects and labs; **WorstBuy**, a made-up electronics store chain, is used for brick-and-mortar store cases. College Board cases that neither fits keep their setting with a made-up name. Rules and the name check are in `apsec-course-repo/course-guide/lab-company.md`. Names rejected for conflicts: Evil Corp (a fictional TV brand and a real sanctioned cybercrime group), ClipClop (an existing trademark for educational materials), MeTube (a real video platform and app), FaceTube (a real adult face-swap app).
+- **Choose-one scenarios:** AP Cybersecurity Scenarios 3–5 are one student document per unit; each case keeps its own setting with a made-up name.
+- **Capstone:** teams secure Snapgram, or WorstBuy if they want a store (this replaces choosing an organization from Lesson 6.2).
+- **Website fonts:** the site's headings changed from Space Grotesk to Lexend, so the site and the PDFs share Lexend and Atkinson Hyperlegible; Orbitron stays in the PDFs.
+
+**Left for later:** a Lab Sheet type (labs and math activities: numbered steps, safety notes, a results table; some labs are tools or teacher setup and need no student version) and a Handout type (logs, checklists, reference cards), each agreed with the owner and added to the style guide with a template before converting (handoff `handoffs/phase-ux-3.md`). Possible extras the owner has not asked for yet: a made-up evidence packet for AP Networking S4A, and Snapgram versions of the College Board materials teachers hand out.
 
 ### Built alongside every phase
 
@@ -282,10 +301,11 @@ These are produced with each phase, not saved for the end:
 4. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
 5. **Watch list:** the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-07); California Digital Technology standards (Phase Three, State Board approval proposed November 2027 per CDE's page last reviewed 2026-09-22), which will need a new mapping; any revision of the California mathematics framework under AB 2876 (none started as of 2026-12-07); SB 1119 (in force January 1, 2027, most requirements July 1, 2027); follow-up to CDE's AI legislative report, which was posted in November 2026 with six recommendations to the Legislature, including statewide K–12 AI literacy standards and stronger student data privacy protections. Its Recommendation 4 asks the CDE to develop statewide K–12 AI literacy standards and grade-span learning progressions (how AI works, data and algorithms, bias and fairness, privacy, academic integrity, responsible use, human judgment, workforce implications, societal impacts); G1–G8 already cover each area. If the state adopts them, map the guide to them.
 6. **Instructional materials adoption (watch):** the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.
-7. **Document styles and website fonts (Phase UX-2):** styles for documents other than Student Guides, Scenarios and Projects (lab sheets, handouts and others), and whether the website adopts the document fonts. Carried over from Phase UX-1b on 2026-12-08.
+7. **Document styles (later side phase):** Lab Sheet and Handout styles, then teacher guides and family and administrator documents. Agree each style with the owner before converting (`handoffs/phase-ux-3.md`). The website-fonts part was settled in Phase UX-2.
 
 ### Resolved
 
+- **Course document conversion and website fonts (Phase UX-2):** the course scenarios and projects have student PDFs (naming `name-student.md`/`.pdf`, scenario codes in titles, full scoring tables); AP Cybersecurity's lab companies are Snapgram and WorstBuy; the website's headings use Lexend, like the PDFs. (2026-12-08)
 - **Learning robots (Phase UX-1b):** Ping and Jank art and poses approved; Blip's versions are Blip TK, Blip K, Blip 1 and Blip 2; the AI Unit keeps the name **Teach an AI**; the robots appear on the website's home page and on each grade band's page (an exception to the no-illustrations rule, recorded in `CLAUDE.md`); titles on paper show only the grade band, never the robot's name; the character guide, reference sheet and 8 screen states are approved, open to a later pass by the owner. (2026-12-08)
 - **Phase 3 setup:** band order 6–8, then 3–5, then TK–2, with each band's milestones approved before its lessons. Grades 6–8 have two routes: AI lessons for Math 6, 7 and 8 in `curriculum/6-8/`, and the Exploring Computer Science elective in `k0b41t/ecs-course-repo`, rebuilt from existing ECS curricula with AI integrated. Students under 13 get unplugged activities and teacher demonstrations; hands-on use only with district-provisioned tools built for under-13 use under COPPA, always with a no-AI alternative. G6 topics stay in advisory or health time. (2026-12-07)
 - **CSTA 2026 standard IDs:** Phase 3 milestones and lessons map to specific CSTA 2026 standard IDs; grades 9–12 stay at the framework level for now. (2026-12-07)
@@ -366,3 +386,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-08 — v0.39 Added Scenario and Project templates to the document style (a story box for scenarios; requirements, milestones and an AI-use box for projects). Students always get the PDF.
 - 2026-12-08 — v0.40 Closed Phase UX-1a (robot family, Blip and Proto, Student Guide, Scenario and Project styles). Split the rest into Phase UX-1b (finish the robots) and Phase UX-2 (convert course documents), each with a handoff; Phase 3 resumes after UX-1b.
 - 2026-12-08 — v0.41 Closed Phase UX-1b: Ping and Jank art and poses, both added to the document title bar, which now shows only the grade band under each robot; the character guide and reference sheet with 8 screen states; "same brain, different shells" and modular sprite sheets; Blip TK and Blip K; the AI Unit keeps the name Teach an AI; the robots appear on the website home page and grade band pages. Phase 3 resumes; Phase UX-2 can run before or after it.
+- 2026-12-08 — v0.42 Closed Phase UX-2: student PDFs for AP Networking's 4 scenarios, AP Cybersecurity's 4 scenarios and capstone, AP CSP's 3 unit projects and the AI Create Project, and the Integrated Math 1 data project; naming and title rules added to the style guide; Snapgram and WorstBuy named as AP Cybersecurity's lab companies; the website's headings now use Lexend. Lab Sheet and Handout styles wait for Phase UX-3; Phase 3 resumes.
