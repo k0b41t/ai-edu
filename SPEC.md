@@ -1,7 +1,7 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
 **Status:** v0.40 — Phase UX-1a complete (robot family, Blip and Proto art, document style); next: Phase UX-1b (finish the robots) and Phase UX-2 (convert course documents); Phase 3 paused
-**Last updated:** 2026-12-07
+**Last updated:** 2026-12-08
 
 ## 1. Purpose
 
@@ -197,14 +197,14 @@ Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets miles
 
 **Grade 6–8 milestones: approved and published (2026-12-07).** 24 milestones in `curriculum/6-8/milestones.md` (three checkpoints per statement), mapped to CSTA 2026 middle school standard IDs and the CA CCSS for Mathematics, grades 6–8. One four-level rubric per statement in `resources/rubrics/6-8/general.md`, Proficient at the end of grade 8. Approved outline archived in `archive/phase-3/outline-milestones-6-8.md`.
 
-**ECS course and AI Unit: outlined and approved (2026-12-07), pending Phase UX-1.** The outline is archived in `archive/phase-3/outline-ecs-and-ai-unit.md`. Its structure is approved; its character, theme and unit name wait for Phase UX-1.
+**ECS course and AI Unit: outlined and approved (2026-12-07), pending Phase UX-1b.** The outline is archived in `archive/phase-3/outline-ecs-and-ai-unit.md`. Its structure is approved; its robot is Jank (decided in Phase UX-1a), and its art and unit name wait for Phase UX-1b.
 
 - **ECS follows the owner's project-based course** and the owner's ECS pacing guide (topics and hours; the guide itself is not copied into any repo). It is written for a middle school teacher who may be new to these tools: step-by-step teacher guides, a first-time setup guide for each tool, and printable materials.
 - **Order (about 170 hours):** Semester 1: (1) Portfolio Website, (2) PC Hardware and Productivity (three spreadsheet builds; Build 3 is a graphic designer's $5,000 workstation presented with slides), (3) Cybersecurity, Cyber Hygiene and CyberPatriot. Semester 2: (4) Python (an image-filter app), (5) the AI Unit, (6) Robotics with Barobo robots and RoboBlocky for the district's CSTEM Challenge. The pacing guide's Problem Solving and Data Analysis units are not separate units; their AI-related ideas move into Python, the PC builds and the AI Unit.
 - **Tools:** Google Sites for the portfolio (GitHub requires users to be 13 or older); CodeHS for HTML/CSS and Python, for ease of use; the district's office suite; RoboBlocky.
 - **Cybersecurity and CyberPatriot:** an in-class introduction, with an optional Middle School Division team. The unit carries a note that the owner added it to align with the high school Digital Technology pathway, not as a research-based recommendation.
 - **The AI Unit** is a three-week (about 15 sessions), project-based unit in `curriculum/6-8/ai-unit/`, course-neutral, so it works as ECS Unit 5 and as a stand-alone wheel elective for mixed grades 6–8. It is designed for students under 13 and can run with one teacher computer and a projector, or fully unplugged. Students train, test and retrain a small model with objects, drawings or sounds, write a model card, decide whether the school should use it, and present. Robotics gives up about a week and a half in ECS to make room for it.
-- **Theme:** a robot-pet character that students "teach," kept clearly a machine (no feelings, no chatting, no friend role) so it supports, rather than blurs, the G6 lesson that a chatbot is not a friend. The owner's working title is "Teach an AI." The name, look and reach of the character are Phase UX-1.
+- **Theme:** a robot-pet character that students "teach," kept clearly a machine (no feelings, no chatting, no friend role) so it supports, rather than blurs, the G6 lesson that a chatbot is not a friend. The owner's working title is "Teach an AI." The robot is Jank (Phase UX-1a); its art and the unit name are Phase UX-1b.
 
 ### Phase UX-1a — Character design and document style (side phase, complete 2026-12-08)
 
@@ -271,7 +271,7 @@ These are produced with each phase, not saved for the end:
 4. **Source Library gaps:** some newer sources (CSTA 2026 standards and AI priorities, NICE v2.1.0 changes, the NIST AI workforce post, MikroTik CHR licensing) have no Wayback snapshot yet; check the next `fetch-sources` run.
 5. **Watch list:** the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-07); California Digital Technology standards (Phase Three, State Board approval proposed November 2027 per CDE's page last reviewed 2026-09-22), which will need a new mapping; any revision of the California mathematics framework under AB 2876 (none started as of 2026-12-07); SB 1119 (in force January 1, 2027, most requirements July 1, 2027); follow-up to CDE's AI legislative report, which was posted in November 2026 with six recommendations to the Legislature, including statewide K–12 AI literacy standards and stronger student data privacy protections. Its Recommendation 4 asks the CDE to develop statewide K–12 AI literacy standards and grade-span learning progressions (how AI works, data and algorithms, bias and fairness, privacy, academic integrity, responsible use, human judgment, workforce implications, societal impacts); G1–G8 already cover each area. If the state adopts them, map the guide to them.
 6. **Instructional materials adoption (watch):** the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.
-7. **Character and AI Unit name (Phase UX-1b):** names, reach and the Blip and Proto looks are settled (see § 6 Phase UX-1). Still open: the Ping and Jank looks, Blip's version labels for TK and K, the character guide and reference sheet, the AI Unit's final name, whether the robots appear on the website beyond the Bot Builder project page (an exception to the no-illustrations rule), styles for documents other than Student Guides, Scenarios and Projects (lab sheets, handouts and others), and whether the website adopts the document fonts. Settle in Phase UX-1 before the AI Unit and ECS lessons are written.
+7. **Character and AI Unit name (Phase UX-1b):** names, reach and the Blip and Proto looks are settled (see § 6 Phase UX-1a). Still open: the Ping and Jank looks, Blip's version labels for TK and K, the character guide and reference sheet, the AI Unit's final name, whether the robots appear on the website beyond the Bot Builder project page (an exception to the no-illustrations rule), styles for documents other than Student Guides, Scenarios and Projects (lab sheets, handouts and others), and whether the website adopts the document fonts. Settle in Phase UX-1b before the AI Unit and ECS lessons are written.
 8. **CodeHS funding for middle school:** the high school CTE department pays for CodeHS now; middle school funding is unknown. The ECS setup guide will include a no-cost fallback (Google Sites for web pages, an offline Python editor such as Geany).
 
 ### Resolved
