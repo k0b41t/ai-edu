@@ -15,6 +15,11 @@ We're starting **Phase UX-1b** of the AI Education project (repo `k0b41t/ai-edu`
 - **How art is made:** the owner makes the look in an image generator (13+ terms, so never students). Claude removes the background (`resources/brand/character/tools/cutout.py`), splits the robot into parts and poses them with new screen content (`blip_pose.py`, `proto_pose.py` are the models). Keep moves small so seams don't show; a pose that needs a new angle needs a new image. Rights note is in the character README.
 - **Approved:** Blip (confused, learning, sorting, retrained) and Proto (ready, scanning, error, upgraded) in `resources/brand/character/`.
 
+**New since the handoff was written (2026-12-08)**
+
+- **Ping's look is chosen:** `resources/brand/character/ping/parts/ping-source.png` (the owner's image). Cut and pose it in step 1; no new prompt needed.
+- **"Same brain, different shells":** within a band, each grade's robot gets a slightly different shell (Ping 3, Ping 4 and Ping 5 differ a little; the same for Blip, Jank and Proto), while the "brain" (what the student taught it: their instructions, examples and later their model card) carries over into the new shell. The owner is making sprite sheets with these versions; when one arrives, cut each version out as its own set, with the version number in the file name (`ping-3-...`, `ping-4-...`). Record this idea in the character guide and in `SPEC.md`.
+
 **Order of work**
 
 1. **Ping.** The owner runs the prompt below (with the Blip image as a style reference) and picks a favorite. Cut it out, pose it (suggested: sending a ping, learning, sorting, retrained), and show the owner. Save like Blip.
