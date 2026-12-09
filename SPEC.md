@@ -242,7 +242,7 @@ Ping and Jank art (from the owner's image-generator pictures, cut and posed like
 
 ### Phase UX-2 — Convert course documents to the new style (side phase, next)
 
-Student documents, always shared as PDFs, for the course scenarios and projects: AP Networking's 4 scenarios, AP Cybersecurity's 4 scenarios and capstone, AP CSP's 3 unit projects and the AI Create Project, and the Integrated Math 1 data project, one course at a time with owner review. Student versions state goals and limits; steps stay in the teacher versions. Lab Sheet and Handout styles may follow. Handoff: `handoffs/phase-ux-2.md`. Can run before or after Phase UX-1b.
+Student documents, always shared as PDFs, for the course scenarios and projects: AP Networking's 4 scenarios, AP Cybersecurity's 4 scenarios and capstone, AP CSP's 3 unit projects and the AI Create Project, and the Integrated Math 1 data project, one course at a time with owner review. Student versions state goals and limits; steps stay in the teacher versions. Lab Sheet and Handout styles may follow. Handoff: `handoffs/phase-ux-2.md`. Phase UX-1b is complete; UX-2 can run before or after the rest of Phase 3.
 
 ### Built alongside every phase
 

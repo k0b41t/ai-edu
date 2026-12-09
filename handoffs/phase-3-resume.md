@@ -23,7 +23,7 @@ We're **resuming Phase 3** of the AI Education project (repo `k0b41t/ai-edu`): A
 
 **Next, in order**
 
-1. Update the AI Unit and ECS outlines with Phase UX-1b's results (below): the AI Unit is **Teach an AI**; it teaches the yearly-robot idea (Jank 6, 7, 8: same brain, different shells), the model card as the portable file students keep, and an end-of-year export and wipe. Show the owner the updated outline before writing.
+1. Update the AI Unit and ECS outlines with Phase UX-1b's results (above): the AI Unit is **Teach an AI**; it teaches the yearly-robot idea (Jank 6, 7, 8: same brain, different shells), the model card as the portable file students keep, and an end-of-year export and wipe. Show the owner the updated outline before writing.
 2. **Write the AI Unit** in `curriculum/6-8/ai-unit/` (README, day-by-day lessons with teacher scripts, a student PDF in the document style, rubric links), add it to `site/nav.json`, and publish. Show the owner the first week before writing the rest.
 3. **Set up `k0b41t/ecs-course-repo`** like the other course repos (`CLAUDE.md`, `README.md`, `course-guide/` with pacing, standards map, AI in this course, tool setup guides and templates; `units/NN-name/`), add it to `site/build.mjs` as a course section, then write ECS Unit 1 and show it to the owner before going on.
 4. **Math 6, 7 and 8 AI lessons** in `curriculum/6-8/`, outlined first, one unit at a time.
