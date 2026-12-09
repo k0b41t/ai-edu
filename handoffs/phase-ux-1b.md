@@ -22,7 +22,7 @@ We're starting **Phase UX-1b** of the AI Education project (repo `k0b41t/ai-edu`
 
 **Order of work**
 
-1. **Ping.** The owner runs the prompt below (with the Blip image as a style reference) and picks a favorite. Cut it out, pose it (suggested: sending a ping, learning, sorting, retrained), and show the owner. Save like Blip.
+1. **Ping.** The look is chosen (above). Cut it out, pose it (suggested: sending a ping, learning, sorting, retrained), and show the owner. Save like Blip. If the owner's sprite sheet of Ping 3, 4 and 5 shells has arrived, cut those too.
 2. **Jank.** Same steps with the Jank prompt. Jank is the messy, half-upgraded middle: suggested poses v1 wrong (a low-confidence label), testing, retraining, v2.
 3. **Robot marks in documents:** add Ping (3–5) and Jank (6–8) to `ROBOTS` in `resources/brand/documents/tools/md2pdf.py`, so documents for those bands show their robot in the title bar.
 4. **Character guide** in `resources/brand/character/README.md`: personality rules (a machine that learns from examples, never a friend; "Does it know you?" is always no), do's and don'ts, how lessons talk about each robot, and a simple reference sheet (front view, poses, a drawing guide simple enough for a whiteboard). Show the owner an outline first.
