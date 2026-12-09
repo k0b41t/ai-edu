@@ -1,19 +1,19 @@
-# Phase 3 re-entry — Grades 8 down to TK (resume after Phase X)
+# Phase 3 re-entry — Grades 8 down to TK (resume after Phase UX-1)
 
-Paste everything below the line into a new chat in the "AI Education" Project to resume Phase 3 once Phase X (character design) is done.
+Paste everything below the line into a new chat in the "AI Education" Project to resume Phase 3 once Phase UX-1 (character design) is done.
 
 ---
 
-We're **resuming Phase 3** of the AI Education project (repo `k0b41t/ai-edu`): AI education for grades 8 down to TK. Phase 3 paused on 2026-12-07 for Phase X, a side phase that designed the guide's learning-robot character. Phase X's results are in `SPEC.md` (§ 6 "Phase X") and `resources/brand/character/`.
+We're **resuming Phase 3** of the AI Education project (repo `k0b41t/ai-edu`): AI education for grades 8 down to TK. Phase 3 paused on 2026-12-07 for Phase UX-1, a side phase that designed the guide's learning-robot character. Phase UX-1's results are in `SPEC.md` (§ 6 "Phase UX-1") and `resources/brand/character/`.
 
-**Get oriented first.** Attach and clone `k0b41t/ai-edu` and `k0b41t/ecs-course-repo` (push access for both). Read `CLAUDE.md`, `SPEC.md` (§ 6 "Phase 3" and "Phase X", § 9) and this note. Follow `CLAUDE.md` exactly: commit straight to `main` with no branches or PRs, outline before drafting, ask before judgment calls, keep updates short. To build the site, clone the four course repos to `../<repo>` (`k0b41t/apcsp-course-repo`, `apnet-course-repo`, `apsec-course-repo`, `math1-course-repo`) and run `cd site && npm ci` once. Rebuild with `node site/build.mjs`, commit `site/dist/` with every content change, check the build output for broken links, and check `listSpaceBuilds` after pushing. If a push is rejected because the `fetch-sources` workflow committed, fetch, rebase, rebuild and push again.
+**Get oriented first.** Attach and clone `k0b41t/ai-edu` and `k0b41t/ecs-course-repo` (push access for both). Read `CLAUDE.md`, `SPEC.md` (§ 6 "Phase 3" and "Phase UX-1", § 9) and this note. Follow `CLAUDE.md` exactly: commit straight to `main` with no branches or PRs, outline before drafting, ask before judgment calls, keep updates short. To build the site, clone the four course repos to `../<repo>` (`k0b41t/apcsp-course-repo`, `apnet-course-repo`, `apsec-course-repo`, `math1-course-repo`) and run `cd site && npm ci` once. Rebuild with `node site/build.mjs`, commit `site/dist/` with every content change, check the build output for broken links, and check `listSpaceBuilds` after pushing. If a push is rejected because the `fetch-sources` workflow committed, fetch, rebase, rebuild and push again.
 
 **Where Phase 3 stands**
 
 - **Setup settled** (`SPEC.md` § 6 "Phase 3"): band order 6–8, then 3–5, then TK–2, with each band's milestones approved before its lessons. Grades 6–8 have two routes: Math 6, 7 and 8 carry the milestones in every school (AI lessons in `curriculum/6-8/`, no full-course rewrite), and Exploring Computer Science (ECS), a grade 8 CTE elective, also carries them in `k0b41t/ecs-course-repo`. Under 13: unplugged activities and teacher demonstrations first; hands-on AI only with district tools provisioned for under-13 use; every activity has a no-AI alternative. G6 topics go in advisory or health time. Phase 3 maps to CSTA 2026 standard IDs.
 - **Sources re-checked** on 2026-12-07; the AI tools page's age terms were corrected (the Gemini app and NotebookLM are open to all ages on Workspace for Education accounts). CDE's AI legislative report (November 2026) was read; its K–12 AI literacy standards recommendation matches G1–G8.
 - **Grade 6–8 milestones and rubrics: approved and published** (`curriculum/6-8/milestones.md`, `resources/rubrics/6-8/general.md`): three checkpoints per statement (end of grades 6, 7 and 8), one rubric per statement, Proficient at the end of grade 8 for both routes.
-- **ECS course and AI Unit: outline approved, pending Phase X** (`archive/phase-3/outline-ecs-and-ai-unit.md`). Key points:
+- **ECS course and AI Unit: outline approved, pending Phase UX-1** (`archive/phase-3/outline-ecs-and-ai-unit.md`). Key points:
   - ECS follows the owner's project-based course and pacing guide (the guide itself is never copied into a repo). It's written for a middle school teacher who may be new to these tools: step-by-step teacher guides, a first-time setup guide per tool, printable materials.
   - ECS order: Portfolio Website (Google Sites; HTML/CSS in CodeHS), PC Hardware and Productivity (three spreadsheet builds; Build 3 is a $5,000 graphic-designer workstation presented with slides), Cybersecurity, Cyber Hygiene and CyberPatriot (with the owner's pathway-alignment note; optional Middle School Division team), Python in CodeHS (image-filter app), the AI Unit, Robotics with Barobo and RoboBlocky for the CSTEM Challenge.
   - The AI Unit: three weeks (about 15 sessions), project-based, in `curriculum/6-8/ai-unit/`, usable as ECS Unit 5 and as a stand-alone wheel elective for mixed grades 6–8. It runs with one teacher computer and a projector, or fully unplugged. Students teach the robot character with objects, drawings or sounds (never faces or voices), test, retrain, write a model card, decide whether the school should use it, and present with an AI disclosure.
@@ -21,7 +21,7 @@ We're **resuming Phase 3** of the AI Education project (repo `k0b41t/ai-edu`): A
 
 **Next, in order**
 
-1. Confirm Phase X's results with the owner (character name, AI Unit name, where the character appears) and update the AI Unit and ECS outlines if anything changes.
+1. Confirm Phase UX-1's results with the owner (character name, AI Unit name, where the character appears) and update the AI Unit and ECS outlines if anything changes.
 2. **Write the AI Unit** in `curriculum/6-8/ai-unit/` (README, day-by-day lessons with teacher scripts, handouts, rubric links), add it to `site/nav.json`, and publish. Show the owner the first week before writing the rest.
 3. **Set up `k0b41t/ecs-course-repo`** like the other course repos (`CLAUDE.md`, `README.md`, `course-guide/` with pacing, standards map, AI in this course, tool setup guides and templates; `units/NN-name/`), add it to `site/build.mjs` as a course section, then write ECS Unit 1 and show it to the owner before going on.
 4. **Math 6, 7 and 8 AI lessons** in `curriculum/6-8/`, outlined first, one unit at a time.

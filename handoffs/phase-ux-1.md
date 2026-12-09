@@ -1,16 +1,16 @@
-# Phase X handoff — Character design
+# Phase UX-1 handoff — Character design
 
-Paste everything below the line into a new chat in the "AI Education" Project to start Phase X.
+Paste everything below the line into a new chat in the "AI Education" Project to start Phase UX-1.
 
 ---
 
-We're starting **Phase X** of the AI Education project (repo `k0b41t/ai-edu`): a short side phase to design the guide's **learning-robot character**, a robot "pet" that students teach with examples. Phase 3 (grades 8 down to TK) is paused partway through and resumes after this phase with `handoffs/phase-3-resume.md`.
+We're starting **Phase UX-1** of the AI Education project (repo `k0b41t/ai-edu`): a short side phase to design the guide's **learning-robot character**, a robot "pet" that students teach with examples. Phase 3 (grades 8 down to TK) is paused partway through and resumes after this phase with `handoffs/phase-3-resume.md`.
 
-**Get oriented first.** Attach and clone `k0b41t/ai-edu`. Read `CLAUDE.md`, `SPEC.md` (§ 6 "Phase X" and "Phase 3", § 9 item 7) and this handoff. Also read `archive/phase-3/outline-ecs-and-ai-unit.md`, the approved outline of the AI Unit the character first appears in. Follow `CLAUDE.md` exactly: commit straight to `main` with no branches or PRs, show options before finishing anything, ask before judgment calls, keep updates short. To build the site, clone the four course repos to `../<repo>` (`k0b41t/apcsp-course-repo`, `apnet-course-repo`, `apsec-course-repo`, `math1-course-repo`) and run `cd site && npm ci` once.
+**Get oriented first.** Attach and clone `k0b41t/ai-edu`. Read `CLAUDE.md`, `SPEC.md` (§ 6 "Phase UX-1" and "Phase 3", § 9 item 7) and this handoff. Also read `archive/phase-3/outline-ecs-and-ai-unit.md`, the approved outline of the AI Unit the character first appears in. Follow `CLAUDE.md` exactly: commit straight to `main` with no branches or PRs, show options before finishing anything, ask before judgment calls, keep updates short. To build the site, clone the four course repos to `../<repo>` (`k0b41t/apcsp-course-repo`, `apnet-course-repo`, `apsec-course-repo`, `math1-course-repo`) and run `cd site && npm ci` once.
 
 **Why a character.** The AI Unit ("Teach an AI" is the owner's working title) is a three-week, project-based unit for mixed grades 6–8, run inside the grade 8 ECS elective and as a stand-alone wheel elective. Students teach a small model with objects, drawings or sounds, test it, find what it gets wrong, retrain it and write a model card. Many students are under 13, and some are sixth graders, so a robot-pet theme makes the idea of "training" concrete and fun. The character may later thread through grades 3–5 and TK–2, which Phase 3 still has to write.
 
-**Guardrails for the character (from the conversation that started Phase X):**
+**Guardrails for the character (from the conversation that started Phase UX-1):**
 
 - **A machine, not a friend.** It learns from examples and matches patterns. It has no feelings, doesn't chat, doesn't say it likes or misses anyone, and is never a companion. It must support the G6 lesson that a chatbot is a program, not a friend or counselor. One planned moment asks students, "Does it know you?" and the answer is no.
 - **Robot, not animal.** The owner chose a robot pet to keep emotional content at a distance and stay closer to a machine.
@@ -28,4 +28,4 @@ We're starting **Phase X** of the AI Education project (repo `k0b41t/ai-edu`): a
 3. **Deliver:** the name; a short character guide (personality rules, do's and don'ts, how lessons talk about it); a reference sheet (front and side views; poses such as learning, confused, sorting and retrained; a simple drawing guide); color and black-and-white versions; and the AI Unit's final name. Suggested homes: art in `resources/brand/character/`, the guide in `resources/brand/character/README.md`.
 4. **Decide where it appears:** classroom materials only, or also the website. The website is an exception to `CLAUDE.md`'s no-illustrations rule, so if the owner says yes, update that rule.
 
-**When Phase X ends,** follow "Ending a phase" in `CLAUDE.md`: settle § 9 item 7 in `SPEC.md`, record Phase X as complete in `SPEC.md` and `site/pages/roadmap.md`, rebuild and republish the site, update `handoffs/phase-3-resume.md` with the character's name and any decisions that change the AI Unit or ECS, and save `CLAUDE.md`, `SPEC.md` and the handoffs to the claude.ai Project.
+**When Phase UX-1 ends,** follow "Ending a phase" in `CLAUDE.md`: settle § 9 item 7 in `SPEC.md`, record Phase UX-1 as complete in `SPEC.md` and `site/pages/roadmap.md`, rebuild and republish the site, update `handoffs/phase-3-resume.md` with the character's name and any decisions that change the AI Unit or ECS, and save `CLAUDE.md`, `SPEC.md` and the handoffs to the claude.ai Project.

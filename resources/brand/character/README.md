@@ -1,6 +1,6 @@
 # Learning-robot characters (in progress)
 
-Phase X is designing the guide's learning robots. This folder holds the art as it is approved. The full character guide (personality rules, do's and don'ts, how lessons talk about the robots) comes at the end of Phase X.
+Phase UX-1 is designing the guide's learning robots. This folder holds the art as it is approved. The full character guide (personality rules, do's and don'ts, how lessons talk about the robots) comes at the end of Phase UX-1.
 
 ## The robots, one per grade band
 
