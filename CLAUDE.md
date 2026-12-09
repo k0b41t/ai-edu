@@ -71,7 +71,7 @@ A comprehensive TK–12 curriculum guide for teaching AI at every grade level. T
   3. Rebuild and republish the website.
   4. Write `handoffs/phase-N.md`: the prompt that starts the next phase's chat.
   5. Save updated `CLAUDE.md`, `SPEC.md` and the handoff to the claude.ai Project.
-- **Related repos:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`, `k0b41t/math1-course-repo`) hold course lesson plans and projects. The site build reads them from `../<repo>` locally, so clone all four before building. Phase 3 adds `k0b41t/ecs-course-repo` (Exploring Computer Science, grades 6–8 elective); the build will read it too once its first unit is published. Claude has access to them; follow the same commit rules there.
+- **Related repos:** the owner's course repos (`k0b41t/apcsp-course-repo`, `k0b41t/apnet-course-repo`, `k0b41t/apsec-course-repo`, `k0b41t/math1-course-repo`) hold course lesson plans and projects. The site build reads them from `../<repo>` locally, so clone all four before building. Phase 3 adds `k0b41t/ecs-course-repo` (Exploring Computer Science, a year-long middle school elective) and a repo for the 12-week grade 7 wheel course (name to be chosen by the owner); the build will read each once its first unit is published. Claude has access to them; follow the same commit rules there.
 
 ## Communication
 

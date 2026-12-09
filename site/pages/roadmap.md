@@ -56,6 +56,7 @@ Working backward through grades 6–8, 3–5 and TK–2, so that students arrive
 - [Grade 6–8 rubrics](../../resources/rubrics/6-8/general.md): one rubric per statement, Proficient at the end of grade 8 ✅
 - Exploring Computer Science (grade 8 CTE elective) outlined: a year of projects (portfolio website, PC builds, cybersecurity and CyberPatriot, Python, an AI unit, robotics for the CSTEM Challenge), written for teachers new to these tools
 - A three-week AI unit outlined for ECS and for middle school wheel electives (grades 6–8)
+- A new 12-week wheel course for grade 7: an AI-related, hands-on rotation that prepares students for ECS, starting with a brainstorm
 - Paused for the robot and document-style side phases, now resuming with: the AI unit (Teach an AI), the ECS course in its own repository, AI lessons for Math 6, 7 and 8, then grades 3–5 and TK–2
 
 ## Phase UX-1a — Character design and document style (complete)

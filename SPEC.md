@@ -1,6 +1,6 @@
 # SPEC.md — AI Education K–12 Curriculum Guide
 
-**Status:** v0.42 — Phase UX-2 complete (course scenarios and projects converted to student PDFs; site headings in Lexend); next: Phase 3 resumes (`handoffs/phase-3-resume.md`); Lab Sheet and Handout styles wait for a later side phase (`handoffs/phase-ux-3.md`)
+**Status:** v0.43 — Phase UX-2 complete; Phase 3 now also builds a 12-week grade 7 wheel course (brainstorm first); next: Phase 3 resumes (`handoffs/phase-3-resume.md`); Lab Sheet and Handout styles wait for a later side phase (`handoffs/phase-ux-3.md`)
 **Last updated:** 2026-12-08
 
 ## 1. Purpose
@@ -205,6 +205,14 @@ Work backward band by band: 6–8, then 3–5, then TK–2. Each band gets miles
 - **Cybersecurity and CyberPatriot:** an in-class introduction, with an optional Middle School Division team. The unit carries a note that the owner added it to align with the high school Digital Technology pathway, not as a research-based recommendation.
 - **The AI Unit** is a three-week (about 15 sessions), project-based unit in `curriculum/6-8/ai-unit/`, course-neutral, so it works as ECS Unit 5 and as a stand-alone wheel elective for mixed grades 6–8. It is designed for students under 13 and can run with one teacher computer and a projector, or fully unplugged. Students train, test and retrain a small model with objects, drawings or sounds, write a model card, decide whether the school should use it, and present. Robotics gives up about a week and a half in ECS to make room for it.
 - **Theme:** a robot-pet character that students "teach," kept clearly a machine (no feelings, no chatting, no friend role) so it supports, rather than blurs, the G6 lesson that a chatbot is not a friend. The unit is named "Teach an AI" and its robot is Jank (art approved in Phase UX-1b).
+- **Lab companies (owner, 2026-12-08):** ECS's cybersecurity unit uses the same made-up companies as AP Cybersecurity, **Snapgram** and, for brick-and-mortar store cases, **WorstBuy** (rules in `apsec-course-repo/course-guide/lab-company.md`), so students meet them before high school.
+
+**Grade 7 wheel (added 2026-12-08).** Phase 3 builds two middle school CTE courses: the year-long **ECS** elective (above) and a new **12-week wheel course for grade 7**. The wheel is one of three spokes 7th graders rotate through (the others are woodshop and animatronics), and the owner has a free hand with its content.
+
+- **Goal:** AI-related and very fun: hands-on, engaging, and a good preparation for ECS.
+- **Home:** its own course repo, named by the owner after discussion. Built like the other course repos and published as its own course section.
+- **Process:** start by brainstorming many ideas with the owner, then narrow them by age (most 7th graders are 12, so the under-13 rules apply: unplugged activities, teacher demonstrations, and hands-on AI only with district tools provisioned for under-13 use, always with a no-AI alternative), by resources (equipment, budget, room, devices), and by the limits the owner calls the "walls" (district policy, safety, privacy). The narrowed list becomes an outline the owner approves before any lessons are written.
+- **Fit:** it carries grade 7 milestones (`curriculum/6-8/milestones.md`) and leads into ECS. How it relates to the Teach an AI unit (shared activities or entirely separate) is decided during the brainstorm.
 
 ### Phase UX-1a — Character design and document style (side phase, complete 2026-12-08)
 
@@ -302,6 +310,7 @@ These are produced with each phase, not saved for the end:
 5. **Watch list:** the final NIST Cyber AI Profile (still a preliminary draft as of 2026-12-07); California Digital Technology standards (Phase Three, State Board approval proposed November 2027 per CDE's page last reviewed 2026-09-22), which will need a new mapping; any revision of the California mathematics framework under AB 2876 (none started as of 2026-12-07); SB 1119 (in force January 1, 2027, most requirements July 1, 2027); follow-up to CDE's AI legislative report, which was posted in November 2026 with six recommendations to the Legislature, including statewide K–12 AI literacy standards and stronger student data privacy protections. Its Recommendation 4 asks the CDE to develop statewide K–12 AI literacy standards and grade-span learning progressions (how AI works, data and algorithms, bias and fairness, privacy, academic integrity, responsible use, human judgment, workforce implications, societal impacts); G1–G8 already cover each area. If the state adopts them, map the guide to them.
 6. **Instructional materials adoption (watch):** the district is adopting new math materials for next year. Once a program is chosen, add its sections by topic to the Integrated Math 1 lessons and check the unit order.
 7. **Document styles (later side phase):** Lab Sheet and Handout styles, then teacher guides and family and administrator documents. Agree each style with the owner before converting (`handoffs/phase-ux-3.md`). The website-fonts part was settled in Phase UX-2.
+8. **Grade 7 wheel (Phase 3):** the course's name and repo, its content (brainstorm, then narrow by age, resources and limits), and whether Teach an AI still also runs as a stand-alone wheel for mixed grades 6–8 or shares activities with the grade 7 wheel.
 
 ### Resolved
 
@@ -387,3 +396,4 @@ These are produced with each phase, not saved for the end:
 - 2026-12-08 — v0.40 Closed Phase UX-1a (robot family, Blip and Proto, Student Guide, Scenario and Project styles). Split the rest into Phase UX-1b (finish the robots) and Phase UX-2 (convert course documents), each with a handoff; Phase 3 resumes after UX-1b.
 - 2026-12-08 — v0.41 Closed Phase UX-1b: Ping and Jank art and poses, both added to the document title bar, which now shows only the grade band under each robot; the character guide and reference sheet with 8 screen states; "same brain, different shells" and modular sprite sheets; Blip TK and Blip K; the AI Unit keeps the name Teach an AI; the robots appear on the website home page and grade band pages. Phase 3 resumes; Phase UX-2 can run before or after it.
 - 2026-12-08 — v0.42 Closed Phase UX-2: student PDFs for AP Networking's 4 scenarios, AP Cybersecurity's 4 scenarios and capstone, AP CSP's 3 unit projects and the AI Create Project, and the Integrated Math 1 data project; naming and title rules added to the style guide; Snapgram and WorstBuy named as AP Cybersecurity's lab companies; the website's headings now use Lexend. Lab Sheet and Handout styles wait for Phase UX-3; Phase 3 resumes.
+- 2026-12-08 — v0.43 Phase 3 scope: ECS's cybersecurity unit uses the Snapgram and WorstBuy lab companies; Phase 3 also builds a 12-week grade 7 wheel course (one of three spokes, with woodshop and animatronics), AI-related, hands-on and a preparation for ECS, in its own repo named later, starting with a brainstorm narrowed by age, resources and limits.
