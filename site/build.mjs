@@ -115,6 +115,26 @@ function formatDate(d) {
   return date.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
 }
 
+// The learning robots: a band page shows its robot in the header; the home page shows the family.
+// Images come from resources/brand/character/web/ (made by tools/web_images.py).
+const ROBOTS = [
+  { band: "TK-2", name: "Blip", file: "blip", label: "Grades TK–2" },
+  { band: "3-5", name: "Ping", file: "ping", label: "Grades 3–5" },
+  { band: "6-8", name: "Jank", file: "jank", label: "Grades 6–8" },
+  { band: "9-12", name: "Proto", file: "proto", label: "Grades 9–12" },
+];
+function robotImg(r) {
+  return `<img src="/robots/${r.file}.webp" alt="${r.name}, the ${r.label.toLowerCase()} learning robot" width="120" height="160">`;
+}
+function bandRobotHtml(page) {
+  const r = ROBOTS.find((x) => x.band === String(page.robot || ""));
+  return r ? `<figure class="band-robot">${robotImg(r)}<figcaption>${r.label}</figcaption></figure>` : "";
+}
+function familyHtml() {
+  const cells = ROBOTS.map((r) => `<li>${robotImg(r)}<strong>${r.name}</strong><span>${r.label}</span></li>`).join("");
+  return `<section class="family" aria-label="The learning robots"><ul>${cells}</ul><p>One learning robot per grade band. Each year brings a new robot; what students taught it carries over. They are machines that learn from examples, never friends.</p></section>`;
+}
+
 function loadPage(p) {
   const raw = readFileSync(p.file || join(REPO, p.source), "utf8");
   const { data, content } = matter(raw);
@@ -127,6 +147,8 @@ function loadPage(p) {
     title: data.title || p.title || h1,
     subtitle: data.subtitle || p.subtitle || "",
     updated: formatDate(data.updated || p.updated),
+    robot: data.robot || p.robot,
+    family: data.family || p.family,
     minutes: Math.max(1, Math.round(words / 230)),
     html: rewriteLinks((usedIds = new Map(), marked.parse(body)), p.source),
   };
@@ -204,13 +226,13 @@ function render(page, i) {
 </aside>
 <div class="scrim" hidden></div>
 <main id="main">
-  <article>
+  <article>${bandRobotHtml(page)}
     <p class="kicker">${esc(page.section)}</p>
     <h1>${esc(page.title)}</h1>
     ${page.subtitle ? `<p class="subtitle">${esc(page.subtitle)}</p>` : ""}
     <p class="meta">${meta}</p>
     ${page.courseRepo ? `<p class="course-note">This page is published from the <a href="${page.courseRepo}">course repository</a>, which is the source of truth.</p>` : ""}
-    <div class="prose">${page.html}</div>
+    ${page.family ? familyHtml() : ""}<div class="prose">${page.html}</div>
   </article>
   ${pagerHtml(i)}
   <footer class="page-foot">
@@ -235,5 +257,8 @@ loaded.forEach((page, i) => {
 for (const f of ["styles.css", "app.js"]) copyFileSync(join(SITE, "assets", f), join(DIST, f));
 // Logo files live in resources/brand/ so they can be reused outside the website.
 for (const f of ["logo.svg", "favicon-32.png", "apple-touch-icon.png", "logo-512.png"]) copyFileSync(join(REPO, "resources", "brand", f), join(DIST, f));
+// Learning-robot images (see ROBOTS above).
+mkdirSync(join(DIST, "robots"), { recursive: true });
+for (const r of ROBOTS) copyFileSync(join(REPO, "resources", "brand", "character", "web", `${r.file}.webp`), join(DIST, "robots", `${r.file}.webp`));
 writeFileSync(join(DIST, "404.html"), render({ slug: "404", source: "site/nav.json", section: "", title: "Page not found", subtitle: "That page doesn't exist yet. Use the menu to find your way.", minutes: 1, html: "" }, -1).replace(/<p class="meta">.*?<\/p>/, ""));
 console.log(`Built ${pages.length} pages into ${relative(REPO, DIST)}/`);

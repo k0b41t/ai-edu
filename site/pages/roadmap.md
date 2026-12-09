@@ -1,7 +1,7 @@
 ---
 title: Roadmap
 subtitle: Where the guide stands and what comes next.
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## Phase 0 — Foundation ✅
@@ -56,7 +56,7 @@ Working backward through grades 6–8, 3–5 and TK–2, so that students arrive
 - [Grade 6–8 rubrics](../../resources/rubrics/6-8/general.md): one rubric per statement, Proficient at the end of grade 8 ✅
 - Exploring Computer Science (grade 8 CTE elective) outlined: a year of projects (portfolio website, PC builds, cybersecurity and CyberPatriot, Python, an AI unit, robotics for the CSTEM Challenge), written for teachers new to these tools
 - A three-week AI unit outlined for ECS and for middle school wheel electives (grades 6–8)
-- Paused for Phase UX-1, then next: the AI unit, the ECS course in its own repository, AI lessons for Math 6, 7 and 8, then grades 3–5 and TK–2
+- Paused for the robot and document-style side phases, now resuming with: the AI unit (Teach an AI), the ECS course in its own repository, AI lessons for Math 6, 7 and 8, then grades 3–5 and TK–2
 
 ## Phase UX-1a — Character design and document style (complete)
 
@@ -67,9 +67,14 @@ A short side phase that designed the guide's learning robots and one look for cl
 - **Classroom first:** the [Bot Builder](/ap-csp-course/projects/bot-builder/) team project uses 24 Proto parts
 - **Document style:** Student Guide, Scenario and Project templates, with fonts and a PDF tool; students always get the PDF
 
-## Phase UX-1b — Finish the learning robots (next)
+## Phase UX-1b — Finish the learning robots (complete)
 
-- Ping and Jank art, the character guide and the AI unit's name; Phase 3 resumes after it
+Completed December 8, 2026.
+
+- **All four robots approved:** Blip (TK–2), Ping (3–5), Jank (6–8) and Proto (9–12), each with four poses, now shown on this site's home page and on each grade band's page
+- **Character guide and reference sheet:** personality rules (a machine that learns from examples, never a friend), how lessons talk about the robots, eight screen states, and a whiteboard drawing guide
+- **Same brain, different shells:** each grade's robot looks a little different, and what students taught it carries over
+- **Class documents** show each band's robot in the title bar; the grades 6–8 AI unit is named **Teach an AI**
 
 ## Phase UX-2 — Course documents in the new style (next)
 

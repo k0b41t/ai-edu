@@ -10,14 +10,14 @@ Each grade gets a new robot (a new "kernel") with more built-in features, named 
 
 | Band | Robot | Versions | Upgrade | Screen | Approved poses |
 |---|---|---|---|---|---|
-| TK–2 | **Blip** | Blip TK, K, 1, 2 (TK and K labels to be settled) | The base: a monitor on peg legs, one antenna | Icons, dark ink | confused, learning, sorting, retrained |
+| TK–2 | **Blip** | Blip TK, Blip K, Blip 1, Blip 2 | The base: a monitor on peg legs, one antenna | Icons, dark ink | confused, learning, sorting, retrained |
 | 3–5 | **Ping** | Ping 3, 4, 5 | Treads and a dish antenna; a card slot | Icons, dark ink | ping, learning, sorting, retrained |
 | 6–8 | **Jank** | Jank 6, 7, 8 | Senses: a two-lens camera pod and a speaker grille | Icons, light ink on a blue screen | v1, listening, testing, v2 |
 | 9–12 | **Proto** | Proto 9–12 | Every input and output upgraded: sensor array, mic grilles, ports, hover base, big curved screen | Faces (eyes) | ready, scanning, error, upgraded |
 
 **One family, growing up.** Every robot is a screen-faced machine with a cyan rim light on one side and magenta on the other. No robot has arms. Hover and the big curved screen stay Proto's. Ping's working image has a dish and a whip antenna; Jank's has a whip antenna and no dish, and is posed as drawn until more Jank art arrives.
 
-**Where the names appear.** Robot names are used in labs, lessons and documentation where they help. Titles on paper never name the robot: a document's title bar shows the band's robot with only the grade band under it ("GRADES 6–8"); see `../documents/style-guide.md`.
+**Where the robots appear.** In class materials, and on the website: the home page shows the family and each grade band's page shows its robot in the header (`tools/web_images.py` makes the web copies in `web/`). Robot names are used in labs, lessons and documentation where they help. Titles on paper never name the robot: a document's title bar shows the band's robot with only the grade band under it ("GRADES 6–8"); see `../documents/style-guide.md`.
 
 ## 2. Same brain, different shells
 
@@ -67,7 +67,7 @@ Talk about the robot the way you'd talk about a calculator that learns: what it 
 
 Words to avoid for any band: *feels, wants, likes, knows you, remembers you, friend, buddy, happy, sad, scared*. Prefer: *was shown, guessed, is sure / isn't sure, matched, sorted, tested, output, retrained, wiped*.
 
-## 6. Screen states (proposed)
+## 6. Screen states (approved 2026-12-08, open to revision)
 
 Each robot shows the same 8 screen states across all its grades, so students learn one set of signals. Blip, Ping and Jank show these as icons; Proto shows them as faces plus short text.
 
@@ -82,7 +82,7 @@ Each robot shows the same 8 screen states across all its grades, so students lea
 | 7 | Upgraded | check with "v2" | arc eyes, version label |
 | 8 | Export and wipe | a file leaving a box, then an empty screen | eyes closing, "WIPED" |
 
-The 8 states need the owner's approval; the approved poses already use states 2–7.
+The owner approved these on 2026-12-08 and may revise them in a later pass. The approved poses already use states 2–7; sprite sheets should draw all 8.
 
 ## 7. Parts, sprite sheets and file names
 

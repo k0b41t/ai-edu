@@ -2,6 +2,7 @@
 title: Grade 6–8 Milestones
 subtitle: What students can do at the end of grades 6, 7 and 8, so they arrive in grade 9 ready for the high school milestones.
 updated: 2026-12-07
+robot: 6-8
 ---
 
 | | |

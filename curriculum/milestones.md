@@ -2,6 +2,7 @@
 title: Grade 9–12 Milestones
 subtitle: What students can do at the end of grades 9, 10 and 12 on the way to the general graduate profile.
 updated: 2026-12-06
+robot: 9-12
 ---
 
 ## What this means for…

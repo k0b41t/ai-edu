@@ -1,7 +1,8 @@
 ---
 title: Teaching AI, from TK to graduation
 subtitle: An open-source guide that maps what students should know about artificial intelligence at every grade, starting from the graduate and working backward.
-updated: 2026-12-05
+updated: 2026-12-08
+family: true
 ---
 
 Artificial intelligence is already part of how students learn, work and live. This guide sets out what an AI-literate student should know and be able to do at each stage of school, and how each stage builds on the last.

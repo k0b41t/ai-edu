@@ -107,6 +107,18 @@ h1 {
   border-image: linear-gradient(90deg, var(--cyan), var(--purple) 50%, var(--magenta)) 1;
 }
 
+/* Learning robots: the band's robot in a band page header, and the family row on the home page */
+.band-robot { float: right; margin: 0 0 12px 24px; text-align: center; }
+.band-robot img { display: block; width: auto; height: 150px; }
+.band-robot figcaption { font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.family { margin: 0 0 40px; padding: 24px 20px 18px; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); }
+.family ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; align-items: end; }
+.family li { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.family img { width: auto; height: 132px; margin-bottom: 10px; }
+.family strong { font-family: var(--display); color: var(--heading); font-size: 1.1rem; }
+.family span { font-size: .85rem; color: var(--muted); }
+.family p { margin: 18px 4px 0; font-size: .98rem; color: var(--muted); line-height: 1.55; }
+
 .prose { font-size: 1.125rem; line-height: 1.75; }
 .prose > * + * { margin-top: 1.2em; }
 .prose p, .prose ul, .prose ol, .prose blockquote, .prose table { margin-bottom: 0; }
@@ -151,6 +163,8 @@ h1 {
 
 /* Small screens: the left panel slides in from a menu button. */
 @media (max-width: 900px) {
+  .band-robot img { height: 110px; }
+  .family ul { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
   .topbar {
     display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 20;
     background: rgba(15, 16, 32, .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); padding: 12px 16px 10px;
