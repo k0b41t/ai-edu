@@ -74,7 +74,6 @@ META = colors.HexColor("#c9c4f5")
 TINT = {"cyan": colors.HexColor("#f2fcfe"), "lavender": colors.HexColor("#f8f6ff"), "pink": colors.HexColor("#fef6fb"),
         "neutral": colors.HexColor("#f4f5f9")}
 CODE_BG = colors.HexColor("#f3f5fa")
-INLINE_CODE_BG = "#eceff7"
 LINK = "#6d28d9"
 TABLE_HEAD = colors.HexColor("#eefafd")
 TABLE_STRIPE = colors.HexColor("#f1f0f9")
@@ -306,7 +305,7 @@ def inline(tok):
             out.append(ch.content.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
         elif t == "code_inline":
             code = ch.content.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
-            out.append(f'<font face="{CODE}" size="10.2" backColor="{INLINE_CODE_BG}">&nbsp;{code}&nbsp;</font>')
+            out.append(f'<font face="{CODE}" size="10.2">{code}</font>')  # font only, no tint (reads cleanly in striped tables)
         elif t in ("strong_open", "strong_close"):
             out.append("<b>" if t.endswith("open") else "</b>")
         elif t in ("em_open", "em_close"):

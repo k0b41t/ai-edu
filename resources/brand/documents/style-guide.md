@@ -144,7 +144,7 @@ A Project is longer work, usually over several weeks, where students make a fina
 | **The situation** (Scenarios) | `> **The situation**` | Neutral gray-blue tint (#f4f5f9), Night edge, 12.5 pt story text. |
 | **AI use** (Projects) | `> **AI use**` | Lavender tint, purple edge. |
 | **Code block** | ```` ```text Label ```` | Light gray-blue box, cyan left edge, optional capital label. |
-| **Inline code** | `` `code` `` | JetBrains Mono on a light gray tint. |
+| **Inline code** | `` `code` `` | JetBrains Mono only, no background (a tint clashed with striped table rows; owner, 2026-12-08). |
 | **Figure** | `![Figure 1. Caption.](raw URL)` | Up to 82% of the text width and 2.2 in tall; caption below in 9.5 pt gray with a bold "Figure n." |
 | **Table** | Markdown table | Tinted header row, every other row striped, 10 pt. Tables with 3 or more columns get a bold first column. Long tables continue on the next page with the header repeated. |
 | **Scoring table** | A table whose header includes "Proficient" | Cyan-to-purple gradient header with white text; levels **Beginning, Developing, Proficient, Advanced**, left to right, matching the guide's rubrics. |
