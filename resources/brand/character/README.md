@@ -9,7 +9,7 @@ Each grade gets a new robot with more built-in features, named for its band and 
 | Band | Robot | Versions | Status |
 |---|---|---|---|
 | TK–2 | **Blip** | Blip TK, K, 1, 2 (labels to be settled) | Look approved 2026-12-07 |
-| 3–5 | **Ping** | Ping 3, 4, 5 | Name approved; look in progress |
+| 3–5 | **Ping** | Ping 3, 4, 5 | Look and poses approved 2026-12-08 |
 | 6–8 | **Jank** | Jank 6, 7, 8 | Working image chosen 2026-12-08 (`jank/parts/jank-source.png`); more art later |
 | 9–12 | **Proto** | Proto 9–12 | Look approved 2026-12-07 |
 
@@ -24,6 +24,12 @@ Always write Jank with its number (Jank 6). Never "Janky," and never reference o
 - `blip/poses/`: confused, learning, sorting and retrained (transparent PNG, 1024 px). Expressions are icons on the screen, never a face.
 - `blip/parts/blip-source.png`: the owner's image-generator picture the art comes from. `blip-cutout.png`: the same picture with the background removed.
 
+## Ping
+
+- `ping/poses/`: ping, learning, sorting and retrained (transparent PNG, trimmed), with a flat ground shadow. Screen icons are dark ink, like Blip's, so they print in black and white; the "ping" pose adds cyan signal rings off the dish.
+- `ping/parts/ping-source.png`: the owner's image-generator picture. `ping-cutout.png`: the background-free cutout (`cutout.py … 14 36 55 45`); `tools/ping_pose.py` also removes the painted ground.
+- The dish stays still in every pose (turning it shows a seam); poses lean the whole robot and sway the whip antenna.
+
 ## Proto
 
 - `proto/poses/`: ready, scanning, error and upgraded (transparent PNG, 1024 px), with a cyan thruster pad and a flat ground shadow.
@@ -32,6 +38,6 @@ Always write Jank with its number (Jank 6). Never "Janky," and never reference o
 ## How the art is made
 
 1. The owner explores looks in an image generator (age 13+ tools; students don't use them) and picks one.
-2. `tools/cutout.py` removes the background. `tools/blip_pose.py` and `tools/proto_pose.py` split each robot into parts (antenna or sensors, body, legs), clear the screen and pose the parts with new screen content.
+2. `tools/cutout.py` removes the background. `tools/blip_pose.py`, `tools/ping_pose.py` and `tools/proto_pose.py` split each robot into parts (antenna or sensors, body, legs), clear the screen and pose the parts with new screen content.
 
 **Rights note:** the art starts from AI-generated pictures, which generally can't be copyrighted under current U.S. Copyright Office guidance; the owner's selection and edits may be protected to the extent of the human contribution. The owner chose this approach on 2026-12-07. The art is shared with the guide under its MIT License. Re-check the guidance when the art is final.
