@@ -104,7 +104,10 @@ CALLOUTS = {  # label (lowercase) -> tint, line color, edge, label size, paragra
     "the situation": ("neutral", NIGHT, "solid", 13, lead),   # Scenario: the story box
     "ai use": ("lavender", PURPLE, "solid", 11, body),         # Project: AI-use rules
 }
-ROBOTS = {"TK-2": ("blip/poses/blip-learning.png", "BLIP · TK–2"), "9-12": ("proto/poses/proto-ready.png", "PROTO · GRADES 9–12")}
+ROBOTS = {"TK-2": ("blip/poses/blip-learning.png", "GRADES TK–2"),
+          "3-5": ("ping/poses/ping-learning.png", "GRADES 3–5"),
+          "6-8": ("jank/poses/jank-listening.png", "GRADES 6–8"),
+          "9-12": ("proto/poses/proto-ready.png", "GRADES 9–12")}
 
 
 # ---------------- drawing helpers ----------------

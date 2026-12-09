@@ -89,7 +89,7 @@ A Project is longer work, usually over several weeks, where students make a fina
 
 - US Letter, made for screens first. Side margins 0.375 in; top and bottom 0.7 in. Every page also prints cleanly in grayscale. The mission box starts 0.31 in below the title bar's gradient bar, so it doesn't crowd it.
 - **Title bar (page 1):** Night background, 1.55 in tall, with a 5 pt brand gradient bar below it. Left to right: the logo tile; a label in Lexend 9 pt cyan capitals ("AI EDUCATION · STUDENT GUIDE"); the title in Orbitron Bold 27 pt white; the meta line in Atkinson Hyperlegible 11 pt lavender (#c9c4f5). Meta fields always in this order: **type · time · grouping · course**.
-- **Band robot:** the grade band's robot sits on the right of the title bar, centered on the logo's line, with a label below it ("PROTO · GRADES 9–12"). Set by `band` in the front matter. Only Proto (9–12) shows a face; Blip, Ping and Jank show icons only.
+- **Band robot:** the grade band's robot sits on the right of the title bar, centered on the logo's line, with only the grade band below it ("GRADES 9–12"); the robot's name stays out of titles on paper and is used in labs and documentation where needed (owner, 2026-12-08). Set by `band` in the front matter: TK-2 Blip, 3-5 Ping, 6-8 Jank, 9-12 Proto. Only Proto (9–12) shows a face; Blip, Ping and Jank show icons only.
 - **Later pages:** a 6 pt brand gradient bar at the top edge, then the title (left) and document type (right) in 9 pt muted gray.
 - **Footer (every page):** a thin rule, then "Title · Document type · Course" on the left and "Updated [date] · Page n of N" on the right, 9 pt muted gray.
 
@@ -166,4 +166,3 @@ Orbitron, Lexend, Atkinson Hyperlegible and JetBrains Mono are all under the SIL
 
 - Styles for other documents: lab sheets, handouts, teacher guides, family and administrator documents.
 - Whether the website adopts these document fonts (it uses Space Grotesk headings today).
-- Robot marks for Ping (3–5) and Jank (6–8) once their art is approved.
