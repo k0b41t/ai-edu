@@ -19,6 +19,7 @@ We're starting **Phase UX-1b** of the AI Education project (repo `k0b41t/ai-edu`
 
 - **Ping's look is chosen:** `resources/brand/character/ping/parts/ping-source.png` (the owner's image). Cut and pose it in step 1; no new prompt needed.
 - **"Same brain, different shells":** within a band, each grade's robot gets a slightly different shell (Ping 3, Ping 4 and Ping 5 differ a little; the same for Blip, Jank and Proto), while the "brain" (what the student taught it: their instructions, examples and later their model card) carries over into the new shell. The owner is making sprite sheets with these versions; when one arrives, cut each version out as its own set, with the version number in the file name (`ping-3-...`, `ping-4-...`). Record this idea in the character guide and in `SPEC.md`.
+- **Modular sprite sheets:** the owner prefers sheets with the parts drawn separately: the shell, the antennas or sensors, and the tracks or legs. Each grade adds or swaps a part (for example, the next grade adds tracks, the one after adds a second antenna), the same way the Bot Builder parts stack. Each robot also gets **the same 8 screen states** across its grades. For Blip, Ping and Jank these are icons (question mark, loading, check, alert…), never faces; only Proto's screen states are faces. Cut sheets with `resources/brand/character/tools/cut_sheet.py` (measure the rows and columns first), save each part with its version in the name, and add each robot's connection points so the parts stack, as Bot Builder's did.
 
 **Order of work**
 
