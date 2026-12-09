@@ -37,3 +37,7 @@ Headings: **Space Grotesk** (Bold). Reading text: **Atkinson Hyperlegible**. Bot
 - Smallest size: 16 px on screen, 0.25 in (6 mm) in print.
 
 The logo is part of this repository and released under the MIT License.
+
+## Documents
+
+Class documents (Student Guides first) have their own style guide, template, fonts and PDF tool in [`documents/`](documents/style-guide.md).
