@@ -43,7 +43,7 @@ A Student Guide is what a teacher hands to students or teams. It states **goals,
 
 ## Page
 
-- US Letter, made for screens first. Side margins 0.375 in; top and bottom 0.7 in. Every page also prints cleanly in grayscale. The mission box starts 0.4 in below the title bar's gradient bar, so it doesn't crowd it.
+- US Letter, made for screens first. Side margins 0.375 in; top and bottom 0.7 in. Every page also prints cleanly in grayscale. The mission box starts 0.31 in below the title bar's gradient bar, so it doesn't crowd it.
 - **Title bar (page 1):** Night background, 1.55 in tall, with a 5 pt brand gradient bar below it. Left to right: the logo tile; a label in Lexend 9 pt cyan capitals ("AI EDUCATION · STUDENT GUIDE"); the title in Orbitron Bold 27 pt white; the meta line in Atkinson Hyperlegible 11 pt lavender (#c9c4f5). Meta fields always in this order: **type · time · grouping · course**.
 - **Band robot:** the grade band's robot sits on the right of the title bar, centered on the logo's line, with a label below it ("PROTO · GRADES 9–12"). Set by `band` in the front matter. Only Proto (9–12) shows a face; Blip, Ping and Jank show icons only.
 - **Later pages:** a 6 pt brand gradient bar at the top edge, then the title (left) and document type (right) in 9 pt muted gray.

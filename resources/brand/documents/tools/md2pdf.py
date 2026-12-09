@@ -332,7 +332,7 @@ def parse_front_matter(text):
 def build_story(md_text, base, fm):
     md = markdown_it.MarkdownIt("commonmark").enable("table")
     toks = md.parse(md_text)
-    story, i, section, figure_n = [Spacer(1, TITLE_BAR - TOP + 0.4 * inch)], 0, "", 0
+    story, i, section, figure_n = [Spacer(1, TITLE_BAR - TOP + 0.31 * inch)], 0, "", 0
     first_box_done = False
 
     def take_until(close_type, start):
