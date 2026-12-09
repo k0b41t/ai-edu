@@ -1,10 +1,14 @@
 # Document style guide
 
-How AI Education documents look and read. It starts with **Student Guides** (agreed 2026-12-08, Phase UX-1); other document types will be added here as they are settled.
+How AI Education documents look and read. Three student document types are settled (2026-12-08, Phase UX-1): **Student Guides**, **Scenarios** and **Projects**. Other types will be added here as they are agreed.
+
+**Students always get a PDF.** The markdown file is the source you edit and the accessible web version; what teachers share with students is the generated PDF.
 
 | File | What it is |
 |---|---|
-| `student-guide-template.md` / `.pdf` | Every component on placeholder text. Copy the `.md` to start a new guide. |
+| `student-guide-template.md` / `.pdf` | Student Guide: every component on placeholder text. Copy the `.md` to start a new guide. |
+| `scenario-template.md` / `.pdf` | Scenario template. |
+| `project-template.md` / `.pdf` | Project template. |
 | `tools/md2pdf.py` | Turns a guide's markdown into the branded PDF. The style lives in its code. |
 | `fonts/` | The four font families (official, unmodified files) and their Open Font Licenses. |
 | `images/` | Placeholder images for the template. |
@@ -40,6 +44,46 @@ A Student Guide is what a teacher hands to students or teams. It states **goals,
 | 8 | Reflection | Optional |
 | 9 | How you'll be scored | Required, always last |
 | 10 | Credits line | Required |
+
+## What a Scenario is
+
+A Scenario is a realistic case: an organization has a problem, students play a role, work from the evidence they're given and hand over a decision, fix or recommendation. Used for the AP Networking and AP Cybersecurity scenarios and anything like them. Like a Student Guide, it states goals and limits, not steps. All organizations, people and evidence are made up.
+
+| # | Section | |
+|---|---|---|
+| 1 | **Your mission** | Required, always first |
+| 2 | **The situation** (story box) | Required, right after the mission |
+| 3 | At a glance (organization, your role, time, deliverable) | Optional |
+| 4 | What you have (the evidence: logs, diagrams, data) | Optional |
+| 5 | Constraints | Optional |
+| 6 | Checkpoints | Required |
+| 7 | Questions to investigate | Optional |
+| 8 | Toolbox | Optional |
+| 9 | Turn in | Required |
+| 10 | Reflection | Optional |
+| 11 | How you'll be scored | Required, always last |
+| 12 | Credits line (says the scenario is made up) | Required |
+
+**The situation** is written like a briefing or message students might really receive, a few short paragraphs ending with the question the client needs answered.
+
+## What a Project is
+
+A Project is longer work, usually over several weeks, where students make a final product (an app, a report, a model, a presentation). Used for course projects such as the AI Create Project and the capstone.
+
+| # | Section | |
+|---|---|---|
+| 1 | **Your mission** | Required, always first |
+| 2 | What you'll make | Required |
+| 3 | Requirements (checklist of must-haves) | Required |
+| 4 | Your choices | Optional |
+| 5 | Milestones (with due dates) | Required |
+| 6 | **AI use** (box: which AI types, for what, how to credit) | Required when AI is allowed |
+| 7 | Questions to plan with | Optional |
+| 8 | Toolbox | Optional |
+| 9 | Turn in | Required |
+| 10 | Reflection | Optional |
+| 11 | How you'll be scored | Required, always last |
+| 12 | Credits line | Required |
 
 ## Page
 
@@ -97,6 +141,8 @@ A Student Guide is what a teacher hands to students or teams. It states **goals,
 | **Subheading** | `### Heading` | Lexend 13 pt, no rule. |
 | **Bullets / numbers** | `-` / `1.` | Cyan dots; cyan Lexend numerals. |
 | **Callouts** | `> **Tip**`, `> **Heads up**`, `> **Note**` | Tip and Note: lavender tint, purple edge. Heads up: pink tint, magenta edge. About two per page at most. |
+| **The situation** (Scenarios) | `> **The situation**` | Neutral gray-blue tint (#f4f5f9), Night edge, 12.5 pt story text. |
+| **AI use** (Projects) | `> **AI use**` | Lavender tint, purple edge. |
 | **Code block** | ```` ```text Label ```` | Light gray-blue box, cyan left edge, optional capital label. |
 | **Inline code** | `` `code` `` | JetBrains Mono on a light gray tint. |
 | **Figure** | `![Figure 1. Caption.](raw URL)` | Up to 82% of the text width and 2.2 in tall; caption below in 9.5 pt gray with a bold "Figure n." |
@@ -118,6 +164,6 @@ Orbitron, Lexend, Atkinson Hyperlegible and JetBrains Mono are all under the SIL
 
 ## Still to decide
 
-- Styles for other documents: teacher guides, handouts, family and administrator documents.
+- Styles for other documents: lab sheets, handouts, teacher guides, family and administrator documents.
 - Whether the website adopts these document fonts (it uses Space Grotesk headings today).
 - Robot marks for Ping (3–5) and Jank (6–8) once their art is approved.

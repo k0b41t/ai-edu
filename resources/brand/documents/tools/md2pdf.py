@@ -8,7 +8,7 @@ The house style is described in ../style-guide.md. This file is the single place
 
 Front matter (between --- lines at the top of the markdown file):
     title: Bot Builder
-    doc_type: Student Guide              # shown in the title bar label and the footer
+    doc_type: Student Guide              # Student Guide | Scenario | Project (title bar label and footer)
     meta: [Team project, 3 class periods, Teams of 3 to 5, AP CSP / ECS]
     course: AP CSP / ECS                 # shown in the footer
     band: 9-12                           # TK-2 | 3-5 | 6-8 | 9-12 (puts that band's robot in the title bar)
@@ -21,6 +21,8 @@ Markdown it understands:
     ### Subsection           smaller heading, no rule
     > **Your mission**       the mission box (first block of every guide)
     > **Tip** / **Heads up** / **Note**   callouts
+    > **The situation**      Scenario story box (neutral tint, Night edge)
+    > **AI use**             Project AI-use rules (lavender)
     - [ ] item               checklist
     1. item under "## Reflection"         fillable answer boxes
     ```text Caption          code block; words after the language become its label
@@ -69,7 +71,8 @@ CYAN, PURPLE, MAG = colors.HexColor("#22d3ee"), colors.HexColor("#a78bfa"), colo
 MUTED = colors.HexColor("#5b6078")
 RULE = colors.HexColor("#dfe1ee")
 META = colors.HexColor("#c9c4f5")
-TINT = {"cyan": colors.HexColor("#f2fcfe"), "lavender": colors.HexColor("#f8f6ff"), "pink": colors.HexColor("#fef6fb")}
+TINT = {"cyan": colors.HexColor("#f2fcfe"), "lavender": colors.HexColor("#f8f6ff"), "pink": colors.HexColor("#fef6fb"),
+        "neutral": colors.HexColor("#f4f5f9")}
 CODE_BG = colors.HexColor("#f3f5fa")
 INLINE_CODE_BG = "#eceff7"
 LINK = "#6d28d9"
@@ -98,6 +101,8 @@ CALLOUTS = {  # label (lowercase) -> tint, line color, edge, label size, paragra
     "tip": ("lavender", PURPLE, "solid", 11, body),
     "note": ("lavender", PURPLE, "solid", 11, body),
     "heads up": ("pink", MAG, "solid", 11, body),
+    "the situation": ("neutral", NIGHT, "solid", 13, lead),   # Scenario: the story box
+    "ai use": ("lavender", PURPLE, "solid", 11, body),         # Project: AI-use rules
 }
 ROBOTS = {"TK-2": ("blip/poses/blip-learning.png", "BLIP · TK–2"), "9-12": ("proto/poses/proto-ready.png", "PROTO · GRADES 9–12")}
 
