@@ -1,7 +1,7 @@
 ---
 title: Source Library
 subtitle: Every source this guide relies on, with saved copies and permanent snapshots.
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 This is the paper trail for the guide. Each source has its original link, a permanent [Wayback Machine](https://web.archive.org/) snapshot of the page as it stood when it was used, and the date it was last verified.
@@ -77,3 +77,6 @@ The list is kept in `resources/sources/sources.json`. A GitHub workflow download
 | Copilot individual plan sign-ups are reopening | GitHub, 2026-06-17 | [link](https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/) | link only | [snapshot](http://web.archive.org/web/20260714160847/https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/) | See site | 2026-12-07 |
 | Claude for Teachers | Anthropic, 2026-07-14 | [link](https://www.anthropic.com/news/claude-for-teachers) | link only | [snapshot](http://web.archive.org/web/20261208050824/https://www.anthropic.com/news/claude-for-teachers) | See site | 2026-12-07 |
 | Consumer Terms of Service (minimum age) | Anthropic, 2025-10-08 | [link](https://www.anthropic.com/legal/consumer-terms) | link only | [snapshot](http://web.archive.org/web/20261208050855/https://www.anthropic.com/legal/consumer-terms) | See site | 2026-12-07 |
+| California Education Code section 49073.1: contracts with third parties for pupil records (AB 1584) | State of California, ongoing | [link](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49073.1.&lawCode=EDC) | link only | [snapshot](http://web.archive.org/web/20261210172730/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49073.1.&lawCode=EDC) | Public law | 2026-12-10 |
+| California Education Code section 51512: electronic listening or recording devices in classrooms | State of California, ongoing | [link](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=51512.&lawCode=EDC) | link only | [snapshot](http://web.archive.org/web/20261210172748/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=51512.&lawCode=EDC) | Public law | 2026-12-10 |
+| California Education Code sections 32030–32034: school eye safety | State of California, ongoing | [link](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=32030.&lawCode=EDC) | link only | [snapshot](http://web.archive.org/web/20261210172806/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=32030.&lawCode=EDC) | Public law | 2026-12-10 |

@@ -255,5 +255,17 @@
   "anthropic-consumer-terms": {
     "snapshot": "http://web.archive.org/web/20261208050855/https://www.anthropic.com/legal/consumer-terms",
     "snapshotChecked": "2026-12-08"
+  },
+  "ca-ed-code-49073-1": {
+    "snapshot": "http://web.archive.org/web/20261210172730/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49073.1.&lawCode=EDC",
+    "snapshotChecked": "2026-12-10"
+  },
+  "ca-ed-code-51512": {
+    "snapshot": "http://web.archive.org/web/20261210172748/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=51512.&lawCode=EDC",
+    "snapshotChecked": "2026-12-10"
+  },
+  "ca-ed-code-32030": {
+    "snapshot": "http://web.archive.org/web/20261210172806/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=32030.&lawCode=EDC",
+    "snapshotChecked": "2026-12-10"
   }
 }
