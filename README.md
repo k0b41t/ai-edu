@@ -21,3 +21,5 @@ The site also publishes four course repositories (`k0b41t/apcsp-course-repo`, `k
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- Deploy check: repo moved to parallax-labs-hq on 2026-12-11. -->
